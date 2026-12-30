@@ -128,6 +128,10 @@ def build(*, check=False) -> int:
                 and (
                     p == OUTPUT
                     or p.suffix in {".js", ".css", ".svg", ".html"}
+                    or (
+                        p.parent == ROOT / "site" / "assets" / "fonts"
+                        and (p.suffix == ".woff2" or p.name.endswith("-OFL.txt"))
+                    )
                     or p.name in {".gitkeep", ".nojekyll"}
                 ),
                 f"Unexpected public asset: {p.name}",
