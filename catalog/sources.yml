@@ -3,14 +3,27 @@ sources:
   - id: nist
     name: National Institute of Standards and Technology
     home: https://www.nist.gov/
-    hosts: [nvlpubs.nist.gov]
+    hosts: [tsapps.nist.gov, nvlpubs.nist.gov]
     type: policy
     languages: [en]
-    license: US-PD
+    license: US-PD (NIST Technical Series)
+    license_url: https://www.nist.gov/open/license
+    attribution: Republished courtesy of the National Institute of Standards and Technology.
+  - id: gov-vn
+    name: Cổng Thông tin điện tử Chính phủ Việt Nam
+    home: https://vanban.chinhphu.vn/
+    hosts: [datafiles.chinhphu.vn]
+    type: policy
+    languages: [vi]
+    license: Văn bản hành chính Việt Nam, Điều 15 khoản 2 Luật Sở hữu trí tuệ
+    license_url: https://www.wipo.int/wipolex/en/legislation/details/12011
+    attribution: Văn bản do Thủ tướng Chính phủ ban hành. Nguồn từ Cổng Thông tin điện tử Chính phủ Việt Nam.
   - id: plos
-    name: PLOS ONE
-    home: https://journals.plos.org/plosone/
+    name: PLOS ONE và PLOS Climate
+    home: https://journals.plos.org/
     hosts: [journals.plos.org]
     type: academic
     languages: [en]
     license: CC-BY-4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    attribution: © Các tác giả ghi trên tài liệu. PDF gốc do PLOS phát hành. Phần trích xuất được định dạng lại và tóm tắt bằng tiếng Việt.
