@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+if command -v py >/dev/null 2>&1; then
+    exec py -3.11 scripts/guard_git.py
+fi
+exec python3 scripts/guard_git.py

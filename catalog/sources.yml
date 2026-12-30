@@ -1,0 +1,16 @@
+# Chỉ thu thập những tài liệu đã xác minh quyền phân phối lại.
+sources:
+  - id: nist
+    name: National Institute of Standards and Technology
+    home: https://www.nist.gov/
+    hosts: [nvlpubs.nist.gov]
+    type: policy
+    languages: [en]
+    license: US-PD
+  - id: plos
+    name: PLOS ONE
+    home: https://journals.plos.org/plosone/
+    hosts: [journals.plos.org]
+    type: academic
+    languages: [en]
+    license: CC-BY-4.0

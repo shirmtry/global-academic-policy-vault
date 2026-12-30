@@ -1,0 +1,16 @@
+*.pdf
+*.[pP][dD][fF]
+tmp_pdfs/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.cache/
+.vault/
+*.partial
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
