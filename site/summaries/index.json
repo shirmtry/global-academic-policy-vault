@@ -1,1 +1,111 @@
-[]
+[
+  {
+    "id": "india-heat-action-plans",
+    "title": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
+    "title_vi": "Các thành phố Ấn Độ ứng phó với nắng nóng cực đoan ra sao?",
+    "authors_or_agency": [
+      "Chandni Singh",
+      "Divyanshi Vyas",
+      "Sheetal Patil",
+      "Nihal Ranjit",
+      "Prathijna Poonacha",
+      "Swati Surampally"
+    ],
+    "year": 2024,
+    "type": "academic",
+    "country_or_region": "Ấn Độ",
+    "topic_tags": [
+      "Khí hậu",
+      "Y tế công cộng"
+    ],
+    "key_findings": [
+      "Nhóm tác giả phân tích 10 kế hoạch ứng phó nắng nóng (Heat Action Plans) và thực hiện 25 cuộc phỏng vấn sâu.",
+      "Nhiều thành phố đặt điểm cấp nước và phát cảnh báo nhưng ít đánh giá mức độ dễ tổn thương theo từng khu dân cư.",
+      "Nhóm tác giả đề xuất kết hợp quy chuẩn xây dựng chống nóng với cây xanh và mặt nước trong quy hoạch đô thị."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2024/india-heat-action-plans.pdf",
+    "source_url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000484",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2024/india-heat-action-plans.md"
+  },
+  {
+    "id": "nist-ai-rmf-1-0",
+    "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "title_vi": "Khung quản lý rủi ro trí tuệ nhân tạo của NIST",
+    "authors_or_agency": [
+      "Elham Tabassi",
+      "National Institute of Standards and Technology (NIST)"
+    ],
+    "year": 2023,
+    "type": "policy",
+    "country_or_region": "Hoa Kỳ",
+    "topic_tags": [
+      "Quản trị AI",
+      "Quản lý rủi ro"
+    ],
+    "key_findings": [
+      "Khung tự nguyện này dùng cho cả nhóm thiết kế, triển khai và đánh giá hệ thống AI.",
+      "Quản trị (Govern) xuyên suốt ba hoạt động còn lại là xác định bối cảnh (Map), đo lường (Measure) và xử lý rủi ro (Manage).",
+      "Hồ sơ áp dụng (profile) giúp tổ chức xác định khoảng cách giữa cách quản lý hiện tại và mục tiêu cho từng trường hợp sử dụng."
+    ],
+    "policy_recommendations": [
+      "Giao trách nhiệm theo dõi rủi ro, lấy ý kiến người chịu tác động và đánh giá lại sau khi triển khai."
+    ],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/policy/us/2023/nist-ai-rmf-1-0.pdf",
+    "source_url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/policy/us/2023/nist-ai-rmf-1-0.md"
+  },
+  {
+    "id": "eu-clean-energy-sdg7",
+    "title": "European Union and its progress towards affordable and clean energy in context of the Agenda 2030",
+    "title_vi": "Liên minh châu Âu tiến gần mục tiêu năng lượng sạch đến đâu?",
+    "authors_or_agency": [
+      "Silvia Megyesiova",
+      "Emília Dul’ová Spišáková",
+      "Barbora Gontkovičová"
+    ],
+    "year": 2023,
+    "type": "academic",
+    "country_or_region": "Liên minh châu Âu",
+    "topic_tags": [
+      "Năng lượng",
+      "Kinh tế",
+      "Khí hậu"
+    ],
+    "key_findings": [
+      "So sánh năm 2010 với 2020 cho thấy tỷ trọng năng lượng tái tạo và năng suất năng lượng (energy productivity) có xu hướng cải thiện.",
+      "Nhiều nước vẫn phụ thuộc vào năng lượng nhập khẩu. Estonia nổi bật với mức phụ thuộc thấp nhất vào năm 2020.",
+      "Trong phân tích cụm (cluster analysis), Ý có chuyển biến tích cực nhất nhờ cải thiện rõ ở bốn chỉ số."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2023/eu-clean-energy-sdg7.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0291933",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2023/eu-clean-energy-sdg7.md"
+  },
+  {
+    "id": "vietnam-elearning-student-satisfaction",
+    "title": "Factors influencing the E-learning system usage during the COVID-19 pandemic in Vietnam",
+    "title_vi": "Điều gì khiến sinh viên hài lòng khi học trực tuyến?",
+    "authors_or_agency": [
+      "Thang Xuân Do",
+      "Huong Thi Lan Tran",
+      "Thuy Thu Le"
+    ],
+    "year": 2022,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Giáo dục",
+      "Chuyển đổi số"
+    ],
+    "key_findings": [
+      "Khảo sát cắt ngang (cross-sectional survey) thu được 1.612 câu trả lời hợp lệ, đạt tỷ lệ phản hồi 64,7%.",
+      "Cảm nhận về tính hữu ích (perceived usefulness) liên hệ mạnh nhất với mức hài lòng, với hệ số β bằng 0,610.",
+      "Tính hữu ích, độ dễ sử dụng, chất lượng kỹ thuật và đặc điểm giảng viên cùng giải thích 59,9% biến thiên về mức hài lòng."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2022/vietnam-elearning-student-satisfaction.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0278109",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2022/vietnam-elearning-student-satisfaction.md"
+  }
+]
