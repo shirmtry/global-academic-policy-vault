@@ -41,6 +41,7 @@ Quyết định 1671/QĐ-TTg ngày 28/8/2026 đặt mục tiêu đưa trí tuệ
 | `license` | Văn bản hành chính Việt Nam, Điều 15 khoản 2 Luật Sở hữu trí tuệ |
 | `retrieved_at` | `2026-12-30T16:23:35Z` |
 | `attribution` | Văn bản do Thủ tướng Chính phủ ban hành. Nguồn từ Cổng Thông tin điện tử Chính phủ Việt Nam. |
+| `extraction_notes` | Bản OCR có hiệu đính trang đầu, tiêu đề, một số lỗi chữ và số thứ tự các bảng. Vẫn có thể sai dấu, chữ số và bố cục, nhất là các ô gộp. Vui lòng đối chiếu PDF gốc. |
 | `language` | vi |
 | `license_url` | <https://www.wipo.int/wipolex/en/legislation/details/12011> |
 | `ocr_pages` | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64 |
@@ -58,54 +59,46 @@ Quyết định 1671/QĐ-TTg ngày 28/8/2026 đặt mục tiêu đưa trí tuệ
 
 ### Trang 1 · OCR
 
-“4A Người ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
-&#124; \` ) Email: thongtinchinhphu(@)chinhphu.vn
+Cơ quan phát hành: VĂN PHÒNG CHÍNH PHỦ
+Người ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
+Email: thongtinchinhphu@chinhphu.vn
+Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+Thời gian ký: 03.09.2026 12:07:13 +07:00
 
-7 Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+THỦ TƯỚNG CHÍNH PHỦ
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
 
-⁄ Thời gian ký: 03.09.2026 12:07:13 +07:00
+Số: 1671/QĐ-TTg
+Hà Nội, ngày 28 tháng 8 năm 2026
 
-(88) Cơ quan phát hành: VĂN PHÒNG CHÍNH PHỦ
-An ũ
-
-THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
-—— Độc lập - Tự do - Hạnh phúc
-
-Số: 107! /QD-TTg Hà Nội, ngày 4ð tháng 8 năm 2026
-
-\_.. QUYÊT ĐỊNH
+QUYẾT ĐỊNH
 Phê duyệt Chiến lược quốc gia về trí tuệ nhân tạo
 đến năm 2030, tầm nhìn đến năm 2045
 
 THỦ TƯỚNG CHÍNH PHỦ
+
 Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;
-Căn cứ Luật lữ liệu ngày 30 tháng 1 Ï năm 2024;
+
+Căn cứ Luật Dữ liệu ngày 30 tháng 11 năm 2024;
+
 Căn cứ Luật Chuyển đổi số ngày 11 tháng 12 năm 2025;
+
 Căn cứ Luật Trí tuệ nhân tạo ngày 10 tháng 12 năm 2025;
+
 Căn cứ Luật An ninh mạng ngày 10 tháng 12 năm 2025;
+
 Căn cứ Luật Công nghiệp công nghệ số ngày 14 tháng 6 năm 2025;
+
 Căn cứ Luật Bảo vệ dữ liệu cá nhân ngày 26 tháng 6 năm 2025;
 
-Căn cứ Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ
-Chính trị vê đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển
-đổi số quốc gia;
+Căn cứ Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ Chính trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia;
 
-Căn cứ Kết luận số 18-KL/TW ngày 02 tháng 4 năm 2026 của Hội nghị
-lân thứ hai Bạn Cháp hành Trung ương Đảng khóa XIV về Kế hoạch phát
-triển kinh tế - xã hội, tài chính quốc gia và vay, trả nợ công, đầu tư công
-trung hạn 5 năm 2026- 2030 gắn với thực hiện mục tiêu phấn đấu tăng
-trưởng “2 con số”,
+Căn cứ Kết luận số 18-KL/TW ngày 02 tháng 4 năm 2026 của Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa XIV về Kế hoạch phát triển kinh tế - xã hội, tài chính quốc gia và vay, trả nợ công, đầu tư công trung hạn 5 năm 2026 - 2030 gắn với thực hiện mục tiêu phấn đấu tăng trưởng “2 con số”;
 
-Căn cứ Nghị quyết số 109/NO-CP ngày 16 tháng 4 năm 2026 của Chính phủ
-cập nhật, bồ sung Chương trình hành động của Chính phủ thực hiện Nghị quyết
-Đại hội đại biểu toàn quốc lân thứ XIV của Đảng và Kết luận số \] ổ-KL/TW của
-Trung ương về Kế hoạch phát triển kinh tế - xã hội, tài chính quốc gia và vay,
-trả nợ công, đầu tư công trung hạn 3 năm 2026 - 2030 gắn với thực hiện mục
-tiêu phần đầu tăng trưởng “2 con số”;
+Căn cứ Nghị quyết số 109/NQ-CP ngày 16 tháng 4 năm 2026 của Chính phủ cập nhật, bổ sung Chương trình hành động của Chính phủ thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng và Kết luận số 18-KL/TW của Trung ương về Kế hoạch phát triển kinh tế - xã hội, tài chính quốc gia và vay, trả nợ công, đầu tư công trung hạn 5 năm 2026 - 2030 gắn với thực hiện mục tiêu phấn đấu tăng trưởng “2 con số”;
 
-Theo đề nghị của Bộ trưởng Bộ Khoa học và Công nghệ tại Tờ trình số
-158/77T-BKHCN ngày 28 tháng 7 năm 2026 và Văn bản sô 6576/BKHCN-
-CNCMTT ngày 26 tháng 8 năm 2026.
+Theo đề nghị của Bộ trưởng Bộ Khoa học và Công nghệ tại Tờ trình số 158/TTr-BKHCN ngày 28 tháng 7 năm 2026 và Văn bản số 6576/BKHCN-CNCNTT ngày 26 tháng 8 năm 2026.
 
 ### Trang 2 · OCR
 
@@ -114,26 +107,26 @@ QUYẾT ĐỊNH:
 Điều 1. Ban hành Chiến lược quốc gia về trí tuệ nhân tạo đến năm
 2030, tầm nhìn đến năm 2045 (sau đây viết tắt là Chiến lược)
 
-I. QUAN ĐIỀM
+I. QUAN ĐIỂM
 
-\1. Chuyên từ tư duy nghiên cứu, phát triển và ứng dụng trí tuệ nhân tạo
-(Sau đây viết tắt là AI) sang nghiên cứu, phát triển AI và chuyên đồi toàn diện
-quốc gia bằng AI (chuyển đồi AI quốc gia). Chuyển mạnh từ cách tiếp cận đưa
+\1. Chuyển từ tư duy nghiên cứu, phát triển và ứng dụng trí tuệ nhân tạo
+(Sau đây viết tắt là AI) sang nghiên cứu, phát triển AI và chuyển đổi toàn diện
+quốc gia bằng AI (chuyển đổi AI quốc gia). Chuyển mạnh từ cách tiếp cận đưa
 AI vào sản phẩm, dịch vụ, quy trình và hệ thống sang lấy AI làm năng lực cốt
 lõi ngay từ khâu xác định bài toán, thiết kế, tổ chức và vận hành. AI trở thành
 động lực quan trọng đề tái thiết kế phương thức quản trị, sản xuất, kinh doanh
-và cung cấp dịch vụ; thúc đầy tăng năng suất, nâng cao hiệu quả quản trị quốc
-gia, năng lực cạnh tranh của doanh nghiệp, đồi mới sáng tạo và hình thành các
+và cung cấp dịch vụ; thúc đẩy tăng năng suất, nâng cao hiệu quả quản trị quốc
+gia, năng lực cạnh tranh của doanh nghiệp, đổi mới sáng tạo và hình thành các
 sản phẩm, dịch vụ, mô hình kinh doanh mới. Lấy nhân lực, hạ tầng và dữ liệu
 làm nền tảng: lấy thể chế và quản trị AI làm đột phá.
 
 \2. Chiến lược quốc gia về AI là chiến lược lớn của Đảng và Nhà nước, bảo
 đảm sự lãnh đạo thống nhất của Đảng, quản lý tập trung, thống nhất của Nhà
 nước; phát huy vai trò chỉ đạo của Ban Chỉ đạo Trung ương về phát triển khoa
-học, công nghệ, đồi mới sáng tạo và chuyền đồi số từ trung ương đến địa phương,
+học, công nghệ, đổi mới sáng tạo và chuyển đổi số từ trung ương đến địa phương,
 phân công rõ trách nhiệm, gắn trách nhiệm người đứng đầu với kết quả chuyên
 đồi AI. Đồng thời, hoàn thiện thể chế và quản trị AI an toàn, tin cậy, lấy con người
-làm trung tâm. Bảo đảm cân bằng giữa thúc đầy đồi mới sáng tạo, chuyên đồi AI
+làm trung tâm. Bảo đảm cân bằng giữa thúc đẩy đổi mới sáng tạo, chuyển đổi AI
 quốc gia với yêu cầu an toàn, an ninh, đạo đức, trách nhiệm giải trình và bảo vệ
 quyền, lợi ích hợp pháp của tổ chức, cá nhân và lợi ích quốc gia.
 
@@ -164,11 +157,11 @@ mở, mô hình có trọng số mở và các giải pháp cho phép kiểm tra
 khai độc lập, từng bước giảm phụ thuộc vào bên ngoài.
 
 \5. Doanh nghiệp AI Việt Nam là lực lượng chủ lực trong nghiên cứu, phát
-triển, triển khai và chuyền đồi AI quốc gia. Khuyến khích doanh nghiệp chuyển
+triển, triển khai và chuyển đổi AI quốc gia. Khuyến khích doanh nghiệp chuyển
 từ tích hợp thêm AI vào sản phẩm, dịch vụ và quy trình hiện có sang thiết kế
 sản phẩm, dịch vụ, mô hình kinh doanh và phương thức quản trị lấy AI làm nền
 tảng ngay từ đầu; phát triển doanh nghiệp vận hành dựa trên AI (AI-native) và
-các sản phẩm, nền tảng, dịch vụ, giải pháp AI “Make in Viet Nam”. Thúc đầy
+các sản phẩm, nền tảng, dịch vụ, giải pháp AI “Make in Viet Nam”. Thúc đẩy
 thương mại hóa, phổ cập AI, từng bước làm chủ công nghệ lõi, xây dựng hệ
 sinh thái AI Việt Nam có năng lực cạnh tranh, mở rộng thị trường trong nước,
 khu vực và quốc tế.
@@ -176,7 +169,7 @@ khu vực và quốc tế.
 \6. Hợp tác quốc tế về AI phải gắn với nâng cao năng lực nội sinh và bảo
 đảm tự chủ chiến lược quốc gia. Chủ động tiếp thu có chọn lọc tri thức, công
 nghệ, kinh nghiệm quản trị, tiêu chuẩn, nhân lực, nguồn lực đầu tư và thị trường
-toàn cầu; thúc đầy đồng nghiên cứu, đồng phát triển, chuyển giao công nghệ và
+toàn cầu; thúc đẩy đồng nghiên cứu, đồng phát triển, chuyển giao công nghệ và
 tham gia sâu vào chuỗi giá trị AI toàn cầu. Hợp tác quốc tế phải góp phần nâng
 cao năng lực làm chủ các công nghệ AI cốt lõi, đa dạng hóa đối tác, nền tảng,
 nguồn công nghệ và chuỗi cung ứng: không phụ thuộc vào một thị trường, một
@@ -252,12 +245,12 @@ tích hợp AI phục vụ phân tích, dự báo, cảnh báo, giám sát và h
 
 ### Trang 5 · OCR
 
-\- Phát triển tối thiều 05 nền tảng AI dùng chung quốc gia.
+\- Phát triển tối thiểu 05 nền tảng AI dùng chung quốc gia.
 
 \- Hình thành tối thiểu 10 thương hiệu AI của Việt Nam có năng lực cạnh
 tranh trên thị trường khu vực và quốc tế.
 
-\- Phát triển tối thiều 08 mô hình AI tiếng Việt gồm:
+\- Phát triển tối thiểu 08 mô hình AI tiếng Việt gồm:
 
 \+ Tối thiểu 02 mô hình nhỏ, dưới 07 tỷ tham số, phù hợp triển khai trên
 thiết bị biên, máy tính cá nhân và các nhiệm vụ chuyên biệt;
@@ -265,7 +258,7 @@ thiết bị biên, máy tính cá nhân và các nhiệm vụ chuyên biệt;
 \+ Tối thiểu 02 mô hình vừa, từ 07 tỷ đến dưới 70 tỷ tham số, phù hợp
 với nhu cầu của doanh nghiệp và các bài toán chuyên ngành;
 
-\+ Tối thiều 02 mô hình lớn, từ 70 tỷ đến dưới 300 tỷ tham số, có năng
+\+ Tối thiểu 02 mô hình lớn, từ 70 tỷ đến dưới 300 tỷ tham số, có năng
 lực tổng quát cao, phục vụ các bài toán quy mô lớn;
 
 \+ Tối thiểu 02 mô hình rất lớn, từ 300 tỷ tham số trở lên, định hướng
@@ -285,7 +278,7 @@ năng triển khai, vận hành và ứng dụng AI trong các ngành, lĩnh v�
 \- Tối thiểu 10 triệu lao động đã qua đào tạo được trang bị kỹ năng sử dụng
 AI cơ bản.
 
-\- Tối thiều 500.000 doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã
+\- Tối thiểu 500.000 doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã
 được hỗ trợ sản phẩm, giải pháp tích hợp AI.
 
 d) Đầu vào
@@ -309,7 +302,7 @@ dữ liệu dùng chung thuộc danh mục được phê duyệt hoàn thành vi
 chuẩn hóa, làm sạch, sẵn sàng khai thác cho AI.
 
 \- 100% các cơ quan nhà nước câp bộ, cấp tỉnh mở và cung cấp dữ liệu mở
-bảo đảm chât lượng.
+bảo đảm chất lượng.
 
 \3. Tầm nhìn đến năm 2045
 
@@ -362,10 +355,10 @@ h) Tổ chức thực hiện chính sách thu hút nhân tài về AI.
 \2. Trụ cột 2. Dữ liệu, mô hình AI
 
 Phát triển dữ liệu, hạ tầng dữ liệu và mô hình AI làm nền tảng cho nghiên
-cứu, phát triển, huấn luyện, kiểm thử, đánh giá và triên khai AI.
+cứu, phát triển, huấn luyện, kiểm thử, đánh giá và triển khai AI.
 
 a) Phát triển, mở, chia sẻ cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên
-ngành, cơ sở dữ liệu dùng chung và các bộ dữ liệu lớn, chât lượng cao phục vụ
+ngành, cơ sở dữ liệu dùng chung và các bộ dữ liệu lớn, chất lượng cao phục vụ
 nghiên cứu, phát triển, huần luyện, kiểm thử, đánh giá và triển khai mô hình AI.
 
 b) Phát triển công nghệ gán nhấn, tổng hợp, xử lý, phân tích dữ liệu.
@@ -391,7 +384,7 @@ liệu AI, bảo đảm năng lực tính toán phục vụ quản lý nhà nư�
 mới sáng tạo và triển khai AI.
 
 a) Phát triển hạ tầng AI phục vụ quản lý nhà nước.
-b) Phát triển hạ tầng AI phục vụ nghiên cứu, phát triển và đồi mới sáng tạo.
+b) Phát triển hạ tầng AI phục vụ nghiên cứu, phát triển và đổi mới sáng tạo.
 
 c) Phát triển hạ tầng AI gồm hạ tầng điện toán đám mây, điện toán đám
 mây lai, đa đám mây cho AI; AI biên; AI trên thiết bị đầu cuối; AI kết hợp
@@ -412,7 +405,7 @@ HPC; bảo đảm đến năm 2030 công suất điện sạch cho trung tâm d�
 
 \4. Trụ cột 4. Nghiên cứu, phát triển AI và làm chủ công nghệ AI
 
-Thúc đầy nghiên cứu, phát triển và làm chủ công nghệ AI, hình thành sản
+Thúc đẩy nghiên cứu, phát triển và làm chủ công nghệ AI, hình thành sản
 phầm, dịch vụ AI Make in Viet Nam và năng lực công nghệ lõi phục vụ các bài
 toán lớn của đất nước.
 
@@ -496,7 +489,7 @@ công nghiệp, khu công nghệ cao, khu công nghệ số tập trung.
 
 \6. Trụ cột 6. AI cho các ngành, lĩnh vực
 
-Thúc đầy chuyển đổi AI toàn diện trong các ngành, lĩnh vực; tập trung
+Thúc đẩy chuyển đổi AI toàn diện trong các ngành, lĩnh vực; tập trung
 
 phát triển một số ngành, lĩnh vực trọng điểm có tác động lớn đến năng suất,
 tăng trưởng, năng lực cạnh tranh quốc gia, an sinh xã hội và đời sống người dân.
@@ -564,9 +557,9 @@ tải, tối ưu tải trọng, tối ưu tồn kho, điều phối phương ti�
 JI
 
 lý đơn hàng, dự báo gián đoạn chuôi cung ứng, cảnh báo rủi ro, giảm thời gian
-giao nhận, giảm chi phí vận hành và nâng cao chât lượng dịch vụ logistics.
+giao nhận, giảm chi phí vận hành và nâng cao chất lượng dịch vụ logistics.
 
-\- Thúc đầy liên thông dữ liệu giữa doanh nghiệp logistics, doanh nghiệp
+\- Thúc đẩy liên thông dữ liệu giữa doanh nghiệp logistics, doanh nghiệp
 sản xuất, doanh nghiệp thương mại điện tử, cảng biến, sân bay, kho vận, hải
 quan, cơ quan quản lý nhà nước và các nền tảng số liên quan để hình thành hệ
 sinh thái logistics và chuỗi cung ứng thông minh, minh bạch, an toàn, có khả
@@ -584,7 +577,7 @@ giải pháp AI phục vụ thu thập, kết nối, phân tích, dự báo, gi�
 điều hành và hỗ trợ ra quyết định.
 
 \- Phát triển, triển khai, sử dụng AI nhằm nâng cao an toàn, hiệu quả quản
-lý, khai thác và vận hành; thúc đầy sử dụng năng lượng tiết kiệm, hiệu quả,
+lý, khai thác và vận hành; thúc đẩy sử dụng năng lượng tiết kiệm, hiệu quả,
 giảm phát thải và chuyên đổi xanh trong giao thông vận tải.
 
 đ) AI cho nông nghiệp
@@ -612,9 +605,9 @@ chuẩn xanh và yêu cầu của thị trường xuất khẩu.
 
 12
 
-\- Ưu tiên chuyên đôi AI đôi với các ngành hàng có giá trị xuất khẩu cao,
+\- Ưu tiên chuyển đổi AI đôi với các ngành hàng có giá trị xuất khẩu cao,
 vùng Đông băng sông Cửu Long, vùng chịu tác động lớn của biên đôi khí hậu
-và các địa bàn có nhu câu câp thiệt về chuyên đôi mô hình sản xuất nông nghiệp.
+và các địa bàn có nhu câu câp thiệt về chuyển đổi mô hình sản xuất nông nghiệp.
 
 e) AI cho tài chính
 
@@ -637,7 +630,7 @@ g) AI cho ngân hàng
 và tự động hóa quy trình nghiệp vụ; nâng cao hiệu quả hoạt động, chất lượng
 dịch vụ và khả năng tiếp cận dịch vụ ngân hàng của người dân, doanh nghiệp.
 
-\- Thúc đầy nghiên cứu và triển khai AI và các công nghệ số trong cung
+\- Thúc đẩy nghiên cứu và triển khai AI và các công nghệ số trong cung
 ứng sản phẩm, dịch vụ ngân hàng: phân tích, dự đoán nhu cầu, tối ưu hóa hành
 trình, trải nghiệm khách hàng: phát hiện gian lận, lưu trữ thông tin, phân tích
 dữ liệu; tối ưu hóa quy trình nghiệp vụ nội bộ, tiết giảm chỉ phí và cung cấp các
@@ -667,7 +660,7 @@ và tối ưu hoạt động kinh doanh trên các nền tảng số.
 nhái, hành vi bất thường, đánh giá tín nhiệm giao dịch, bảo vệ người tiêu dùng và
 nâng cao hiệu quả quản lý nhà nước đối với hoạt động thương mại điện tử.
 
-\- Thúc đầy kết nối dữ liệu giữa thương mại điện tử, logistics, thanh toán
+\- Thúc đẩy kết nối dữ liệu giữa thương mại điện tử, logistics, thanh toán
 số, truy xuất nguồn góc, quản lý thị trường và thuế để phát triển hệ sinh thái
 kinh doanh số minh bạch, an toàn và hiệu quả.
 
@@ -688,7 +681,7 @@ năng lượng tái tạo, tối ưu vận hành nguồn điện, lưới điệ
 lưu trữ năng lượng, quản lý nhu cầu điện, tiết kiệm năng lượng và nâng cao độ
 tin cậy của hệ thống điện.
 
-\- Thúc đầy phát triển, triển khai, sử dụng AI trong quản lý năng lượng tại
+\- Thúc đẩy phát triển, triển khai, sử dụng AI trong quản lý năng lượng tại
 khu công nghiệp, khu công nghệ cao, khu công nghệ số tập trung, trung tâm dữ
 liệu, tòa nhà, đô thị và các cơ sở tiêu thụ điện lớn; gắn phát triển hạ tầng AI với
 sử dụng năng lượng hiệu quả, xanh và bền vững.
@@ -785,7 +778,7 @@ AI đối với việc làm, thu nhập, phúc lợi xã hội.
 
 \- Phát triển, triển khai, sử dụng AI trong kết nối cung - cầu lao động, tư
 vấn việc làm, xây dựng lộ trình đào tạo lại, đào tạo nâng cao kỹ năng và hỗ trợ
-người lao động thích ứng với chuyên đồi AI.
+người lao động thích ứng với chuyển đổi AI.
 
 \- Phát triển, triển khai, sử dụng AI trong quản lý chính sách an sinh xã hội,
 xác định nhu cầu hỗ trợ, phân tích đối tượng thụ hưởng, cung cấp dịch vụ an sinh
@@ -826,7 +819,7 @@ mình và nâng cao trải nghiệm của người dân, khán giả, người h
 quảng bá, xúc tiền du lịch; phân tích dữ liệu du lịch, dự báo nhu cầu, phân tích
 dòng khách, cá thể hóa trải nghiệm du khách, hỗ trợ lập kế hoạch hành trình,
 cung cấp thông tin điểm đến, tối ưu dịch vụ và nâng cao chất lượng quản lý
-điểm đến; thúc đầy kết nối dữ liệu giữa du lịch, văn hóa, giao thông, lưu trú,
+điểm đến; thúc đẩy kết nối dữ liệu giữa du lịch, văn hóa, giao thông, lưu trú,
 thương mại, dịch vụ và phản hồi của du khách để hình thành hệ sinh thái du
 lịch thông minh, an toàn, thuận tiện và có khả năng cạnh tranh.
 
@@ -875,7 +868,7 @@ và nâng cao khả năng chống chịu của đô thị, khu công nghiệp, k
 cao, khu công nghệ số tập trung và các địa bàn chịu tác động lớn của thiên tai,
 biến đồi khí hậu.
 
-\- Thúc đầy liên thông dữ liệu môi trường, đô thị, giao thông, năng lượng,
+\- Thúc đẩy liên thông dữ liệu môi trường, đô thị, giao thông, năng lượng,
 tài nguyên nước, khí tượng thủy văn, đất đai, xây dựng và dân cư đề hình thành
 hệ sinh thái quản lý môi trường xanh và đô thị thông minh dựa trên dữ liệu, vận
 hành theo thời gian thực.
@@ -911,7 +904,7 @@ khai, duy trì sử dụng sản phẩm, dịch vụ, giải pháp AI và đo l�
 thực tế.
 
 a) Xây dựng và triển khai các Chương trình hỗ trợ doanh nghiệp nhỏ và
-vừa, hộ kinh doanh, hợp tác xã chuyền đổi bằng AI nhằm hỗ trợ triển khai, sử
+vừa, hộ kinh doanh, hợp tác xã chuyển đổi bằng AI nhằm hỗ trợ triển khai, sử
 dụng sản phẩm, dịch vụ, giải pháp AI; dịch vụ điện toán đám mây; hỗ trợ
 chuyên đổi AI, chuẩn hóa dữ liệu, đào tạo, tích hợp, vận hành và duy trì ứng
 dụng AI trong quản trị, sản xuất, kinh doanh và cung cấp dịch vụ. Kết quả triển
@@ -952,13 +945,13 @@ tác đồng đầu tư giữa Nhà nước, doanh nghiệp, cơ sở nghiên c�
 d) Phát triển các sản phẩm, dịch vụ, giải pháp AI Make in Viet Nam.
 
 đ) Ưu tiên sử dụng sản phẩm, dịch vụ AI Make in Viet Nam trong phạm
-vi các nhiệm vụ, dự án ứng dụng công nghệ thông tin, chuyên đôi sô, phát triển
-chính phủ số, kinh tế số và cung câp dịch vụ công.
+vi các nhiệm vụ, dự án ứng dụng công nghệ thông tin, chuyển đổi sô, phát triển
+chính phủ số, kinh tế số và cung cấp dịch vụ công.
 
-e) Kết nối thị trường và thúc đầy thương mại hóa sản phẩm, dịch vụ AI
+e) Kết nối thị trường và thúc đẩy thương mại hóa sản phẩm, dịch vụ AI
 thông qua việc phát triển các nền tảng kết nối cung - câu công nghệ.
 
-g) Thúc đầy hợp tác giữa doanh nghiệp, tổ chức khoa học và công nghệ,
+g) Thúc đẩy hợp tác giữa doanh nghiệp, tổ chức khoa học và công nghệ,
 cơ sở giáo dục đại học và nhà đầu tư.
 
 h) Phát triên các Cụm liên kêt AI.
@@ -1002,8 +995,8 @@ a) Tiếp tục hoàn thiện thể chế, chính sách, pháp luật, tạo hà
 lý thông thoáng nhằm phát triển nhanh và ứng dụng hiệu quả AI vào mọi mặt
 của đời sống kinh tế - xã hội.
 
-b) Rà soát, sửa đồi, bô sung các quy định pháp luật về AI đề thúc đầy phát
-triển và chuyển đồi AI quốc gia.
+b) Rà soát, sửa đồi, bô sung các quy định pháp luật về AI đề thúc đẩy phát
+triển và chuyển đổi AI quốc gia.
 
 c) Nghiên cứu, xây dựng chính sách ưu đãi về thuế, mặt bằng cho trung
 tâm dữ liệu, HPC phục vụ AI.
@@ -1016,7 +1009,7 @@ số, mua sắm công, hợp tác công tư và các cơ chế tạo lập thị
 huy vai trò Nhà nước là khách hàng lớn, người dẫn dắt thị trường và người sử
 dụng đầu tiên đối với sản phẩm, nền tảng, dịch vụ AI Make in Viet Nam; áp
 
-dụng cơ chế ưu đãi trong lựa chọn nhà thầu; thúc đầy đầu tư theo phương thức
+dụng cơ chế ưu đãi trong lựa chọn nhà thầu; thúc đẩy đầu tư theo phương thức
 đối tác công - tư.
 
 ### Trang 20 · OCR
@@ -1025,7 +1018,7 @@ dụng cơ chế ưu đãi trong lựa chọn nhà thầu; thúc đầy đầu t
 
 e) Tiếp tục hoàn thiện cơ chế thử nghiệm có kiểm soát đối với hệ thống
 AI cho phép triển khai thí điểm trong phạm vi, thời gian và điều kiện xác định
-đề đánh giá tác động, hoàn thiện chính sách, thúc đầy đổi mới sáng tạo, thương
+đề đánh giá tác động, hoàn thiện chính sách, thúc đẩy đổi mới sáng tạo, thương
 mại hóa công nghệ và phát triển các ngành kinh tế mới.
 
 g) Xây dựng cơ chế, chính sách kiểm soát luồng dữ liệu trong hoạt động AI
@@ -1038,13 +1031,13 @@ an ninh không gian mạng, dữ liệu cá nhân và thông tin chiến lược
 a) Việc tổ chức thực hiện Chiến lược phải bảo đảm sự lãnh đạo thống nhất
 của Đảng, quản lý tập trung, thống nhất của Nhà nước; phát huy vai trò chỉ đạo
 của Ban Chỉ đạo Trung ương về phát triển khoa học, công nghệ, đổi mới sáng
-tạo và chuyền đồi số từ trung ương đến địa phương, phân công rõ trách nhiệm,
+tạo và chuyển đổi số từ trung ương đến địa phương, phân công rõ trách nhiệm,
 gắn trách nhiệm người đứng đầu với kết quả thực hiện các mục tiêu, chỉ tiêu,
-nhiệm vụ chuyền đổi AI được giao.
+nhiệm vụ chuyển đổi AI được giao.
 
 b) Người đứng đầu cơ quan của Đảng, Quốc hội, tổ chức chính trị - xã hội
 trực tiếp chỉ đạo, tổ chức thực hiện và chịu trách nhiệm trước Ban Chỉ đạo Trung
-ương về phát triển khoa học, công nghệ, đôi mới sáng tạo và chuyền đồi số.
+ương về phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số.
 
 c) Người đứng đầu bộ, ngành, địa phương trực tiếp chỉ đạo, tổ chức thực
 hiện và chịu trách nhiệm trước Chính phủ, Thủ tướng Chính phủ về kết quả thực
@@ -1075,7 +1068,7 @@ a) Nhà nước bảo đảm kinh phí để thực hiện các nhiệm vụ, gi
 Chiến lược do Nhà nước đặt hàng, giao nhiệm vụ, đầu thầu thực hiện.
 
 b) Triển khai hình thức hợp tác công - tư và thu hút các quỹ đầu tư quốc
-tế đề huy động thêm nguồn lực phục vụ nghiên cứu, phát triên và triên khai AI.
+tế đề huy động thêm nguồn lực phục vụ nghiên cứu, phát triển và triển khai AI.
 
 c) Nghiên cứu đề xuất cơ chế tín dụng ưu đãi cho nghiên cứu, phát triển,
 sử dụng AI; cơ chế hỗ trợ lãi suất cho nghiên cứu, phát triển, ứng dụng và quản
@@ -1083,7 +1076,7 @@ lý AI thông qua các quỹ tài chính nhà nước ngoài ngân sách, Quỹ 
 khoa học và công nghệ Quốc gia, Quỹ Đồi mới công nghệ quốc gia.
 
 d) Nghiên cứu cơ chế hỗ trợ lãi suất cho nghiên cứu, phát triển, ứng dụng
-và quản lý AI thông qua các Quỹ phát triển khoa học và công nghệ và đồi mới
+và quản lý AI thông qua các Quỹ phát triển khoa học và công nghệ và đổi mới
 sáng tạo của bộ, cơ quan ngang bộ, cơ quan khác ở trung ương, Ủy ban nhân
 dân cấp tỉnh.
 
@@ -1142,7 +1135,7 @@ cận, mua chip AI, GPU, năng lực tính toán, thiêt lập hiện diện ở
 kết nối khách hàng, chuyên gia, vốn đầu tư, tiêu chuẩn, pháp lý và sở hữu trí tuệ.
 
 h) Rà soát, cập nhật bảo đảm các tiêu chuẩn quốc gia, quy chuẩn kỹ thuật
-quôc gia theo hướng hài hòa, phù hợp với tiêu chuẩn quốc tế về AI.
+quốc gia theo hướng hài hòa, phù hợp với tiêu chuẩn quốc tế về AI.
 
 i) Xây dựng tiêu chuẩn, quy chuẩn kỹ thuật ngành, tiêu chí kỹ thuật áp
 dụng cho sản phâm, dịch vụ ứng dụng AI trong các ngành, lĩnh vực.
@@ -1157,12 +1150,12 @@ a) Tổ chức truyền thông, phổ biến, giáo dục pháp luật, tập hu
 dung Luật và các văn bản quy định chỉ tiệt thi hành Luật Trí tuệ nhân tạo.
 
 b) Xây dựng và triển khai kế hoạch tuyên truyền nhằm nâng cao nhận
-thức, hiểu biết của toàn xã hội và thúc đầy sử dụng AI có trách nhiệm, tuân thủ
+thức, hiểu biết của toàn xã hội và thúc đẩy sử dụng AI có trách nhiệm, tuân thủ
 đạo đức về AI.
 
 c) Tổ chức các chương trình, hội thảo, hội nghị nhằm tuyên truyền, phổ
 biến về ý nghĩa, tầm quan trọng, tính tất yếu của việc nghiên cứu, phát triển và
-chuyền đồi AI.
+chuyển đổi AI.
 
 d) Xây dựng, ban hành hoặc lồng ghép hoạt động tuyên truyền nhằm thúc
 đầy nghiên cứu, phát triển, triển khai và sử dụng AI trong các chương trình, kế
@@ -1176,9 +1169,9 @@ hoạch có liên quan.
 
 a) Xây dựng, ban hành và định kỳ rà soát, cập nhật các chỉ tiêu đánh giá
 mức độ chuyển đối AI của bộ, ngành, địa phương và quốc gia phù hợp với
-Chiến lược, điều kiện thực tiễn và thông lệ quôc tê.
+Chiến lược, điều kiện thực tiễn và thông lệ quốc tê.
 
-b) Đánh giá chuyển đồi AI quốc gia và công bố công khai kết quả đánh
+b) Đánh giá chuyển đổi AI quốc gia và công bố công khai kết quả đánh
 giá định kỳ hằng năm làm căn cứ theo dõi, đôn đốc, điều chỉnh Chiến lược,
 làm cơ sở theo dõi, đôn đốc, đánh giá kết quả thực hiện, xem xét biểu dương,
 khen thưởng.
@@ -1188,19 +1181,19 @@ lường, giám sát, đánh giá được các mục tiêu, kêt quả thực h
 lược trên môi trường số, bảo đảm tự động tôi đa, kịp thời, công khai, mình bạch.
 
 d) Nghiên cứu, khảo sát, xây dựng, đề xuất, công bố các mô hình chuyên
-đổi AI mới, mô hình chuyển đồi AI thành công đề phát triển, phổ biến; xuất
+đổi AI mới, mô hình chuyển đổi AI thành công đề phát triển, phổ biến; xuất
 bản tài liệu hướng dẫn, số tay, tài liệu tham khảo kinh nghiệm quản lý nhà nước
 về AI tại các quốc gia phát triển.
 
 V. KINH PHÍ THỰC HIỆN
 \1. Kinh phí để thực hiện Chiến lược quốc gia về AI bao gồm:
 
-a) Nguồn vốn từ ngân sách nhà nước cho khoa học, công nghệ, đồi mới
+a) Nguồn vốn từ ngân sách nhà nước cho khoa học, công nghệ, đổi mới
 sáng tạo và chuyên đổi số theo quy định của pháp luật về ngân sách nhà nước,
-khoa học, công nghệ và đổi mới sáng tạo, chuyển đồi số và các quy định pháp
+khoa học, công nghệ và đổi mới sáng tạo, chuyển đổi số và các quy định pháp
 luật có liên quan; trong đó, ưu tiên sử dụng các Quỹ Phát triển khoa học và công
 nghệ Quốc gia, Quỹ Đồi mới công nghệ quốc gia, Quỹ phát triển khoa học và
-công nghệ và đồi mới sáng tạo của bộ, cơ quan ngang bộ, cơ quan khác ở trung
+công nghệ và đổi mới sáng tạo của bộ, cơ quan ngang bộ, cơ quan khác ở trung
 ương, Ủy ban nhân dân cấp tính.
 
 b) Nguồn ngân sách nhà nước chi đầu tư phát triển và chỉ thường xuyên
@@ -1246,7 +1239,7 @@ công nghệ hoặc địa chính trị; chủ trì tổ chức sơ kết, tổn
 chỉnh mục tiêu, chỉ tiêu, nhiệm vụ, giải pháp khi cần thiết.
 
 đ) Chủ trì tổ chức truyền thông, phổ biến, nâng cao nhận thức, đào tạo, bồi
-dưỡng năng lực chuyền đổi AI phục vụ thực hiện Chiên lược; xây dựng, tổ chức
+dưỡng năng lực chuyển đổi AI phục vụ thực hiện Chiên lược; xây dựng, tổ chức
 các sự kiện, giải thưởng nhằm thúc đây chuyền đối AI.
 
 e) Chịu trách nhiệm toàn diện trước Chính phủ, Thủ tướng Chính phủ về
@@ -1284,7 +1277,7 @@ vệ chủ quyền quốc gia, ứng dụng AI phục vụ an ninh, quốc phòn
 thông tin quân sự và nhiệm vụ lưỡng dụng.
 
 b) Bảo đảm an toàn, an ninh đôi với hệ thông AI có khả năng ảnh hưởng
-đên quôc phòng, an ninh, chủ quyên và lợi ích chiên lược của đât nước.
+đên quốc phòng, an ninh, chủ quyên và lợi ích chiên lược của đât nước.
 
 \5. Bộ Giáo dục và Đào tạo
 
@@ -1299,12 +1292,12 @@ a) Chủ trì, phối hợp với Bộ Khoa học và Công nghệ và các bộ
 liên quan triển khai công tác đôi ngoại phục vụ thực hiện Chiên lược, bảo đảm
 phù hợp với đường lối đối ngoại, cam kết quốc tế và lợiích quốc gia...
 
-b) Phối hợp thúc đầy hợp tác quốc tế về AI; hỗ trợ kết nối đối tác, nguồn lực
-quôc tê, mạng lưới người Việt Nam ở nước ngoài và sự tham gia của Việt Nam
+b) Phối hợp thúc đẩy hợp tác quốc tế về AI; hỗ trợ kết nối đối tác, nguồn lực
+quốc tê, mạng lưới người Việt Nam ở nước ngoài và sự tham gia của Việt Nam
 tại các diễn đàn, sáng kiến quốc tế về AI theo chức năng, nhiệm vụ được giao.
 
 c) Chỉ đạo, hướng dẫn các cơ quan đại diện Việt Nam ở nước ngoài hỗ trợ
-triên khai hoạt động đôi ngoại, quảng bá, kêt nôi hợp tác quôc tê về AI.
+triển khai hoạt động đôi ngoại, quảng bá, kêt nôi hợp tác quốc tê về AI.
 
 \7. Các cơ quan của Đảng, Quốc hội, Hội đồng nhân dân các cấp
 
@@ -1386,7 +1379,7 @@ kế hoạch triển khai Chiến lược toàn diện trong nội bộ doanh ng
 
 b) Khuyến khích các doanh nghiệp công nghệ số chủ động nghiên cứu,
 cập nhật xu hướng công nghệ số mới; tham gia góp ý, đề xuất cơ chế, chính
-sách, giải pháp chuyền đồi số; phối hợp với cơ quan nhà nước trong ứng dụng,
+sách, giải pháp chuyển đổi số; phối hợp với cơ quan nhà nước trong ứng dụng,
 thử nghiệm, chuyên giao, làm chủ công nghệ số tại Việt Nam.
 
 c) Doanh nghiệp công nghệ số tham gia tư vấn, xây dựng, triển khai kế
@@ -1414,12 +1407,12 @@ a) Chủ động tham gia thực hiện Chiến lược thông qua đầu tư, n
 phát triển, cung cấp sản phẩm, dịch vụ, nền tảng, giải pháp AI và các hoạt động
 hỗ trợ khác theo quy định của pháp luật.
 
-b) Phôi hợp với cơ quan nhà nước có thâm quyên trong việc triên khai các
+b) Phôi hợp với cơ quan nhà nước có thâm quyên trong việc triển khai các
 chương trình, đê án, nhiệm vụ, dự án thuộc Chiên lược; tham gia xây dựng, góp
 ý, phản biện, đê xuât sáng kiên nhăm nâng cao hiệu quả thực hiện Chiên lược.
 
 c) Tham gia truyền thông, đào tạo, bồi dưỡng kỹ năng AI, hỗ trợ cộng
-đồng, người dân, doanh nghiệp tiếp cận và sử dụng AI, thúc đầy văn hóa sử
+đồng, người dân, doanh nghiệp tiếp cận và sử dụng AI, thúc đẩy văn hóa sử
 dụng AI an toàn, có trách nhiệm.
 
 d) Tuân thủ các quy định của pháp luật về dữ liệu, trí tuệ nhân tạo, an ninh
@@ -1439,7 +1432,7 @@ năm 2021 của Thủ tướng Chính phủ ban hành Chiến lược quốc gia
 cứu, phát triển và ứng dụng Trí tuệ nhân tạo đến năm 2030.
 
 \3. Các nhiệm vụ, chương trình, đề án, dự án đang triển khai theo Quyết
-định số 127/QĐ- -TTg ngày 26 tháng 01 năm 2021 tiếp tục được thực hiện cho
+định số 127/QĐ-TTg ngày 26 tháng 01 năm 2021 tiếp tục được thực hiện cho
 đến khi hoàn thành hoặc được điều chỉnh, tích hợp theo Chiến lược này. Các
 cơ quan có trách nhiệm rà soát, điều chỉnh các nội dung không còn phù hợp,
 bảo đảm thống nhất với Quyết định này.
@@ -1474,26 +1467,24 @@ các Vụ, Cục, Công báo;
 
 ### Trang 29 · OCR
 
-Long MỤC TIÊU THUỘC CHIẾN LƯỢC
-L^\\Ñ 7 7ØUÓO GIÁ VỀ TRÍ TUỆ NHÂN TẠO
-\\\\?›: ĐÉN,ÑĂƒM 2030, TẦM NHÌN ĐẾN NĂM 2045
-x\~ \_tKếm theo Quyết định số 169/QĐ-TTg
-tháng 8 năm 2026 của Thủ tướng Chính phủ)
+Phụ lục I
+HỆ THỐNG MỤC TIÊU THUỘC CHIẾN LƯỢC QUỐC GIA VỀ TRÍ TUỆ NHÂN TẠO ĐẾN NĂM 2030, TẦM NHÌN ĐẾN NĂM 2045
+(Kèm theo Quyết định số 1671/QĐ-TTg ngày 28 tháng 8 năm 2026 của Thủ tướng Chính phủ)
 
-| STT | Chỉ tiêu cụ thế | Cơ quan chủ trì theo dõi, đánh giá | Cơ quan phối hợp thực hiện |
+| STT | Chỉ tiêu cụ thể | Cơ quan chủ trì theo dõi, đánh giá | Cơ quan phối hợp thực hiện |
 | --- | --- | --- | --- |
-| A. | MỤC TIỂU ĐÉN NĂM 2030 |  |  |
-| L | Tác động quốc gia |  |  |
-| 1. | Việt Nam thuộc nhóm 3 nước dẫn đâu khu vực Đông Nam A về nghiên cứu và phát triên AI | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| A. | MỤC TIÊU ĐẾN NĂM 2030 |  |  |
+| I. | Tác động quốc gia |  |  |
+| 1. | Việt Nam thuộc nhóm 3 nước dẫn đầu khu vực Đông Nam Á về nghiên cứu và phát triển AI | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
 | 2. | Quy mô nền kinh tế AI tương đương khoảng 6% GDP | Bộ Khoa học và Công nghệ | Bộ Tài chính, các bộ, ngành, địa phương |
-| oF | Năng suất lao động trong các ngành, lĩnh vực ứng dụng AI tăng tôi thiêu 10- 15% | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 3. | Năng suất lao động trong các ngành, lĩnh vực ứng dụng AI tăng tối thiểu 10- 15% | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
 | 4. | Kim ngạch xuất khẩu sản phẩm, dịch vụ và giải pháp tích hợp AI đạt khoảng 05 tỷ USD | Bộ Tài chính | Bộ Khoa học và Công nghệ |
-| Il. | Kết quả |  |  |
-| 3 | 60% doanh nghiệp có ứng dụng AI ghi nhận tăng năng suât, giảm chi phí, tăng doanh thu | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| 6. | 100% cán bộ, công chức, viên chức sử dụng nên tảng AI trong công việc hăng tuân | Bộ Nội Vụ | Bộ Khoa học và Công nghệ, các bộ, ngành, địa phương |
-| y 5 | 60% quyết định chỉ đạo, điều hành của cơ quan nhà nước được hô trợ bởi dữ liệu và AI | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| 8. | Mức độ hài lòng của người dân, tổ chức đối với dịch vụ công được hỗ trợ bởi AI tăng tối thiều 30% so với năm 2026 | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| 9. | Công bồ khoa học quốc tế về AI tăng 10%/năm | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| II. | Kết quả |  |  |
+| 5. | 60% doanh nghiệp có ứng dụng AI ghi nhận tăng năng suất, giảm chi phí, tăng doanh thu | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 6. | 100% cán bộ, công chức, viên chức sử dụng nền tảng AI trong công việc hăng tuân | Bộ Nội Vụ | Bộ Khoa học và Công nghệ, các bộ, ngành, địa phương |
+| 7. | 60% quyết định chỉ đạo, điều hành của cơ quan nhà nước được hỗ trợ bởi dữ liệu và AI | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 8. | Mức độ hài lòng của người dân, tổ chức đối với dịch vụ công được hỗ trợ bởi AI tăng tối thiểu 30% so với năm 2026 | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 9. | Công bố khoa học quốc tế về AI tăng 10%/năm | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
 | 10. | Số lượng đơn đăng ký sáng chế, văn bằng bảo hộ sáng chế liên quan đến AI của người Việt Nam tăng trung bình 16 - 18%/năm | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
 
 ### Trang 30 · OCR
@@ -1502,20 +1493,20 @@ tháng 8 năm 2026 của Thủ tướng Chính phủ)
 
 | Cột 1 | Cột 2 | Cột 3 | Cột 4 |
 | --- | --- | --- | --- |
-| LI. | Tỷ lệ khai thác thương mại các sáng chê được câp văn băng bảo hộ đạt 8 - 10%. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 11. | Tỷ lệ khai thác thương mại các sáng chế được cấp văn bằng bảo hộ đạt 8 - 10%. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
 | 12. | Có ít nhất 100 doanh nghiệp khởi nghiệp sáng tạo về AI đạt giá trị doanh nghiệp trên 10 triệu USD | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| Hil. | Sản phâm đâu ra |  |  |
-| 13. | 100% bộ, ngành. địa phương ban hành kê hoạch triên khai Chiên lược | Các bộ, cơ quan ngang bộ, UBND câp tỉnh | Bộ Khoa học và Công nghệ |
-| 14. | 100% dịch vụ công trực tuyến được tích hợp, hô trợ bởi AI | Bộ Khoa học và Công nghệ | Các bộ. ngành, địa phương |
-| 15. | 100% hồ sơ TTHC được hỗ trợ xử lý băng AI | Bộ Tư pháp | Các bộ. ngành, địa phương |
+| III. | Sản phẩm đầu ra |  |  |
+| 13. | 100% bộ, ngành, địa phương ban hành kế hoạch triển khai Chiên lược | Các bộ, cơ quan ngang bộ, UBND câp tỉnh | Bộ Khoa học và Công nghệ |
+| 14. | 100% dịch vụ công trực tuyến được tích hợp, hỗ trợ bởi AI | Bộ Khoa học và Công nghệ | Các bộ. ngành, địa phương |
+| 15. | 100% hồ sơ TTHC được hỗ trợ xử lý bằng AI | Bộ Tư pháp | Các bộ. ngành, địa phương |
 | 16. | 100% trung tâm điều hành thông minh cấp tỉnh được nâng cấp theo hướng tích hợp AI phục vụ phân tích, dự báo, cảnh báo, giám sát và hỗ trợ ra quyết định. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| 17. | Hình thành 01 nền tảng điều phối năng lực tính toán AI quôc gia | Bộ Khoa học và Công nghệ | Bộ Công an, các bộ, ngành, địa phương |
-| 18. | Hình thành 01 nền tảng đánh giá mô hình AI tiêng Việt | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| 19. | Phát triển tối thiểu 05 nền tảng AI dùng chung quôc gia | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| 20. | Hình thành tối thiểu 10 thương hiệu AI của Việt Nam có năng lực cạnh tranh khu vực và quôc tê | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| als | Phát triển tối thiều 08 mô hình AI tiêng Việt (02 nhỏ, 02 vừa, 02 lớn, 02 rât lớn) | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| pam | Đào tạo trình độ cao, chuyên sâu cho tối thiểu 10.000 người về AI, bao gồm nhà nghiên cứu, kỹ sư và chuyên gia ứng dụng có năng lực nghiên cứu, phát triển công nghệ, triển khai và dẫn dắt các hệ thống AI quy mô lớn | Bộ Giáo dục và Đào tạo | Bộ Khoa học và Công nghệ, các bộ, ngành, địa phương |
-| 23% | Đào tạo, phát triển tối thiểu 50.000 nhân lực trình độ đại học trở lên có năng lực ứng dụng AI trong các ngành, lĩnh vực trọng điểm | Bộ Giáo dục và Đào tạo | Các bộ, ngành, địa phương |
+| 17. | Hình thành 01 nền tảng điều phối năng lực tính toán AI quốc gia | Bộ Khoa học và Công nghệ | Bộ Công an, các bộ, ngành, địa phương |
+| 18. | Hình thành 01 nền tảng đánh giá mô hình AI tiếng Việt | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 19. | Phát triển tối thiểu 05 nền tảng AI dùng chung quốc gia | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 20. | Hình thành tối thiểu 10 thương hiệu AI của Việt Nam có năng lực cạnh tranh khu vực và quốc tê | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 21. | Phát triển tối thiểu 08 mô hình AI tiếng Việt (02 nhỏ, 02 vừa, 02 lớn, 02 rât lớn) | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 22. | Đào tạo trình độ cao, chuyên sâu cho tối thiểu 10.000 người về AI, bao gồm nhà nghiên cứu, kỹ sư và chuyên gia ứng dụng có năng lực nghiên cứu, phát triển công nghệ, triển khai và dẫn dắt các hệ thống AI quy mô lớn | Bộ Giáo dục và Đào tạo | Bộ Khoa học và Công nghệ, các bộ, ngành, địa phương |
+| 23. | Đào tạo, phát triển tối thiểu 50.000 nhân lực trình độ đại học trở lên có năng lực ứng dụng AI trong các ngành, lĩnh vực trọng điểm | Bộ Giáo dục và Đào tạo | Các bộ, ngành, địa phương |
 
 ### Trang 31 · OCR
 
@@ -1524,52 +1515,50 @@ tháng 8 năm 2026 của Thủ tướng Chính phủ)
 | Cột 1 | Cột 2 | Cột 3 | Cột 4 |
 | --- | --- | --- | --- |
 | 24. | Đào tạo, đào tạo lại, bồi dưỡng tối thiểu 500.000 người lao động có khả năng triển khai, vận hành và ứng dụng AI trong các ngành, lĩnh vực | Bộ Giáo dục và Đào tạo | Các bộ, ngành, địa phương |
-| 2. | Tối thiều 10 triệu lao động đã qua đào tạo được trang bị kỹ năng sử dụng AI cơ bản | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ Bộ Giáo dục và Đào tạo; các bộ, ngành, địa phương; doanh nghiệp |
-| 26. | Tối thiều 500.000 doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã được hỗ trợ sản phầm, giải pháp tích hợp AI | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| IV. | s \` Đâu vào |  |  |
-| 21s | Tổng đầu tư cho AI đạt 1 - 1,5% GDP hằng năm, bao gồm nguồn lực từ Nhà nước, doanh nghiệp trong và ngoài nước, quỹ đầu tư, hợp tác công - tư, nguồn vốn xã hội hóa và các nguồn hợp pháp khác, trong đó đầu tư từ ngân sách nhà nước cho AI đạt khoảng 0,6% tổng chỉ ngân sách nhà nước hằng năm | Bộ Khoa học và Công nghệ | Bộ Tài chính, các bộ, ngành, địa phương |
-| 28. | Tổng năng lực hạ tầng tính toán AI đạt \~560 EFLOPS BFEI6 (hoặc \~1.100 EFLOPS FP8), tổng công suất điện \~500 MW | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
-| 29. | Công suất điện cho trung tâm dữ liệu AI tăng ít nhât 3 lân so với năm 2025 | Bộ Công Thương | Các bộ, ngành, địa phương |
+| 25. | Tối thiểu 10 triệu lao động đã qua đào tạo được trang bị kỹ năng sử dụng AI cơ bản | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ, Bộ Giáo dục và Đào tạo; các bộ, ngành, địa phương; doanh nghiệp |
+| 26. | Tối thiểu 500.000 doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã được hỗ trợ sản phẩm, giải pháp tích hợp AI | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| IV. | Đầu vào |  |  |
+| 27. | Tổng đầu tư cho AI đạt 1 - 1,5% GDP hằng năm, bao gồm nguồn lực từ Nhà nước, doanh nghiệp trong và ngoài nước, quỹ đầu tư, hợp tác công - tư, nguồn vốn xã hội hóa và các nguồn hợp pháp khác, trong đó đầu tư từ ngân sách nhà nước cho AI đạt khoảng 0,6% tổng chi ngân sách nhà nước hằng năm | Bộ Khoa học và Công nghệ | Bộ Tài chính, các bộ, ngành, địa phương |
+| 28. | Tổng năng lực hạ tầng tính toán AI đạt \~560 EFLOPS BF16 (hoặc \~1.100 EFLOPS FP8), tổng công suất điện \~500 MW | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 29. | Công suất điện cho trung tâm dữ liệu AI tăng ít nhất 3 lần so với năm 2025 | Bộ Công Thương | Các bộ, ngành, địa phương |
 | 30. | 100% cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành trọng yếu và dữ liệu dùng chung thuộc danh mục được phê duyệt hoàn thành việc số hóa, chuẩn hóa, làm sạch, sẵn sàng khai thác cho AI | Bộ Công an | Các bộ, ngành, địa phương |
-| 31. | 100% cơ quan nhà nước cấp bộ, cấp tỉnh mở và cung câp dữ liệu mở bảo đảm chât lượng | Bộ Công an | Các bộ, ngành, địa phương |
-| B. | MỤC TIỂU ĐỀN NĂM 2045 |  |  |
-| 32. | Việt Nam thuộc nhóm 10 nước dẫn đâu châu A về năng lực nghiên cứu, phát triên AI và chuyên đôi AI quộc gia | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
+| 31. | 100% cơ quan nhà nước cấp bộ, cấp tỉnh mở và cung cấp dữ liệu mở bảo đảm chất lượng | Bộ Công an | Các bộ, ngành, địa phương |
+| B. | MỤC TIÊU ĐẾN NĂM 2045 |  |  |
+| 32. | Việt Nam thuộc nhóm 10 nước dẫn đầu châu Á về năng lực nghiên cứu, phát triển AI và chuyển đổi AI quốc gia | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |
 
 ### Trang 32 · OCR
 
-A⁄ đ Sẽ NA Phụ lụcH
-ch. MỤC CÁC NHIỆM VỤ, GIẢI PHÁP THỰC HIỆN CHIẾN LƯỢC
-\_\\\\ QUỐC GIAƒVÈ TRÍ TUỆ NHÂN TẠO ĐỀN NĂM 2030, TÂM NHÌN ĐẾN NĂM 2045
-$ đp e; DÁyết định số f6} /QĐ-TTg ngày ## tháng 8 năm 2026 của Thủ tướng Chính phủ)
-đã \* ó \_———
+Phụ lục II
+DANH MỤC CÁC NHIỆM VỤ, GIẢI PHÁP THỰC HIỆN CHIẾN LƯỢC QUỐC GIA VỀ TRÍ TUỆ NHÂN TẠO ĐẾN NĂM 2030, TẦM NHÌN ĐẾN NĂM 2045
+(Kèm theo Quyết định số 1671/QĐ-TTg ngày 28 tháng 8 năm 2026 của Thủ tướng Chính phủ)
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 | I. | Nhân lực AI và kỹ năng AI toàn dân |  |  |  |  |  |
-| i. | Tổ chức triển khai hiệu quả Chương trình quốc gia phát triển nhân lực AI; định kỳ rà soát, đánh giá, đề xuất sửa đi bồ sung Chương trình phù hợp thực tiễn. | Bộ Giáo dục và Đào tạo | Các bộ, ngành, địa phương | Các cơ sở đào tạo, doanh nghiệp, cơ sở nghiên cứu | 2026: Chương trình quốc gia phát triển nhân lực AI được phê duyệt. Triển khai, đánh giá Chương trình hàng năm. | 2026 - 2030 |
-| 2s | Đào tạo, đào tạo lại, bồi dưỡng các chuyên gia, kỹ sư trong các ngành, lĩnh vực kỹ năng chuyên ngành AI. | Các bộ, ngành, địa phương |  | Doanh nghiệp trong ngành, lĩnh vực | Báo cáo kết quả đào tạo, đào tạo lại, bồi dưỡng báo cáo cho bộ, ngành, địa phương quản lý. | 2026 - 2030 |
-| Bs | Xây dựng Đề án quốc gia đào tạo lạ, bôi dưỡng cho nhóm lao động nguy cơ bị AI thay thê. | Bộ Nội vụ | Các bộ, ngành, địa phương | Các cơ sở đào tạo, doanh nghiệp | 2027: Ban hành Đề án quốc gia đào tạo lại, bồi dưỡng cho nhóm lao động nguy cơ bị AI thay thế. | 2027 |
+| 1. | Tổ chức triển khai hiệu quả Chương trình quốc gia phát triển nhân lực AI; định kỳ rà soát, đánh giá, đề xuất sửa đi bồ sung Chương trình phù hợp thực tiễn. | Bộ Giáo dục và Đào tạo | Các bộ, ngành, địa phương | Các cơ sở đào tạo, doanh nghiệp, cơ sở nghiên cứu | 2026: Chương trình quốc gia phát triển nhân lực AI được phê duyệt. Triển khai, đánh giá Chương trình hàng năm. | 2026 - 2030 |
+| 2. | Đào tạo, đào tạo lại, bồi dưỡng các chuyên gia, kỹ sư trong các ngành, lĩnh vực kỹ năng chuyên ngành AI. | Các bộ, ngành, địa phương |  | Doanh nghiệp trong ngành, lĩnh vực | Báo cáo kết quả đào tạo, đào tạo lại, bồi dưỡng báo cáo cho bộ, ngành, địa phương quản lý. | 2026 - 2030 |
+| 3. | Xây dựng Đề án quốc gia đào tạo lại, bồi dưỡng cho nhóm lao động nguy cơ bị AI thay thê. | Bộ Nội vụ | Các bộ, ngành, địa phương | Các cơ sở đào tạo, doanh nghiệp | 2027: Ban hành Đề án quốc gia đào tạo lại, bồi dưỡng cho nhóm lao động nguy cơ bị AI thay thế. | 2027 |
 
 ### Trang 33 · OCR
 
 2
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 | 4. | Tô chức các khóa tập huân cho cán bộ, công chức, viên chức sử dụng AI. | Bộ Nội vụ | Các bộ, ngành, địa phương | Cơ sở giáo dục, doanh nghiệp công nghệ sỐ | Các khóa tập huần được tô chức hàng năm. | 2026- 2027 |
-| 3, | Đào tạo các chuyên gia về an ninh mạng và AI. | Bộ Công an | Bộ Khoa học và Công nghệ | Cơ sở giáo dục, doanh nghiệp công nghệ sỐ | Các khóa đào tạo được tổ chức hàng năm, số lượng chuyên gia được đào tạo. | 2026 - 2030 |
+| 5. | Đào tạo các chuyên gia về an ninh mạng và AI. | Bộ Công an | Bộ Khoa học và Công nghệ | Cơ sở giáo dục, doanh nghiệp công nghệ sỐ | Các khóa đào tạo được tổ chức hàng năm, số lượng chuyên gia được đào tạo. | 2026 - 2030 |
 | 6. | Phô cập AI toàn dân, toàn diện thông qua các khóa học đại trà trực tuyên mở (MOOCsS). | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp, tồ chức, cá nhân | Số lượng người tham gia các khóa học trên nên tảng. | 2026 - 2030 |
-| 1 | Phát triển mạng lưới chuyên gia AI người Việt toàn cầu, phát hiện và bồi dưỡng tài năng trẻ trong nghiên cứu và phát triển công nghệ AI. | Bộ Khoa học và Công nghệ |  | Cơ sở nghiên cứu, cơ SỞ giáo dục, cá nhân | Năm 2026, hình thành mạng lưới chuyên gia AI người Việt toàn cầu được hình thành. Phát triển mạng lưới chuyên gia trong các năm tiếp theo. | 2026 - 2030 |
+| 7. | Phát triển mạng lưới chuyên gia AI người Việt toàn cầu, phát hiện và bồi dưỡng tài năng trẻ trong nghiên cứu và phát triển công nghệ AI. | Bộ Khoa học và Công nghệ |  | Cơ sở nghiên cứu, cơ SỞ giáo dục, cá nhân | Năm 2026, hình thành mạng lưới chuyên gia AI người Việt toàn cầu được hình thành. Phát triển mạng lưới chuyên gia trong các năm tiếp theo. | 2026 - 2030 |
 | 8. | Tổ chức thực hiện chính sách thu hút nhân tài vê AI. | Bộ Khoa học và Công nghệ |  | Các bộ, ngành, địa phương, doanh nghiệp, cơ | Báo cáo về tình hình thu hút, trọng dụng nhân tài AI của các bộ, ngành, địa phương, doanh nghiệp, cơ sở | 2026 - 2030 |
 
 ### Trang 34 · OCR
 
 3
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | sở nghiên cứu, cơ SỞ giáo dục | nghiên cứu, cơ sở giáo dục |  |
-| Il. | Dữ liệu, mô hình AI |  |  |  |  |  |
+| II. | Dữ liệu, mô hình AI |  |  |  |  |  |
 | 9. | Phát triển, mở, chia sẻ cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành, cơ sở dữ liệu dùng chung và các bộ dữ liệu lớn, chất lượng cao phục vụ nghiên cứu, phát triển, huấn luyện, kiềm thử, đánh giá và triển khai mô hình AI. | Các bộ, ngành, địa phương | Bộ Công an; Bộ Khoa học và Công nghệ | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ SỞ giáo dục và các tổ chức, cá nhân có liên quan | Các cơ sở dữ liệu quốc gia cơ sở dữ liệu chuyên ngành, cơ sở dữ liệu dùng chung, các bộ dữ liệu lớn. | 2026- 2027 |
 | 10. | Phát triển công nghệ gán nhãn, tông hợp, xử lý, phân tích dữ liệu. | Bộ Khoa học và Công nghệ |  | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ SỞ giáo dục và các tổ chức, cá nhân có liên quan | Nền tảng/công cụ gán nhãn, tông hợp, xử lý, phân tích. | 2026 - 2030 |
 
@@ -1577,31 +1566,31 @@ $ đp e; DÁyết định số f6} /QĐ-TTg ngày ## tháng 8 năm 2026 của Th
 
 4
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quá | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
-| iH. | Phát triển thị trường dữ liệu, hạ tầng dữ liệu, nền tảng chia sẻ dữ liệu và sản phẩm, dịch vụ dữ liệu phục vụ AI. | Bộ Công an | Các bộ, ngành, địa phương | Doanh nghiệp, tổ chức, cá nhân | 2026: Hình thành thị trường dữ liệu, hạ tầng dữ liệu, nền tảng chia sẻ dữ liệu và sản phầm, dịch vụ dữ liệu phục vụ AI. | 2026-2030 |
+| 11. | Phát triển thị trường dữ liệu, hạ tầng dữ liệu, nền tảng chia sẻ dữ liệu và sản phẩm, dịch vụ dữ liệu phục vụ AI. | Bộ Công an | Các bộ, ngành, địa phương | Doanh nghiệp, tổ chức, cá nhân | 2026: Hình thành thị trường dữ liệu, hạ tầng dữ liệu, nền tảng chia sẻ dữ liệu và sản phẩm, dịch vụ dữ liệu phục vụ AI. | 2026-2030 |
 | 12. | Hoàn thiện cơ chế mở, chia sẻ, lưu thông, truy cập an toàn và liên thông dữ liệu, bảo đảm an ninh dữ liệu, chủ quyền dữ liệu quốc gia. | Bộ Công an | Các bộ, ngành, địa phương |  | Cơ chế chính sách được xây dựng và ban hành. | 2026 |
 | 13. | Hoàn thiện quy định về quyền tài sản đồi với dữ liệu, sở hữu trí tuệ và khai thác hợp pháp nội dung phục vụ AI. | Bộ Công an | Các bộ, ngành, địa phương |  | Quy định về quyền tài sản đối với dữ liệu, sở hữu trí tuệ và khai thác hợp pháp nội dung phục vụ AI được ban hành. | 2027 |
-| 14. | Phát triển, làm chủ và triển khai các mô hình AI có quy mô phù hợp, bao gồm mô hình nhỏ, mô hình vừa, mô hình lớn và mô hình chuyên ngành. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục đại học và các tổ chức, cá | Các mô hình AI tiếng Việt được phát triên. | 2026 - 2030 |
+| 14. | Phát triển, làm chủ và triển khai các mô hình AI có quy mô phù hợp, bao gồm mô hình nhỏ, mô hình vừa, mô hình lớn và mô hình chuyên ngành. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục đại học và các tổ chức, cá | Các mô hình AI tiếng Việt được phát triển. | 2026 - 2030 |
 
 ### Trang 36 · OCR
 
 5
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | nhân có liên quan |  |  |
-| 15. | Xây dựng bộ chuần đánh giá mô hình AI tiêng Việt. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ Sở giáo dục và các tổ chức, cá nhân có liên quan | Bộ chuẩn đánh giá mô hình AI tiêng Việt được ban hành. | 2027 |
-| Il. | Hạ tầng AI |  |  |  |  |  |
+| 15. | Xây dựng bộ chuần đánh giá mô hình AI tiếng Việt. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ Sở giáo dục và các tổ chức, cá nhân có liên quan | Bộ chuẩn đánh giá mô hình AI tiếng Việt được ban hành. | 2027 |
+| III. | Hạ tầng AI |  |  |  |  |  |
 | 16. | Phát triển hạ tầng AI |  |  |  |  |  |
 | 16.1. | Phát triển hạ tầng AI phục vụ quản lý nhà nước. | Bộ Công an |  | Doanh nghiệp viễn thông, doanh nghiệp công nghệ sỐ | 2026: Nghiên cứu xây dựng hạ tầng AI phục vụ quản lý nhà nước; tiếp tục phát triển trong các năm tiếp theo. | 2026 - 2030 |
-| 16.2. | Phát triển hạ tầng AI phục vụ nghiên cứu, phát triên và đôi mới sáng tạo. | Bộ Khoa học và Công nghệ |  | Doanh nghiệp viễn thông, doanh nghiệp | 2026: Nghiên cứu, xây dựng hạ tầng AI phục vụ R&amp;D và đổi mới sáng tạo được triển | 2026 - 2030 |
+| 16.2. | Phát triển hạ tầng AI phục vụ nghiên cứu, phát triển và đổi mới sáng tạo. | Bộ Khoa học và Công nghệ |  | Doanh nghiệp viễn thông, doanh nghiệp | 2026: Nghiên cứu, xây dựng hạ tầng AI phục vụ R&amp;D và đổi mới sáng tạo được triển | 2026 - 2030 |
 
 ### Trang 37 · OCR
 
 6
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | công nghệ sÔ | khai; tiếp tục phát triển trong các năm tiêp theo. |  |
 | 16.3. | Phát triển hạ tằng AI gồm hạ tầng điện toán đám mây, điện toán đám mây lai, đa đám mây cho AI; AI biên; AI trên thiết bị đầu cuối; AI kết hợp Internet vạn vật có khả năng xử lý và phản hồi theo thời gian thực | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp trong nước và doanh nghiệp nước ngoài đầu tư, vận hành, khai thác | Hạ tầng AI do doanh nghiệp đâu tư, vận hành, khai thác. | 2026 - 2030 |
@@ -1609,88 +1598,88 @@ $ đp e; DÁyết định số f6} /QĐ-TTg ngày ## tháng 8 năm 2026 của Th
 
 ### Trang 38 · OCR
 
-:
+7
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
-| 18. | HỖ trợ chi phí sử dụng hạ tầng tính toán cho doanh nghiệp, tổ chức, cá nhân theo quy định pháp luật. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp, tổ chức, cá nhân có liên quan | Doanh nghiệp, tổ chức, cá nhân được hỗ trợ chi phí sử dụng hạ tầng tính toán. | 2026 - 2030 |
+| 18. | Hỗ trợ chi phí sử dụng hạ tầng tính toán cho doanh nghiệp, tổ chức, cá nhân theo quy định pháp luật. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp, tổ chức, cá nhân có liên quan | Doanh nghiệp, tổ chức, cá nhân được hỗ trợ chi phí sử dụng hạ tầng tính toán. | 2026 - 2030 |
 | 19. | Quy hoạch hạ tầng nước và năng lượng xanh cho trung tâm dữ liệu AI, HPC; bảo đảm đến năm 2030 công suất điện sạch cho trung tâm dữ liệu AI tăng ít nhất 03 lần so với năm 2025 | Bộ Công Thương | Bộ Xây dựng, Bộ Nông nghiệp và Môi trường | Tập đoàn điện lực Việt Nam | Quy hoạch hạ tầng điện cho trung tâm dữ liệu AI được ban hành. | 2026- 2030 |
 | IV. | Nghiên cứu, phát triển AI và làm chủ công nghệ AI |  |  |  |  |  |
 | 20. | Xây dựng, phát triển 03 cơ sở nghiên cứu/trung tâm AI xuất sắc đặt tại Hà Nội, Đà Nẵng, Hồ Chí Minh. | Các địa phương: Hà Nội, Đà Nẵng, Hồ Chí Minh | Bộ Khoa học và Công nghệ | 03 cơ sở nghiên cứu/trung tâm AI xuất sắc | 03 cơ sở nghiên cứu/trung tâm AI xuât sắc | 2026 - 2030 |
-| 21: | Xây dựng, phát triển các liên minh nghiên cứu giữa doanh nghiệp, cơ sở nghiên cứu, trường đại học và các tổ chức xã hội đề chia sẻ nguồn lực thúc đầy phát triển, triển khai các công nghệ và thiết bị liên quan đến AI vào các ngành, lĩnh vực. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Các cơ sở nghiên cứu, cơ sở giáo dục, doanh nghiệp, tồ chức xã hội | Các liên minh nghiên cứu giữa doanh nghiệp, cơ sở nghiên cứu, cơ sở đào tạo và các tổ chức xã hội được hình thành và phát triển. | 2026 - 2030 |
+| 21. | Xây dựng, phát triển các liên minh nghiên cứu giữa doanh nghiệp, cơ sở nghiên cứu, trường đại học và các tổ chức xã hội đề chia sẻ nguồn lực thúc đẩy phát triển, triển khai các công nghệ và thiết bị liên quan đến AI vào các ngành, lĩnh vực. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Các cơ sở nghiên cứu, cơ sở giáo dục, doanh nghiệp, tồ chức xã hội | Các liên minh nghiên cứu giữa doanh nghiệp, cơ sở nghiên cứu, cơ sở đào tạo và các tổ chức xã hội được hình thành và phát triển. | 2026 - 2030 |
 
 ### Trang 39 · OCR
 
 8
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quá | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 | 22. | Nghiên cứu, phát triển các sản phẩm, dịch vụ AI “Make in Viet Nam” thông qua giải quyết các bài toán lớn, vấn đề thực tiễn của đất nước, hình thành thị trường cho sản phẩm AI nội địa, góp phần phát triển các doanh nghiệp AI Việt Nam, từng bước tham gia sâu vào chuỗi giá trị toàn cầu. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, CƠ SỞ giáo dục và các tổ chức, cá nhân có liên quan | Sản phẩm, dịch vụ AI Make In Viet Nam giải quyết các bài toán lớn được phát triển và thương mại hóa. Hình thành các thương hiệu AI của Việt Nam có năng lực cạnh tranh trên thị trường khu vực và quốc tế. | 2026 - 2030 |
-| ao. | Làm chủ và phát triển các công nghệ lõi về AI, công nghệ dữ liệu, AI biên, mô hình AI nền tảng thế hệ mới và các công nghệ AI tích hợp với công nghệ mới nôi. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Cơ sở nghiên cứu, cơ SỞ giáo dục, doanh nghiệp công nghệ số và các tổ chức, cá nhân có liên quan | Công nghệ lõi AI, công nghệ dữ liệu, AI biên được làm chủ và phát triển. | 2026 - 2030 |
+| 23. | Làm chủ và phát triển các công nghệ lõi về AI, công nghệ dữ liệu, AI biên, mô hình AI nền tảng thế hệ mới và các công nghệ AI tích hợp với công nghệ mới nôi. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Cơ sở nghiên cứu, cơ SỞ giáo dục, doanh nghiệp công nghệ số và các tổ chức, cá nhân có liên quan | Công nghệ lõi AI, công nghệ dữ liệu, AI biên được làm chủ và phát triển. | 2026 - 2030 |
 | 24. | Đầu tư vào các nghiên cứu về tương tác người - máy (Human - Computer Interaction - HCI). | Viện Hàn lâm Khoa học và Công nghệ Việt Nam | Bộ Khoa học và Công nghệ | Viện Hàn lâm Khoa học và Công nghệ Việt Nam | Các nghiên cứu về tương tác người - máy được đâu tư. | 2026 - 2030 |
 
 ### Trang 40 · OCR
 
 9
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
-| 25. | Đầu tư vào nghiên cứu cơ bản, đổi mới công nghệ, ưu tiên các công nghệ tích hợp AI và năng lượng. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp, các cơ SỞ nghiên cứu, cơ sở giáo dục | Các nghiên cứu cơ bản về công nghệ tích hợp AI và năng lượng được thúc đầy. | 2026 - 2030 |
+| 25. | Đầu tư vào nghiên cứu cơ bản, đổi mới công nghệ, ưu tiên các công nghệ tích hợp AI và năng lượng. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp, các cơ SỞ nghiên cứu, cơ sở giáo dục | Các nghiên cứu cơ bản về công nghệ tích hợp AI và năng lượng được thúc đẩy. | 2026 - 2030 |
 | 26. | Nghiên cứu, phát triển AI thế hệ mới có khả năng nhận thức, suy luận, dự báo và hành động trong thế giới thực, ưu tiên AI vật lý, trí tuệ không gian, mô hình thế giới, bản sao số thông minh. | Viện Hàn lâm Khoa học và Công nghệ Việt Nam | Bộ Khoa học và Công nghệ | Viện Hàn lâm Khoa học và Công nghệ Việt Nam | Các nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo về AI thế hệ mới | 2026 - 2030 |
-| Zi, | Nghiên cứu, phát triển, ứng dụng công nghệ AI và người máy (robot), công nghệ giám sát hiện trường thời gian thực nhằm chủ động bảo đảm an toàn, an ninh quốc gia trong tình hình mới. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục và các tổ chức, cá nhân có liên quan | Các nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo về công nghệ AI và người máy (robot), công nghệ giám sát hiện trường thời gian thực nhằm chủ động bảo đảm an toàn, an ninh quốc gia trong tình hình mới được nghiên cứu và triển khai. | 2026 - 2030 |
+| 27. | Nghiên cứu, phát triển, ứng dụng công nghệ AI và người máy (robot), công nghệ giám sát hiện trường thời gian thực nhằm chủ động bảo đảm an toàn, an ninh quốc gia trong tình hình mới. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục và các tổ chức, cá nhân có liên quan | Các nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo về công nghệ AI và người máy (robot), công nghệ giám sát hiện trường thời gian thực nhằm chủ động bảo đảm an toàn, an ninh quốc gia trong tình hình mới được nghiên cứu và triển khai. | 2026 - 2030 |
 | 28. | Phát triển nền tảng AI phục vụ kiểm thử vi mạch chuyên dụng, đóng gói tiên tiền, vật liệu mới và các công nghệ chiến lược khác. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, CƠ SỞ | Nền tảng AI phục vụ kiểm thử vi mạch, vật liệu mới và công nghệ chiến lược được phát triển. | 2026- 2030 |
 
 ### Trang 41 · OCR
 
 10
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | nghiên cứu, cơ sở giáo dục và các tổ chức, cá nhân có liên quan |  |  |
-| 29: | Phát triển các nên tảng, ứng dụng mở về AI sẵn có, chủ động tham gia đóng góp vào cộng đồng mở về AI. | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục và các tổ chức, cá nhân có liên quan |  | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục và các tổ chức, cá nhân có liên quan | Nền tảng, ứng dụng mở về AI được phát triển; đóng góp vào cộng đồng AI mở toàn cầu. | 2026 - 2030 |
-| 30. | Phát triển một số sản phẩm AI lưỡng dụng cho an ninh, quôc phòng. | Bộ Công an, Bộ Quốc phòng | Các bộ, ngành, địa phương | Doanh nghiệp, cơ sở nghiên cứu, cơ sở giáo dục và các tổ chức, cá nhân có liên quan | Sản phẩm AI lưỡng dụng phục vụ an ninh, quốc phòng được phát triển. | 2026 - 2030 |
+| 29. | Phát triển các nên tảng, ứng dụng mở về AI sẵn có, chủ động tham gia đóng góp vào cộng đồng mở về AI. | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục và các tổ chức, cá nhân có liên quan |  | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục và các tổ chức, cá nhân có liên quan | Nền tảng, ứng dụng mở về AI được phát triển; đóng góp vào cộng đồng AI mở toàn cầu. | 2026 - 2030 |
+| 30. | Phát triển một số sản phẩm AI lưỡng dụng cho an ninh, quốc phòng. | Bộ Công an, Bộ Quốc phòng | Các bộ, ngành, địa phương | Doanh nghiệp, cơ sở nghiên cứu, cơ sở giáo dục và các tổ chức, cá nhân có liên quan | Sản phẩm AI lưỡng dụng phục vụ an ninh, quốc phòng được phát triển. | 2026 - 2030 |
 
 ### Trang 42 · OCR
 
-lài
+11
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 | 31. | Nghiên cứu tác động của AI đến con người và xã hội (nhận thức, đạo đức, việc làm, phúc lợi) bảo đảm AI an toàn, nhân văn, có trách nhiệm. | Viện Hàn lâm Khoa học xã hội Việt Nam | Các bộ, ngành, địa phương, doanh nghiệp, tổ chức, cá nhân | Viện Hàn lâm Khoa học xã hội Việt Nam | Báo cáo nghiên cứu tác động AI đến con người và xã hội được công bố; chính sách AI an toàn, nhân văn được đề xuất. | 2027- 2028 |
-| V. | AI trong quần trị quốc gia |  |  |  |  |  |
-| a2. | Tích hợp AI vào hạ tầng số dùng chung và nên tảng nghiệp vụ chuyên ngành. | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ | Doanh nghiệp công nghệ số, CƠ SỞ nghiên cứu, cơ sở giáo dục | Hạ tầng số dùng chung và nền tảng nghiệp vụ chuyên ngành tích hợp AI. | 2026 - 2030 |
+| V. | AI trong quản trị quốc gia |  |  |  |  |  |
+| 32. | Tích hợp AI vào hạ tầng số dùng chung và nên tảng nghiệp vụ chuyên ngành. | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ | Doanh nghiệp công nghệ số, CƠ SỞ nghiên cứu, cơ sở giáo dục | Hạ tầng số dùng chung và nền tảng nghiệp vụ chuyên ngành tích hợp AI. | 2026 - 2030 |
 | 33. | Ứng dụng AI trong quản trị, chỉ đạo, điều hành: phân tích chính sách, đánh giá tác động, dự báo kinh tế - xã hội, xây dựng và rà soát văn bản quy phạm pháp luật, giám sát thực thi, hỗ trợ ra quyết định. | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Hệ thống AI hỗ trợ quản trị, chỉ đạo, điều hành được triển khai tại các bộ, ngành, địa phương. | 2026 - 2030 |
 | 34. | Xây dựng, triển khai Nền tảng AI hỗ trợ công vụ quốc gia theo hướng AI-First, AI-Native, ưu tiên các nhóm bài toán: trợ lý AI công vụ; AI hỗ trợ cung cấp dịch | Bộ Khoa học và Công nghệ | Bộ Công an và các bộ, ngành, địa phương liên quan. |  | Cuối năm 2026 có phiên bản đầu tiên của nền tảng AI hỗ trợ công vụ quốc gia. | 2026 - 2030 |
 
 ### Trang 43 · OCR
 
-1
+12
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | vụ công: AI hỗ trợ xây dựng, rà soát, hoàn thiện thê chê; AI phục vụ lãnh đạo, chỉ đạo, điều hành. |  |  |  | Hoàn thiện mở rộng, tích hợp và vận hành trong các năm tiêp theo. |  |
-| 30: | Phát triển các Trung tâm điều hành thông minh ứng dụng công nghệ AI, Internet vạn vật (IoT), thiết bị bay không người lái (UAV), 5G, vệ tỉnh và các công nghệ tiên tiền; ứng dụng AI trong dự báo tình hình kinh tế - xã hội quốc gia, bộ, ngành, địa phương. | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ SỞ giáo dục | Các Trung tâm điều hành thông mình ứng dụng công nghệ AI, Internet vạn vật (JoT), thiết bị bay không người lái (UAV), 5G, vệ tĩnh và các công nghệ tiên tiền. | 2026 - 2030 |
+| 35. | Phát triển các Trung tâm điều hành thông minh ứng dụng công nghệ AI, Internet vạn vật (IoT), thiết bị bay không người lái (UAV), 5G, vệ tỉnh và các công nghệ tiên tiền; ứng dụng AI trong dự báo tình hình kinh tế - xã hội quốc gia, bộ, ngành, địa phương. | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ SỞ giáo dục | Các Trung tâm điều hành thông mình ứng dụng công nghệ AI, Internet vạn vật (JoT), thiết bị bay không người lái (UAV), 5G, vệ tĩnh và các công nghệ tiên tiền. | 2026 - 2030 |
 | 36. | Ứng dụng bản sao số trong quản lý hạ tầng kỹ thuật, hạ tầng đô thị tại các thành phố, khu công nghiệp, khu công nghệ cao, khu công nghệ số tập trung (có nhu cầu). | Các địa phương | Bộ Xây dựng, Bộ Khoa học và Công nghệ | Doanh nghiệp công nghệ số, cơ Sở nghiên cứu, cơ sở giáo dục | Bản sao số trong quản lý hạ tầng kỹ thuật, hạ tầng đô thị được hoàn thành và đưa vào sử dụng. | 2026 - 2030 |
 | VI. | AI cho các ngành, lĩnh vực |  |  |  |  |  |
-| 31. | AI cho nghiên cứu khoa học. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục | Số lượng các nhiệm vụ khoa học, công nghệ và đồi mới sáng tạo có ứng dụng AI. | 2026 - 2030 |
+| 37. | AI cho nghiên cứu khoa học. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục | Số lượng các nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo có ứng dụng AI. | 2026 - 2030 |
 
 ### Trang 44 · OCR
 
 13
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chú trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
-| 58. | AI cho sản xuất công nghiệp. | Bộ Công Thương | Các bộ, ngành, địa phương | Doanh nghiệp sản xuất công nghiệp, doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong sản xuất công nghiệp. | 2026 - 2030 |
-| ao: | AI cho logistics và chuỗi cung ứng. | Bộ Công Thương | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực logistics và chuỗi cung ứng, doanh nghiệp công nghệ sỐ, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong chuôi cung ứng. | 2026- 2030 |
+| 38. | AI cho sản xuất công nghiệp. | Bộ Công Thương | Các bộ, ngành, địa phương | Doanh nghiệp sản xuất công nghiệp, doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong sản xuất công nghiệp. | 2026 - 2030 |
+| 39. | AI cho logistics và chuỗi cung ứng. | Bộ Công Thương | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực logistics và chuỗi cung ứng, doanh nghiệp công nghệ sỐ, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong chuôi cung ứng. | 2026- 2030 |
 | 40. | AI cho giao thông, vận tải. | Bộ Xây dựng | Các bộ, ngành, địa phương |  | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong giao thông, vận tải. | 2026 - 2030 |
 
 ### Trang 45 · OCR
 
 14
 
-| STT | Nhiệm vụ, giái pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
-| 41. | AI cho nông nghiệp. | Bộ Nông nghiệp và Môi trường | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực nông nghiệp, doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục | Các mô hình, sản phầm, dịch vụ ứng dụng AI trong nông nghiệp. | 2026 - 2030 |
+| 41. | AI cho nông nghiệp. | Bộ Nông nghiệp và Môi trường | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực nông nghiệp, doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong nông nghiệp. | 2026 - 2030 |
 | 42. | AI cho tài chính. | Bộ Tài chính | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực tài chính; Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong tài chính. | 2026- 2030 |
 | 43. | AI cho ngân hàng. | Ngân hàng Nhà nước Việt Nam | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong ngân hàng. | 2026 - 2030 |
 
@@ -1698,17 +1687,17 @@ lài
 
 15
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | vực tài chính, ngân hàng: Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục |  |  |
-| 44, | AI cho thương mại điện tử. | Bộ Công Thương | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực thương mại điện tử, doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong nông nghiệp. | 2026 - 2030 |
-| 45. | AI cho năng lượng. | Bộ Công Thương | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực năng lượng, | Các mô hình, sản phầm, dịch vụ ứng dụng AI trong năng lượng. | 2026 - 2030 |
+| 44. | AI cho thương mại điện tử. | Bộ Công Thương | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực thương mại điện tử, doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong nông nghiệp. | 2026 - 2030 |
+| 45. | AI cho năng lượng. | Bộ Công Thương | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực năng lượng, | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong năng lượng. | 2026 - 2030 |
 
 ### Trang 47 · OCR
 
 16
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | doanh nghiệp công nghệ số, cơ Sở nghiên cứu, cơ sở giáo dục |  |  |
 | 46. | AI cho viễn thông, hạ tầng số. | Bộ Khoa học và Công nghệ, Bộ Công an |  | Doanh nghiệp viễn thông, doanh nghiệp cung cấp dịch vụ trung tâm dữ liệu, dịch vụ điện toán đám mây, doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình ứng dụng AI trong viên thông, hạ tâng sô. | 2026 - 2030 |
@@ -1717,9 +1706,9 @@ lài
 
 17
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
-| 47. | AI cho y tế. | Bộ Y tế | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực y tế, doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình, sản phầm, dịch vụ ứng dụng AI trong y tê. | 2026 - 2030 |
+| 47. | AI cho y tế. | Bộ Y tế | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực y tế, doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong y tê. | 2026 - 2030 |
 | 48. | AI cho giáo dục. | Bộ Giáo dục và Đào tạo | Các bộ, ngành, địa phương | Cơ sở giáo dục, doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong giáo dục. | 2026 - 2030 |
 | 49. | AI cho lao động, việc làm, an sinh xã hội. | Bộ Nội vụ | Các bộ, ngành, địa phương | Doanh nghiệp, doanh nghiệp công nghệ số, hiệp hội, tổ chức xã | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong lao động, việc làm, an sinh xã hội. | 2026 - 2030 |
 
@@ -1727,7 +1716,7 @@ lài
 
 18
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chú trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quá | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | hội, cơ sở nghiên cứu, cơ sở giáo dục |  |  |
 | 50. | AI cho văn hóa, thể thao, du lịch, xuất bản, báo chí, phát thanh truyên hình. | Bộ Văn hóa, Thể thao và Du lịch | Các bộ, ngành, địa phương | Doanh nghiệp trong lĩnh vực văn hóa, thể thao, du lịch, xuất bản, báo chí, phát thanh truyền hình, doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, CƠ SỞ gIáO dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong văn hóa, thể thao, du lịch, xuất bản, báo chí, phát thanh truyền hình. | 2026 - 2030 |
@@ -1737,30 +1726,30 @@ lài
 
 19
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | đô thị; doanh nghiệp công nghệ số, cơ sở nghiên cứu, cơ sở giáo dục |  |  |
-| Bes | AI cho quốc phòng, an ninh. | Bộ Công an, Bộ Quốc phòng | Các bộ, ngành, địa phương | Doanh nghiệp, doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong quốc phòng, an ninh. | 2026- 2030 |
-| VIL. | AI cho doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã |  |  |  |  |  |
-| 53. | Xây dựng và triển khai các Chương trình hỗ trợ doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã chuyền đổi bằng AI | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã | Các doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã được hỗ trợ sản phẩm, giải pháp AI. Báo cáo đánh giá kết quả hỗ trợ. | 2026 - 2030 |
+| 52. | AI cho quốc phòng, an ninh. | Bộ Công an, Bộ Quốc phòng | Các bộ, ngành, địa phương | Doanh nghiệp, doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Các mô hình, sản phẩm, dịch vụ ứng dụng AI trong quốc phòng, an ninh. | 2026- 2030 |
+| VII. | AI cho doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã |  |  |  |  |  |
+| 53. | Xây dựng và triển khai các Chương trình hỗ trợ doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã chuyển đổi bằng AI | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã | Các doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã được hỗ trợ sản phẩm, giải pháp AI. Báo cáo đánh giá kết quả hỗ trợ. | 2026 - 2030 |
 
 ### Trang 51 · OCR
 
 20
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 | 54. | Xây dựng, công bố và cập nhật định kỳ danh mục sản phẩm, dịch vụ, giải pháp AI phù hợp với doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số | 2026: Danh mục sản phẩm, giải pháp AI phù hợp với SMEs công bó. Cập nhật định kỳ danh mục. | 2026-2030 |
-| a. | Phát triển dịch vụ điện toán đám mây phổ cập, dễ dùng, kinh tế, hiệu quả và an toàn phục vụ doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã chuyển đổi bằng AI. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp viễn thông, doanh nghiệp cung cấp dịch vụ điện toán đám mây, doanh nghiệp công nghệ số | Các dịch vụ điện toán đám mây phố cập, dễ dùng, kinh tế, hiệu quả và an toàn được phát triển và vận hành | 2026- 2030 |
+| 55. | Phát triển dịch vụ điện toán đám mây phổ cập, dễ dùng, kinh tế, hiệu quả và an toàn phục vụ doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã chuyển đổi bằng AI. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp viễn thông, doanh nghiệp cung cấp dịch vụ điện toán đám mây, doanh nghiệp công nghệ số | Các dịch vụ điện toán đám mây phố cập, dễ dùng, kinh tế, hiệu quả và an toàn được phát triển và vận hành | 2026- 2030 |
 | VIII. | Hệ sinh thái AI |  |  |  |  |  |
 | 56. | Phát triển doanh nghiệp AI, doanh nghiệp khởi nghiệp AI, doanh nghiệp vận hành dựa trên AI (AI-native). | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp, tổ chức, cá nhân có liên quan | Số lượng doanh nghiệp AI, doanh nghiệp khởi nghiệp AI, doanh nghiệp vận hành dựa trên AI (AI-native). | 2026- 2030 |
 | 57. | Khuyến khích thành lập các Trung tâm xuất săc về AI (AI | Các bộ, ngành, địa phương |  | Tập đoàn kinh tê, tông công | Số lượng các Trung tâm xuât sặc về AI (AI CoE) tại Tập đoàn kinh tê, | 2026 - 2030 |
 
 ### Trang 52 · OCR
 
-¬à
+21
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | CoE) tại Tập đoàn kinh tế, tổng công ty, ngân hàng thương mại. |  |  | ty, ngân hàng thương mại | tổng công ty, ngân hàng thương mại |  |
 | 58. | Xây dựng và triển khai các Chương trình hỗ trợ doanh nghiệp ứng dụng AI đề giải quyết các bài toán thực tiễn trong sản xuất, kinh doanh theo cơ chế hợp tác đồng đầu tư giữa Nhà nước, doanh nghiệp, cơ sở nghiên cứu, cơ sở đào tạo. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, doanh nghiệp trong các ngành, lĩnh VỰC, CƠ SỞ nghiên cứu, cơ sở đào tạo | Chương trình hỗ trợ doanh nghiệp ứng dụng AI | 2026 - 2030 |
@@ -1769,23 +1758,23 @@ lài
 
 ### Trang 53 · OCR
 
-&gt;2
+22
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | dụng công nghệ thông tim, chuyển đổi số, phát triển chính phủ số, kinh tế số và cung cấp dịch vụ công. |  |  | doanh nghiệp | phạm vi các nhiệm vụ, dự án ứng dụng công nghệ thông tin, chuyền đối số, phát triển chính phủ số, kinh tế số và cung cấp dịch vụ công. |  |
 | 61. | Kết nối thị trường và thúc đấy thương mại hóa sản phẩm, dịch vụ AI thông qua việc phát triển các nền tảng kết nối cung - cầu công nghệ. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Hội, hiệp hội, doanh nghiệp, tổ chức, cá nhân có liên quan | Các hoạt động kết nối thị trường và thúc đẩy thương mại hóa sản phẩm, dịch vụ AI. | Thường xuyên |
 | 62. | Phát triển các Cụm liên kết AI. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Doanh nghiệp, cơ sở nghiên cứu, cơ sở giáo dục và các tổ chức liên quan | Số lượng Cụm liên kết AI hình thành | 2026 - 2030 |
-| 63. | Hô trợ cộng đông AI mở, mã nguôn mở, mô hình mở, công cụ và bộ dữ liệu mở có kiêm soát. | Bộ Khoa học và Công nghệ, Bộ Công an | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Cộng đồng AI mở, mã nguồn mở, mô hình mở và bộ dữ liệu mở có kiểm soát được hỗ trợ và phát triển. | 2026 - 2030 |
+| 63. | Hỗ trợ cộng đông AI mở, mã nguôn mở, mô hình mở, công cụ và bộ dữ liệu mở có kiêm soát. | Bộ Khoa học và Công nghệ, Bộ Công an | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ sở giáo dục | Cộng đồng AI mở, mã nguồn mở, mô hình mở và bộ dữ liệu mở có kiểm soát được hỗ trợ và phát triển. | 2026 - 2030 |
 
 ### Trang 54 · OCR
 
 23
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chú trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | và các tô chức liên quan |  |  |
-| IX. | Quần trị AI an toàn, đáng tin cậy |  |  |  |  |  |
+| IX. | Quản trị AI an toàn, đáng tin cậy |  |  |  |  |  |
 | 64. | Triển khai , theo dõi, đánh giá và cập nhật Khung đạo đức AI quốc gia; hướng dẫn quản trị và đánh giá tuân thủ. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |  | 2026: Khung đạo đức AI quốc gia và cơ chế giám sát đạo đức AI được ban hành; triển khai , theo dõi, đánh giá và cập nhật Khung đạo đức AI quốc gia; hướng dẫn quản trị và đánh giá tuân thủ trong các năm tiếp theo. | 2026 - 2030 |
 | 65. | Nghiên cứu, phát triển công nghệ bảo mật cho hệ thống AI; phát hiện, ngăn chặn, giám sát và ứng phó với các mối đe dọa. | Bộ Công an | Các bộ, ngành, địa phương | Doanh nghiệp công nghệ số, cơ SỞ nghiên cứu, cơ Sở giáo dục và các tổ chức liên quan | Công nghệ bảo mật cho hệ thống AI; phát hiện, ngăn chặn, giám sát và ứng phó với các mối đe dọa được nghiên cứu, phát triển. | 2026 - 2030 |
 | 66. | Xây dựng nền tảng, công cụ phục vụ việc giám sát, kiêm tra, đánh giá các sản phâm, dịch vụ AI. Ưu | Bộ Khoa học và Công nghệ | Bộ Công an, các bộ, | Doanh nghiệp công nghệ | Nên tảng, công cụ phục vụ việc giám sát, kiêm | 2026 - 2030 |
@@ -1794,12 +1783,12 @@ lài
 
 24
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | tiên sử dụng công nghệ AI để giám sát, kiêm tra, đánh giá các sản phâm, dịch vụ AI. |  | ngành, địa phương | số, CƠ SỞ nghiên cứu, cơ sở giáo dục và các tổ chức liên quan | tra, đánh giá các sản phâm, dịch vụ AI |  |
-| X. |  |  |  |  |  |  |
+| X. | Hoàn thiện thể chế, chính sách pháp luật |  |  |  |  |  |
 | 67. | Tiếp tục hoàn thiện thể chế, chính sách pháp luật, tạo hành lang pháp lý thông thoáng nhằm phát triển nhanh và tích hợp AI vào mọi mặt của đời sống kinh tế - xã hội. | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ |  | Văn bản quy phạm pháp luật. | 2026 - 2030 |
-| 68. | Rà soát, sửa đồi, bố sung các quy định pháp luật về AI để thúc đầy phát triển và chuyền đổi bằng AI quốc gia. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |  | Văn bản quy phạm pháp luật. | 2026 - 2030 |
+| 68. | Rà soát, sửa đồi, bố sung các quy định pháp luật về AI để thúc đẩy phát triển và chuyển đổi bằng AI quốc gia. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |  | Văn bản quy phạm pháp luật. | 2026 - 2030 |
 | 69. | Nghiên cứu, xây dựng chính sách ưu đãi về thuê, mặt băng cho trung tâm dữ liệu, HPC phục vụ AI. | Bộ Khoa học và Công nghệ | Bộ Tài chính, các bộ, ngành, địa phương |  | Chính sách ưu đãi về thuế mặt bằng cho trung tâm dữ liệu và HPC phục vụ AI được ban hành. | 2026 - 2030 |
 | 70. | Nghiên cứu, xây dựng chính sách ưu đãi năng lượng cho trung tâm dữ liệu, HPC phục vụ AI. | Bộ Công Thương | Các bộ, ngành, địa phương |  | Chính sách ưu đãi về năng lượng cho trung tâm dữ liệu và HPC | 2026 - 2030 |
 
@@ -1807,7 +1796,7 @@ lài
 
 25
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | phục vụ AI được ban hành. |  |
 | 71. | Đối mới cơ chế đầu tư, đặt hàng, giao nhiệm vụ, thuê dịch vụ công nghệ số, mua sắm công, hợp tác công tư và các cơ chế tạo lập thị trường nhằm phát huy vai trò Nhà nước là khách hàng lớn, người dẫn dắt thị trường và người sử dụng đầu tiên đối với sản phẩm, nền tảng, dịch vụ AI Make in Viet Nam; áp dụng cơ chế ưu đãi trong lựa chọn nhà thầu; thúc đấy đầu tư theo phương thức đối tác công - tư. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương |  | Cơ chế, chính sách được hoàn thiện. | 2026 - 2030 |
@@ -1818,29 +1807,29 @@ lài
 
 26
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | kiểm soát xuất khẩu công nghệ AI nhạy cảm, triển khai các biện pháp pháp lý, kỹ thuật phù hợp và hợp tác quốc tế đề bảo đảm an toàn thông tin, an ninh không gian mạng, dữ liệu cá nhân và thông tin chiến lược của quốc gia. |  |  |  |  |  |
 | XI. | Huy động nguồn lực, bảo đảm kinh phí |  |  |  |  |  |
 | 74. | Nghiên cứu đề xuất cơ chế tín dụng ưu đãi cho nghiên cứu, phát triển, ứng dụng AI; cơ chế hỗ trợ lãi suất cho nghiên cứu, phát triển, ứng dụng và quản lý AI thông qua các quỹ tài chính nhà nước ngoài ngân sách, Quỹ Phát triển khoa học và công nghệ Quốc gia Quỹ Đổi mới công nghệ quốc gia. | Bộ Khoa học và Công nghệ | Ngân hàng nhà nước, Bộ Tài chính |  | Cơ chế tín dụng ưu đãi, hỗ trợ lãi suât được đê xuât | 2026- 2027 |
-| 73. | Nghiên cứu cơ chế hỗ trợ lãi suất cho nghiên cứu, phát triển, ứng dụng và quản lý AI thông qua các Quỹ phát triển khoa học và công nghệ và đổi mới sáng tạo của bộ, cơ quan ngang bộ, cơ quan khác | Các bộ ngành, địa phương |  |  | Cơ chế hỗ trợ lãi suất cho nghiên cứu, phát triển, ứng dụng và quản lý AI thông qua các Quỹ phát triển khoa học và công nghệ và đổi mới sáng tạo của bộ, cơ | 2026 - 2027 |
+| 75. | Nghiên cứu cơ chế hỗ trợ lãi suất cho nghiên cứu, phát triển, ứng dụng và quản lý AI thông qua các Quỹ phát triển khoa học và công nghệ và đổi mới sáng tạo của bộ, cơ quan ngang bộ, cơ quan khác | Các bộ ngành, địa phương |  |  | Cơ chế hỗ trợ lãi suất cho nghiên cứu, phát triển, ứng dụng và quản lý AI thông qua các Quỹ phát triển khoa học và công nghệ và đổi mới sáng tạo của bộ, cơ | 2026 - 2027 |
 
 ### Trang 58 · OCR
 
-Ki
+27
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | ở trung ương, Ủy ban nhân dân cấp tỉnh. |  |  |  | quan ngang bộ, cơ quan khác ở trung ương, Ủy ban nhân dân cấp tỉnh được xây dựng |  |
 | 76. | Nghiên cứu cơ chế ưu đãi thuế đôi với hoạt động AI. | Bộ Khoa học và Công nghệ | Bộ Tài chính, các bộ, ngành, địa phương |  | Cơ chế ưu đãi thuế đối với hoạt động AI | Thường xuyên |
-| Vhs | Nghiên cứu xây dựng cơ chế hỗ trợ chỉ phí nghiên cứu, phát triển, ứng dụng AI theo kết quả, hiệu quả triển khai bảo đảm có giám sát, đánh giá và phù hợp với quy định của pháp luật; hỗ trợ kinh phí sử dụng AI cho công chức, viên chức, người lao động: hỗ trợ doanh nghiệp Việt Nam ứng dụng, phát triển và triển khai sản phẩm, giải pháp AI theo bài toán thực tế; hỗ trợ doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã tiếp cận các công cụ tài chính cho ứng dụng sản phẩm, giải pháp AI. | Bộ Khoa học và Công nghệ | Bộ Tài chính, các bộ, ngành, địa phương |  | Các cơ chế hỗ trợ. | Thường xuyên |
-| 78. | Nghiên cứu, xây dựng cơ chế hỗ trợ doanh nghiệp phát triên, cung câp sản phâm, dịch vụ AI, ưu tiên | Bộ Khoa học và Công nghệ | Bộ Tài chính, các |  | Các cơ chế hỗ trợ. | Thường xuyên |
+| 77. | Nghiên cứu xây dựng cơ chế hỗ trợ chỉ phí nghiên cứu, phát triển, ứng dụng AI theo kết quả, hiệu quả triển khai bảo đảm có giám sát, đánh giá và phù hợp với quy định của pháp luật; hỗ trợ kinh phí sử dụng AI cho công chức, viên chức, người lao động: hỗ trợ doanh nghiệp Việt Nam ứng dụng, phát triển và triển khai sản phẩm, giải pháp AI theo bài toán thực tế; hỗ trợ doanh nghiệp nhỏ và vừa, hộ kinh doanh, hợp tác xã tiếp cận các công cụ tài chính cho ứng dụng sản phẩm, giải pháp AI. | Bộ Khoa học và Công nghệ | Bộ Tài chính, các bộ, ngành, địa phương |  | Các cơ chế hỗ trợ. | Thường xuyên |
+| 78. | Nghiên cứu, xây dựng cơ chế hỗ trợ doanh nghiệp phát triển, cung cấp sản phâm, dịch vụ AI, ưu tiên | Bộ Khoa học và Công nghệ | Bộ Tài chính, các |  | Các cơ chế hỗ trợ. | Thường xuyên |
 
 ### Trang 59 · OCR
 
 28
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | doanh nghiệp nhỏ và vừa, doanh nghiệp khởi nghiệp sáng tạo, thực hiện thử nghiệm, kiểm thử, đánh giá sự phù hợp, chứng nhận và hoàn thiện sản phẩm, dịch vụ AI theo quy định của pháp luật. |  | bộ, ngành, địa phương |  |  |  |
 | XII. | Hợp tác quốc tế và xây dựng tiêu chuẩn, quy chuẩn |  |  |  |  |  |
@@ -1852,10 +1841,10 @@ Ki
 
 29
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | hóa, đào tạo nhân lực; bảo đảm an toàn dữ liệu, an ninh mạng và lưu trữ dữ liệu tại Việt Nam trong các trường hợp pháp luật quy định. |  |  |  |  |  |
-| 82. | HỖ trợ doanh nghiệp công nghệ Việt Nam hợp tác với các tập đoàn công nghệ lớn trên thế giới nhằm tiếp nhận chuyển giao công nghệ mới và hợp tác phát triển sản phẩm AI “Make in Viet Nam” hướng tới đồng kiến tạo giá trị và đông phát triển năng lực. | Bộ Khoa học và Công nghệ | Bộ Ngoại giao |  | Số lượng công nghệ được nhận chuyền giao và hợp tác phát triển sản phẩm AI “Make in Vietnam” | 2026 - 2030 |
+| 82. | Hỗ trợ doanh nghiệp công nghệ Việt Nam hợp tác với các tập đoàn công nghệ lớn trên thế giới nhằm tiếp nhận chuyển giao công nghệ mới và hợp tác phát triển sản phẩm AI “Make in Viet Nam” hướng tới đồng kiến tạo giá trị và đông phát triển năng lực. | Bộ Khoa học và Công nghệ | Bộ Ngoại giao |  | Số lượng công nghệ được nhận chuyền giao và hợp tác phát triển sản phẩm AI “Make in Vietnam” | 2026 - 2030 |
 | 83. | Tạo điều kiện thuận lợi cho doanh nghiệp Việt Nam thực hiện mua bán, sáp nhập các công ty khởi nghiệp nước ngoài đã có sản phẩm đạt chất lượng và thị phần quốc tế để giảm thời gian làm chủ công nghệ AI và cung cấp sản phẩm ra thị trường toàn câu. | Bộ Khoa học và Công nghệ | Bộ Ngoại giao | Doanh nghiệp công nghệ số | Số lượng thương vụ mua bán, sáp nhập | 2026 - 2030 |
 | 84. | Tích cực tham gia các diễn đàn, sáng kiến quốc tế, ký kết các thỏa thuận song phương và đa phương về chính sách quản trị, đạo đức, | Bộ Khoa học và Công nghệ | Bộ Ngoại g1ao |  | Báo cáo thực hiện. | 2026 - 2030 |
 
@@ -1863,10 +1852,10 @@ Ki
 
 30
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | tiêu chuẩn AI nhằm bảo vệ người dân và phòng chông thao túng xã hội từ AI. |  |  |  |  |  |
-| Bo: | Hỗ trợ doanh nghiệp Việt Nam, cơ sở nghiên cứu, cơ sở giáo dục tiếp cận, mua chip AI, GPU, năng lực tính toán, thiết lập hiện diện ở nước ngoài, kết nối khách hàng, chuyên gia, vốn đầu tư, tiêu chuẩn, pháp lý và sở hữu trí tuệ. | Bộ Ngoại glao | Bộ Khoa học và Công nghệ | Doanh nghiệp công nghệ số phát triển sản phẩm, giải pháp AI Make in Viet Nam | Số lượng doanh nghiệp Việt Nam, cơ sở nghiên cứu, cơ sở giáo dục được hỗ trợ mua chip AI, GPU, năng lực tính toán. Số lượng văn phòng đại diện của doanh nghiệp ở nước ngoài, kết nối khách hàng, chuyên gia, vốn đầu tư, tiêu chuẩn, pháp lý và sở hữu trí tuệ. | 2026 - 2030 |
+| 85. | Hỗ trợ doanh nghiệp Việt Nam, cơ sở nghiên cứu, cơ sở giáo dục tiếp cận, mua chip AI, GPU, năng lực tính toán, thiết lập hiện diện ở nước ngoài, kết nối khách hàng, chuyên gia, vốn đầu tư, tiêu chuẩn, pháp lý và sở hữu trí tuệ. | Bộ Ngoại glao | Bộ Khoa học và Công nghệ | Doanh nghiệp công nghệ số phát triển sản phẩm, giải pháp AI Make in Viet Nam | Số lượng doanh nghiệp Việt Nam, cơ sở nghiên cứu, cơ sở giáo dục được hỗ trợ mua chip AI, GPU, năng lực tính toán. Số lượng văn phòng đại diện của doanh nghiệp ở nước ngoài, kết nối khách hàng, chuyên gia, vốn đầu tư, tiêu chuẩn, pháp lý và sở hữu trí tuệ. | 2026 - 2030 |
 | 86. | Rà soát, cập nhật bảo đảm các tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia theo hướng hài hòa, phù hợp với tiêu chuẩn quốc tế về AI. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương, tồ chức, cá nhân có liên quan |  | Tiêu chuẩn quốc gia, quy chuẩn kỹ thuật về AI được rà soát và cập nhật. | 2026 - 2030 |
 | 87. | Xây dựng tiêu chuẩn, quy chuần kỹ thuật ngành, tiêu chí kỹ thuật áp dụng cho sản phẩm, dịch vụ ứng dụng AI trong các ngành, lĩnh vực. | Các bộ. ngành |  |  | Các tiêu chuẩn, quy chuân, tiêu chí kỹ thuật. | 2026 - 2030 |
 
@@ -1874,32 +1863,32 @@ Ki
 
 31
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 | 88. | Tham gia hoạt động tiêu chuẩn hóa AI khu vực và toàn câu. | Bộ Khoa học và Công nghệ | Các bộ, ngành | Doanh nghiệp, cơ sở nghiên cứu, cơ sở giáo dục | Tiêu chuẩn, quy chuẩn kỹ thuật AI được xây dựng, hài hòa và áp dụng phù hợp với tiêu chuân khu vực và quốc tê. | 2026- 2030 |
 | 89. | Hình thành các tô chức đánh giá sự phù hợp hệ thông AI. | Bộ Khoa học và Công nghệ |  | Doanh nghiệp, tồ chức có liên quan | Số lượng tổ chức đánh giá sự phù hợp hệ thông AI. | 2026 - 2030 |
 | XIII. | Tuyên truyền, nâng cao nhận thức và văn hóa sử dụng AI có trách nhiệm |  |  |  |  |  |
 | 90. | Tổ chức truyền thông, phô biến, giáo dục pháp luật, tập huấn về nội dung Luật và các văn bản quy định chỉ tiết thi hành Luật Trí tuệ nhân tạo. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Các cơ quan báo chí, truyền thông | Hội nghị, tọa đàm, tài liệu phố biến, tài liệu truyền thông, tài liệu tập huấn. | 2026 - 2030 |
-| 91, | Triển khai tuyên truyền nâng cao nhận thức, hiêu biêt của xã hội vê AI. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Đài Tiếng nói Việt Nam, Đài Truyền hình Việt Nam, Thông tấn xã Việt Nam, các bộ, ngành, địa phương | Kế hoạch truyền thông quốc gia về AI được ban hành hăng năm. | 2026 - 2030 |
+| 91. | Triển khai tuyên truyền nâng cao nhận thức, hiêu biêt của xã hội vê AI. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương | Đài Tiếng nói Việt Nam, Đài Truyền hình Việt Nam, Thông tấn xã Việt Nam, các bộ, ngành, địa phương | Kế hoạch truyền thông quốc gia về AI được ban hành hăng năm. | 2026 - 2030 |
 
 ### Trang 63 · OCR
 
 32
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | và cơ quan có liên quan |  |  |
-| 92. | Tổ chức chương trình, hội thảo, hội nghị tuyên truyền, phố biến ý nghĩa, tầm quan trọng và tính tất yêu của chuyền đồi bằng AI. | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ | Các cơ quan báo chí, truyền thông | Các chương trình, hội thảo, hội nghị tuyên truyền được tô chức. | 2026 - 2030 |
+| 92. | Tổ chức chương trình, hội thảo, hội nghị tuyên truyền, phố biến ý nghĩa, tầm quan trọng và tính tất yêu của chuyển đổi bằng AI. | Các bộ, ngành, địa phương | Bộ Khoa học và Công nghệ | Các cơ quan báo chí, truyền thông | Các chương trình, hội thảo, hội nghị tuyên truyền được tô chức. | 2026 - 2030 |
 | 93. | Xây dựng hoặc lồng ghép tuyên truyền AI vào chương trình, kế hoạch của bộ, ngành, địa phương. | Các bộ, ngành địa phương | Bộ Khoa học và Công nghệ |  | Các Chương trình, kế hoạch của bộ, ngành, địa phương lồng ghép tuyên truyền AI. | 2026- 2027 |
 | XIV. | Đo lường, giám sát, đánh giá |  |  |  |  |  |
 | 94. | Xây dựng, ban hành và định kỳ rà soát, cập nhật các chỉ tiêu đánh giá mức độ chuyển đổi AI của bộ, ngành, địa phương và quốc gia phù hợp với Chiến lược, điều kiện thực tiễn và thông lệ quốc tê: | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương và các tổ chức, cơ quan liên quan |  | Nghiên cứu, xây dựng chỉ tiêu đánh giá mức độ chuyển đổi AI của bộ, ngành, địa phương và quốc gia. | 2026 |
-| 95. | Đánh giá chuyền đổi AI quốc gia và công bố công khai kết quả đánh giá định kỳ hằng năm, làm căn cứ theo dõi, đôn đốc, điều chỉnh Chiến lược, làm cơ sở theo dõi, đôn đốc, đánh giá kết quả thực hiện, xem xét biểu dương, khen thưởng. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương và các tổ chức, cơ quan liên quan |  | Kết quả đánh giá định kỳ hăng năm. | 2026 - 2030 |
+| 95. | Đánh giá chuyển đổi AI quốc gia và công bố công khai kết quả đánh giá định kỳ hằng năm, làm căn cứ theo dõi, đôn đốc, điều chỉnh Chiến lược, làm cơ sở theo dõi, đôn đốc, đánh giá kết quả thực hiện, xem xét biểu dương, khen thưởng. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương và các tổ chức, cơ quan liên quan |  | Kết quả đánh giá định kỳ hăng năm. | 2026 - 2030 |
 
 ### Trang 64 · OCR
 
 33
 
-| STT | Nhiệm vụ, giải pháp | Cơ quan chú trì | Cơ quan phôi hợp | Đơn vị thực hiện | Sản phẩm/Kết quá | Thời gian thực hiện |
+| STT | Nhiệm vụ, giải pháp | Cơ quan chủ trì | Cơ quan phối hợp | Đơn vị thực hiện | Sản phẩm/Kết quả | Thời gian thực hiện |
 | --- | --- | --- | --- | --- | --- | --- |
 | 96. | Xây dựng, triển khai các giải pháp công nghệ để theo dõi, thống kê, đo lường, giám sát, đánh giá được các mục tiêu, kết quả thực hiện nhiệm vụ của Chiến lược trên môi trường số, bảo đảm tự động tối đa, kịp thời, công khai, minh bạch. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương và các tổ chức, cơ quan liên quan |  | Các giải pháp công nghệ để theo dõi, thống kê, đo lường, giám sát, đánh giá. | 2027 - 2028 |
 | 97. | Nghiên cứu, khảo sát, xây dựng, đề xuất, công bố các mô hình chuyển đổi AI mới, mô hình chuyển đổi AI thành công để phát triển, phố biến; xuất bản tài liệu hướng dẫn, số tay, tài liệu tham khảo kinh nghiệm quản lý nhà nước về AI tại các quốc gia phát triển. | Bộ Khoa học và Công nghệ | Các bộ, ngành, địa phương và các tổ chức, cơ quan liên quan |  | Các mô hình chuyển đổi AI mới, mô hình chuyển đổi AI thành công được công bố; tài liệu hướng dẫn, số tay, tài liệu tham khảo kinh nghiệm quản lý nhà nước về AI được xuất bản | Thường xuyên |
