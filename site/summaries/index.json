@@ -1,5 +1,31 @@
 [
   {
+    "id": "vn-chien-luoc-ai-1671-qd-ttg",
+    "title": "Quyết định số 1671/QĐ-TTg phê duyệt Chiến lược quốc gia về trí tuệ nhân tạo đến năm 2030, tầm nhìn đến năm 2045",
+    "title_vi": "Chiến lược trí tuệ nhân tạo của Việt Nam đến năm 2030",
+    "authors_or_agency": [
+      "Thủ tướng Chính phủ"
+    ],
+    "year": 2026,
+    "type": "policy",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Quản trị AI",
+      "Chuyển đổi số"
+    ],
+    "key_findings": [
+      "Đến năm 2030, Việt Nam đặt mục tiêu dùng AI để hỗ trợ toàn bộ dịch vụ công trực tuyến và hồ sơ thủ tục hành chính.",
+      "Chiến lược đặt mục tiêu xây dựng ít nhất 5 nền tảng AI dùng chung và ít nhất 8 mô hình tiếng Việt theo 4 quy mô.",
+      "Mục tiêu đào tạo gồm ít nhất 10.000 người chuyên sâu về AI và trang bị kỹ năng AI cơ bản (AI literacy) cho 10 triệu lao động đã qua đào tạo."
+    ],
+    "policy_recommendations": [
+      "Bộ, ngành và địa phương cần lập kế hoạch triển khai, giao trách nhiệm cụ thể và đo lường kết quả."
+    ],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/policy/vn/2026/vn-chien-luoc-ai-1671-qd-ttg.pdf",
+    "source_url": "https://vanban.chinhphu.vn/?docid=219354&pageid=27160",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/policy/vn/2026/vn-chien-luoc-ai-1671-qd-ttg.md"
+  },
+  {
     "id": "india-heat-action-plans",
     "title": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
     "title_vi": "Các thành phố Ấn Độ ứng phó với nắng nóng cực đoan ra sao?",

@@ -5,7 +5,7 @@ Tìm tài liệu theo chủ đề, đối chiếu bản tóm tắt tiếng Việ
 [Tra cứu trên GitHub Pages](https://shirmtry.github.io/global-academic-policy-vault/) · [Kho PDF](https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs) · [Mục lục](catalog/index.jsonl) · [Nguồn](catalog/sources.yml)
 
 <!-- stats:start -->
-**4 tài liệu** · 3 nghiên cứu · 1 văn bản chính sách · 107 trang
+**5 tài liệu** · 3 nghiên cứu · 2 văn bản chính sách · 171 trang
 <!-- stats:end -->
 
 ## Cách lưu trữ
