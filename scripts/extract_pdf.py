@@ -3,13 +3,12 @@
 from __future__ import annotations
 
 import html
-import os
 import re
-import shutil
 import unicodedata
 from pathlib import Path
 
 import pymupdf
+from scan_ocr import read_scan
 
 from common import (
     FIELDS,
@@ -28,23 +27,6 @@ def compact(text: str) -> str:
     return "".join(c for c in plain if c.isalnum())
 
 
-def tessdata(lang: str) -> str:
-    options = [
-        os.environ.get("TESSDATA_PREFIX"),
-        r"C:\Program Files\Tesseract-OCR\tessdata",
-        "/usr/share/tesseract-ocr/5/tessdata",
-        "/usr/share/tesseract-ocr/4.00/tessdata",
-    ]
-    if shutil.which("tesseract"):
-        options.append(str(Path(shutil.which("tesseract")).parent / "tessdata"))
-    for folder in options:
-        if folder and all(
-            (Path(folder) / (s + ".traineddata")).is_file() for s in lang.split("+")
-        ):
-            return folder
-    raise RuntimeError(f"Install Tesseract languages {lang} and set TESSDATA_PREFIX")
-
-
 def text_blocks(page, textpage=None) -> str:
     blocks = page.get_text("blocks", sort=True, textpage=textpage)
     paragraphs = []
@@ -59,14 +41,14 @@ def text_blocks(page, textpage=None) -> str:
 
 def extract(pdf: Path, doc: dict) -> list[dict]:
     sections = []
-    lang = {"vi": "vie+eng", "en": "eng", "fr": "fra", "de": "deu"}.get(
+    lang = {"vi": "vie", "en": "eng", "fr": "fra", "de": "deu"}.get(
         doc["language"], "eng"
     )
     with pymupdf.open(pdf) as parsed:
         for idx, page in enumerate(parsed, 1):
             text = text_blocks(page)
-            method = "text"
-            if len(compact(text)) < 60 or text.count("\ufffd") > max(
+            method, table, caption = "text", [], ""
+            if len(compact(text)) < 300 or text.count("\ufffd") > max(
                 2, len(text) // 80
             ):
                 images = page.get_image_info()
@@ -76,18 +58,24 @@ def extract(pdf: Path, doc: dict) -> list[dict]:
                 )
                 if scanned or text.count("\ufffd") > 2:
                     print(f"  OCR {idx}/{len(parsed)} ({lang})", flush=True)
-                    tp = page.get_textpage_ocr(
-                        language=lang, dpi=300, full=True, tessdata=tessdata(lang)
+                    caption, table = read_scan(page, lang)
+                    ocr_text = "\n\n".join(
+                        filter(None, [caption, "\n".join("\t".join(r) for r in table)])
                     )
-                    ocr_text = text_blocks(page, tp)
                     if (
                         len(compact(ocr_text)) > len(compact(text))
                         or text.count("\ufffd") > 2
                     ):
                         text, method = ocr_text, "ocr"
-            sections.append(
-                {"page": idx, "heading": f"Trang {idx}", "method": method, "text": text}
-            )
+            section = {
+                "page": idx,
+                "heading": f"Trang {idx}",
+                "method": method,
+                "text": text,
+            }
+            if table and method == "ocr":
+                section.update({"table": table, "caption": caption})
+            sections.append(section)
     joined = compact("\n".join(s["text"] for s in sections))
     require(len(joined) >= 300, "No usable text in document")
     require(
@@ -132,7 +120,7 @@ def markdown(record: dict, row: dict) -> str:
     for name in [*FIELDS, *sorted(set(row) - set(FIELDS))]:
         value = row[name]
         if isinstance(value, list):
-            value = ", ".join(value)
+            value = ", ".join(map(str, value)) or "—"
         if value is None:
             value = "Không có"
         if str(value).startswith("https://"):
@@ -155,6 +143,36 @@ def markdown(record: dict, row: dict) -> str:
     for sec in record["extracted_sections"]:
         label = sec["heading"] + (" · OCR" if sec["method"] == "ocr" else "")
         text = md_safe(sec["text"]) or "*(Trang không có lớp văn bản đọc được.)*"
+        if sec.get("table"):
+            header, *body = sec["table"]
+            width = max(map(len, sec["table"]))
+            if len(header) < width or compact(header[0]) not in (
+                "stt",
+                "sit",
+                "sii",
+                "sitl",
+            ):
+                body = sec["table"]
+                header = [f"Cột {n + 1}" for n in range(width)]
+
+            def line(values):
+                return (
+                    "| "
+                    + " | ".join(
+                        md_safe(v) for v in values + [""] * (width - len(values))
+                    )
+                    + " |"
+                )
+
+            text = "\n".join(
+                [
+                    md_safe(sec["caption"]),
+                    "",
+                    line(header),
+                    line(["---"] * width),
+                    *map(line, body),
+                ]
+            )
         parts.extend(["### " + label, "", text, ""])
     return "\n".join(parts)
 
@@ -176,8 +194,9 @@ def extract_index_cleanup(pdf: Path, meta: dict, doc: dict, rows: list[dict]) ->
     }
     record = {**row, **{k: doc[k] for k in SUMMARY}, "extracted_sections": sections}
     base = data_base(row)
+    content = markdown(record, row)
     atomic(base.with_suffix(".json"), dump(record))
-    atomic(base.with_suffix(".md"), markdown(record, row))
+    atomic(base.with_suffix(".md"), content)
     updated = [r for r in rows if r["id"] != row["id"]] + [row]
     atomic(INDEX, "".join(dump(r, compact=True) for r in updated))
     rows[:] = updated
