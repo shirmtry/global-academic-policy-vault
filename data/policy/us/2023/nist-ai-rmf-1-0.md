@@ -43,7 +43,7 @@ NIST đưa ra một khung tự nguyện để tổ chức nhận diện, đánh 
 | `attribution` | Republished courtesy of the National Institute of Standards and Technology. |
 | `language` | en |
 | `license_url` | <https://www.nist.gov/open/license> |
-| `ocr_pages` |  |
+| `ocr_pages` | — |
 | `page_count` | 48 |
 | `pdf_url` | <https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936225> |
 | `redistribution_reviewed` | True |

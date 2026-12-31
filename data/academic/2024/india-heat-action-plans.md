@@ -39,7 +39,7 @@ Nhóm nghiên cứu đối chiếu kế hoạch chống nóng ở đô thị v�
 | `attribution` | © Các tác giả ghi trên tài liệu. PDF gốc do PLOS phát hành. Phần trích xuất được định dạng lại và tóm tắt bằng tiếng Việt. |
 | `language` | en |
 | `license_url` | <https://creativecommons.org/licenses/by/4.0/> |
-| `ocr_pages` |  |
+| `ocr_pages` | — |
 | `page_count` | 24 |
 | `pdf_url` | <https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000484&type=printable> |
 | `redistribution_reviewed` | True |

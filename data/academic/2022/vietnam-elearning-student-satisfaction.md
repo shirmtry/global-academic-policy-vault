@@ -39,7 +39,7 @@ Nghiên cứu khảo sát sinh viên Trường Đại học Dược Hà Nội v�
 | `attribution` | © Các tác giả ghi trên tài liệu. PDF gốc do PLOS phát hành. Phần trích xuất được định dạng lại và tóm tắt bằng tiếng Việt. |
 | `language` | en |
 | `license_url` | <https://creativecommons.org/licenses/by/4.0/> |
-| `ocr_pages` |  |
+| `ocr_pages` | — |
 | `page_count` | 11 |
 | `pdf_url` | <https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0278109&type=printable> |
 | `redistribution_reviewed` | True |
