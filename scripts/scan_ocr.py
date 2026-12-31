@@ -16,6 +16,7 @@ import pymupdf
 def tessdata(lang: str) -> str:
     options = [
         os.environ.get("TESSDATA_PREFIX"),
+        Path(__file__).resolve().parents[1] / ".vault" / "tessdata",
         r"C:\Program Files\Tesseract-OCR\tessdata",
         "/usr/share/tesseract-ocr/5/tessdata",
         "/usr/share/tesseract-ocr/4.00/tessdata",

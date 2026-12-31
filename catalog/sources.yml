@@ -21,6 +21,7 @@ sources:
   - id: plos
     name: PLOS ONE và PLOS Climate
     home: https://journals.plos.org/
+    api: https://api.plos.org/search
     hosts: [journals.plos.org]
     type: academic
     languages: [en]

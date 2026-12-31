@@ -93,6 +93,9 @@ def download(row: dict, hosts: list[str]) -> tuple[Path, dict]:
     require(
         not pdf.is_symlink() and not partial.is_symlink(), "Unsafe local cache file"
     )
+    require(
+        CACHE.resolve() == CACHE, "PDF buffer must be inside the current repository"
+    )
     if pdf.exists():
         # Only resume a verified file from this source. Keep it on any upload failure.
         sha, size = fingerprint(pdf)
