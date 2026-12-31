@@ -348,6 +348,365 @@
     "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0350805.md"
   },
   {
+    "id": "plos-pone-0341960",
+    "title": "Does access to finance condition firms’ green investment responses to environmental pressure? Evidence from Vietnam",
+    "title_vi": "Vốn vay và quyết định đầu tư xanh của doanh nghiệp Việt Nam",
+    "authors_or_agency": [
+      "Dinh Duc Truong"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Doanh nghiệp",
+      "Tài chính",
+      "Phát triển bền vững"
+    ],
+    "key_findings": [
+      "Áp lực về môi trường có liên hệ dương với khả năng đầu tư xanh nhưng mức độ liên hệ nhìn chung nhỏ.",
+      "Liên hệ này rõ hơn ở nhóm ít gặp khó khăn về vốn. Với nhóm bị hạn chế tài chính, mối liên hệ gần như không đáng kể.",
+      "Kết quả vẫn cho thấy sự khác biệt khi mô hình tính đến đặc điểm doanh nghiệp, ngành và khu vực hoạt động."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0341960.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0341960",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0341960.md"
+  },
+  {
+    "id": "plos-pone-0347481",
+    "title": "Social capital and its influence on sustainable economic development and natural resource management among ethnic minorities in Phu Tho province, Vietnam",
+    "title_vi": "Niềm tin trong cộng đồng và việc quản lý rừng ở Phú Thọ",
+    "authors_or_agency": [
+      "Van Khoat Vu",
+      "Kim Hanh Vu",
+      "Thi Thu Nga Vu"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Môi trường",
+      "Nông thôn"
+    ],
+    "key_findings": [
+      "Nghiên cứu thu thập thông tin từ 355 hộ ở Tân Sơn và Thanh Sơn. Có 80,6% ghi nhận sự tin cậy lẫn nhau ở mức cao.",
+      "Niềm tin, quan hệ xã hội và việc tham gia đoàn thể đều có liên hệ với mức độ hộ gia đình tham gia quản lý rừng.",
+      "Việc chia sẻ thông tin chủ yếu diễn ra trong phạm vi gia đình hoặc cùng dân tộc. Tác giả lưu ý nhu cầu mở rộng hợp tác giữa các nhóm."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0347481.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0347481",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0347481.md"
+  },
+  {
+    "id": "plos-pone-0345741",
+    "title": "(Re)defining urban villages and their potential in sustaining local authenticity: A case study of Da Lat, Viet Nam",
+    "title_vi": "Làng trong phố và bản sắc địa phương ở Đà Lạt",
+    "authors_or_agency": [
+      "Khoa Anh Doan"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Đô thị",
+      "Văn hóa"
+    ],
+    "key_findings": [
+      "Nghiên cứu đánh giá 74 làng theo tám tiêu chí và nhận diện nhiều dạng làng cùng tồn tại.",
+      "Phần lớn làng hiện hữu có liên hệ chặt chẽ với không gian và văn hóa địa phương, trong khi yếu tố sinh thái còn hạn chế.",
+      "Dự án thí điểm nổi bật về mục tiêu môi trường. Phương án giả định kết nối dự án với một làng lân cận cho điểm cân bằng hơn giữa các tiêu chí."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0345741.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0345741",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0345741.md"
+  },
+  {
+    "id": "plos-pone-0364210",
+    "title": "From social media escapism to impulse-buying tendency among Gen Z: The roles of hedonic browsing and upward social comparison",
+    "title_vi": "Lướt mạng giải trí và xu hướng mua sắm bốc đồng của thế hệ Z",
+    "authors_or_agency": [
+      "Ngoc-Hien Vo",
+      "Felicito Jabutay"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Tiêu dùng",
+      "Kinh tế số"
+    ],
+    "key_findings": [
+      "311 người thuộc thế hệ Z có mua sắm qua mạng xã hội tham gia khảo sát. Thước đo chính là xu hướng do họ tự báo cáo.",
+      "Mong muốn tạm thoát khỏi thực tế đi cùng việc lướt mạng giải trí nhiều hơn. Nhóm tác giả không thấy liên hệ trực tiếp với việc so sánh bản thân với người có điều kiện tốt hơn.",
+      "Cả việc lướt mạng giải trí lẫn so sánh theo hướng này đều gắn với xu hướng mua sắm bốc đồng cao hơn."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0364210.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364210",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0364210.md"
+  },
+  {
+    "id": "plos-pclm-0000846",
+    "title": "Climate change and financial statement information: The mediating role of IFRS implementation",
+    "title_vi": "Doanh nghiệp đưa yếu tố khí hậu vào báo cáo tài chính ra sao?",
+    "authors_or_agency": [
+      "Nguyen Phu Giang",
+      "Hoang Thi Tam"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Khí hậu",
+      "Doanh nghiệp"
+    ],
+    "key_findings": [
+      "Khảo sát từ tháng 3 đến tháng 5 năm 2022 thu được 180 câu trả lời hợp lệ trên 235 phiếu phát ra.",
+      "Ba nhóm nghiệp vụ nổi bật là định giá tài sản, hợp nhất kinh doanh và công cụ tài chính.",
+      "Áp dụng IFRS có liên hệ dương với chất lượng thông tin báo cáo. Độ mạnh và ý nghĩa thống kê khác nhau giữa các nghiệp vụ kế toán."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pclm-0000846.pdf",
+    "source_url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000846",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pclm-0000846.md"
+  },
+  {
+    "id": "plos-pone-0344896",
+    "title": "Market competition in banking and asset-liability maturity mismatch of non-financial firms: Evidence from Vietnam",
+    "title_vi": "Cạnh tranh ngân hàng và chênh lệch kỳ hạn vốn của doanh nghiệp",
+    "authors_or_agency": [
+      "Thi Minh Hue Phan",
+      "Japan Huynh"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Tài chính",
+      "Doanh nghiệp"
+    ],
+    "key_findings": [
+      "Dữ liệu theo dõi 498 doanh nghiệp trong giai đoạn 2008–2024.",
+      "Cạnh tranh ngân hàng cao hơn đi cùng việc dùng nhiều nợ ngắn hạn hơn so với nhu cầu đầu tư dài hạn. Kết quả tương tự khi thay thước đo và loại các giai đoạn khủng hoảng.",
+      "Mối liên hệ mạnh hơn ở doanh nghiệp phụ thuộc nhiều vào vốn ngân hàng, khó tiếp cận vốn hoặc có chi phí đi vay cao. Mối liên hệ yếu hơn ở ngành thâm dụng vốn."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0344896.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0344896",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0344896.md"
+  },
+  {
+    "id": "plos-pone-0344270",
+    "title": "When do book–tax differences matter for earnings persistence? The role of sales decline",
+    "title_vi": "Lợi nhuận ở doanh nghiệp Việt Nam có ổn định khi doanh số giảm?",
+    "authors_or_agency": [
+      "Dang Anh Tuan",
+      "Nguyen Ngoc Khanh Dung"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Doanh nghiệp",
+      "Tài chính"
+    ],
+    "key_findings": [
+      "Dữ liệu gồm 3.575 quan sát theo doanh nghiệp và năm trong giai đoạn 2013–2023 tại các công ty phi tài chính niêm yết.",
+      "Khả năng duy trì lợi nhuận thấp hơn khi doanh số giảm. Chênh lệch kế toán và thuế dương lớn cũng thường đi cùng mức ổn định thấp hơn.",
+      "Với chênh lệch âm lớn, kết quả thay đổi tùy mô hình. Phân tích chính chưa cho thấy doanh số giảm làm mối liên hệ này mạnh hơn một cách hệ thống."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0344270.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0344270",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0344270.md"
+  },
+  {
+    "id": "plos-pone-0342798",
+    "title": "The mediating role of knowledge sharing behavior and the moderating role of digital mindset: Evidence in Vietnam",
+    "title_vi": "Chia sẻ kiến thức trong các ngân hàng thương mại Việt Nam",
+    "authors_or_agency": [
+      "Tu Ngoc Tran",
+      "Nguyen Thi Thanh Tam",
+      "Khai Minh Tu"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Chuyển đổi số",
+      "Doanh nghiệp"
+    ],
+    "key_findings": [
+      "Bốn yếu tố được xem xét gồm cơ chế khen thưởng, cam kết với tổ chức, chiến lược và cơ cấu tổ chức.",
+      "Chia sẻ kiến thức là mắt xích trung gian trong mối liên hệ giữa bốn yếu tố trên và việc vận dụng kiến thức.",
+      "Tư duy số có liên hệ trực tiếp với việc vận dụng kiến thức, đồng thời gắn với mối liên hệ mạnh hơn giữa chia sẻ và áp dụng."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0342798.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342798",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0342798.md"
+  },
+  {
+    "id": "plos-pone-0342825",
+    "title": "Enhancing rainfall estimation accuracy with machine learning, cloud masking, and multi-source data: A case study of four coastal provinces in central Vietnam",
+    "title_vi": "Ước tính lượng mưa ở bốn tỉnh ven biển miền Trung",
+    "authors_or_agency": [
+      "Dong Vu Duy",
+      "An Hung Nguyen",
+      "Phat T. Nguyen",
+      "Huyen Thi Nguyen",
+      "Thanh Thi Nhat Nguyen"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Khí hậu",
+      "Trí tuệ nhân tạo"
+    ],
+    "key_findings": [
+      "Mô hình LGBM-3SC-CF được so với bốn sản phẩm ước tính mưa trong cùng khu vực.",
+      "Trong phép so sánh này, mô hình có chỉ số thành công tới hạn 0,55 và xác suất phát hiện 0,74.",
+      "Sai số tuyệt đối trung bình là 2,66 mm/giờ. Để ước tính gần thời gian thực, nghiên cứu còn cần thay đầu vào tái phân tích bằng dữ liệu khí tượng cập nhật nhanh."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0342825.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342825",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0342825.md"
+  },
+  {
+    "id": "plos-pone-0343361",
+    "title": "Artificial intelligence, digital skills, and income mobility: Skill heterogeneity effects and micro-evidence from Chinese households",
+    "title_vi": "Kỹ năng số và cơ hội tăng bậc thu nhập ở Trung Quốc",
+    "authors_or_agency": [
+      "Huiquan Liu",
+      "Linxiang Ye",
+      "Liangyu He"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Trung Quốc",
+    "topic_tags": [
+      "Trí tuệ nhân tạo",
+      "Việc làm"
+    ],
+    "key_findings": [
+      "Ở nhóm có kỹ năng số cao hơn, tiếp xúc với AI tại địa phương có liên hệ dương với khả năng chuyển lên bậc thu nhập cao hơn.",
+      "Bằng chứng rõ nhất nằm ở khả năng tăng bậc. Chưa có bằng chứng tương đương về việc tăng được nhiều bậc hơn trong số hộ đã đi lên.",
+      "Sự kết hợp giữa AI và kỹ năng số cũng đi cùng thu nhập tiền lương cao hơn và nhiều thành viên có việc làm hơn, trong khi tỷ lệ có việc của chủ hộ lại thấp hơn."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0343361.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0343361",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0343361.md"
+  },
+  {
+    "id": "plos-pone-0330482",
+    "title": "Assessment of community livelihood vulnerability to climate change in Vietnam: A case study of ethnic groups in Northern Upland Region",
+    "title_vi": "Mức độ dễ tổn thương của sinh kế ở vùng cao Yên Bái",
+    "authors_or_agency": [
+      "Bui Thi Hoang Lan",
+      "Dinh Duc Truong",
+      "Tran Tho Dat",
+      "Bui Huy Quang",
+      "Nguyen Dieu Hang",
+      "Le Huy Huan"
+    ],
+    "year": 2025,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Khí hậu",
+      "Nông thôn"
+    ],
+    "key_findings": [
+      "480 hộ tham gia. Chỉ số tổng hợp từ tám nhóm thông tin, gồm sinh kế, nguồn nước, đất đai và mức phơi nhiễm trước thiên tai.",
+      "Trong mẫu nghiên cứu, chỉ số của nhóm hộ người Thái là 0,43, cao hơn mức 0,37 của nhóm hộ người Tày.",
+      "Nhóm tác giả liên hệ chênh lệch với mức đa dạng sinh kế, học vấn, tiếp cận dịch vụ y tế và sự phụ thuộc vào tài nguyên nhạy cảm với khí hậu."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2025/plos-pone-0330482.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0330482",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2025/plos-pone-0330482.md"
+  },
+  {
+    "id": "plos-pone-0332154",
+    "title": "Predicting stock returns using machine learning combined with data envelopment analysis and automatic feature engineering: A case study on the Vietnamese stock market",
+    "title_vi": "Thử nghiệm dự báo lợi suất với dữ liệu doanh nghiệp bất động sản",
+    "authors_or_agency": [
+      "Hoang Thanh Nhon",
+      "Nga Do-Thi",
+      "Thao Nguyen-Trang"
+    ],
+    "year": 2025,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Trí tuệ nhân tạo",
+      "Tài chính"
+    ],
+    "key_findings": [
+      "Dữ liệu bao gồm 26 doanh nghiệp bất động sản niêm yết tại Sở Giao dịch Chứng khoán TP.HCM trong giai đoạn 2019–2024.",
+      "Khi thêm điểm hiệu quả kinh doanh, sai số tuyệt đối trung bình của mạng nơ-ron sâu giảm từ 0,337 xuống 0,196.",
+      "Mô hình cây tăng cường kết hợp điểm hiệu quả và tạo đặc trưng tự động có sai số tuyệt đối trung bình thấp nhất, ở mức 0,122."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2025/plos-pone-0332154.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0332154",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2025/plos-pone-0332154.md"
+  },
+  {
+    "id": "plos-pone-0333393",
+    "title": "Investigating sustainable development in transportation enterprises: Novel insights from new institutional economics and human capital theory. Evidence from HCM, Vietnam",
+    "title_vi": "Nhân lực và phát triển bền vững của doanh nghiệp vận tải TP.HCM",
+    "authors_or_agency": [
+      "Vu Thi Kim Hanh",
+      "Nguyen Hong Nga"
+    ],
+    "year": 2025,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Giao thông",
+      "Phát triển bền vững"
+    ],
+    "key_findings": [
+      "Nhóm tác giả chọn mẫu xác suất phân tầng gồm 354 doanh nghiệp vận tải ở TP.HCM.",
+      "Các yếu tố thể chế có cả liên hệ âm và dương, tùy khía cạnh của phát triển bền vững được xem xét.",
+      "Mô hình cho thấy quan hệ cùng chiều theo cả hai hướng giữa nguồn nhân lực và hai khía cạnh xã hội, môi trường. Kết quả phản ánh quan hệ thống kê trong mẫu."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2025/plos-pone-0333393.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0333393",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2025/plos-pone-0333393.md"
+  },
+  {
+    "id": "plos-pone-0335527",
+    "title": "The evolution of birth-order-specific son preference and compulsory primary education: Evidence from Vietnam",
+    "title_vi": "Giáo dục tiểu học của phụ nữ và xu hướng muốn con đầu là trai",
+    "authors_or_agency": [
+      "Ryo Hasegawa"
+    ],
+    "year": 2025,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Giáo dục",
+      "Bình đẳng giới"
+    ],
+    "key_findings": [
+      "Xu hướng muốn có con trai ngay lần sinh đầu trở nên rõ hơn theo thời gian, nhất là trong gia đình ít con.",
+      "Dựa vào sự gia tăng số năm đi học sau thay đổi chính sách năm 1991, nhóm nghiên cứu ước tính giáo dục tiểu học của phụ nữ làm giảm chỉ báo thiên vị con trai ở lần sinh đầu 3,13 điểm phần trăm.",
+      "Kết quả chưa cho thấy thiên lệch giới biến mất ở mọi thứ tự sinh. Việc kết hôn với người có học vấn cao hơn là một cơ chế được đề xuất."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2025/plos-pone-0335527.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0335527",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2025/plos-pone-0335527.md"
+  },
+  {
     "id": "india-heat-action-plans",
     "title": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
     "title_vi": "Các thành phố Ấn Độ ứng phó với nắng nóng cực đoan ra sao?",
@@ -375,6 +734,67 @@
     "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2024/india-heat-action-plans.pdf",
     "source_url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000484",
     "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2024/india-heat-action-plans.md"
+  },
+  {
+    "id": "plos-pone-0314786",
+    "title": "Assessing food consumed away from home in low-and middle-income countries by developing specific modules for household surveys: Experimental evidence from Vietnam and Burkina Faso",
+    "title_vi": "Bảng hỏi hộ gia đình đo bữa ăn ngoài nhà chính xác đến đâu?",
+    "authors_or_agency": [
+      "Edwige Landais",
+      "Raphaël Pelloquin",
+      "Elodie Maître d’Hôtel",
+      "Mai Truong Tuyet",
+      "Nga Hoang Thu",
+      "Yen Bui Thi Thao",
+      "Ha Do Thi Phuong",
+      "Trang Tran Thi Thu",
+      "Jérôme Somé",
+      "Christophe Béné",
+      "Eric O. Verger"
+    ],
+    "year": 2024,
+    "type": "academic",
+    "country_or_region": "Việt Nam và Burkina Faso",
+    "topic_tags": [
+      "Tiêu dùng",
+      "Phương pháp nghiên cứu"
+    ],
+    "key_findings": [
+      "Thử nghiệm gồm 918 người ở Việt Nam và 924 người ở Burkina Faso. Hai bảng hỏi lần lượt có 30 và 100 mục thực phẩm.",
+      "Mức trùng khớp trong việc xác định một người có ăn ngoài nhà hay không vượt 77% tại cả hai nước.",
+      "Cả hai bảng hỏi đều ước lượng thấp lượng năng lượng nạp vào và cao hơn chi tiêu thực tế theo phương pháp đối chiếu. Nhóm tác giả chưa chấp nhận công cụ nào là đủ giá trị đo lường."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2024/plos-pone-0314786.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0314786",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2024/plos-pone-0314786.md"
+  },
+  {
+    "id": "plos-pclm-0000516",
+    "title": "Addressing social equity in coastal climate adaptation planning: A case study of Norfolk, Virginia",
+    "title_vi": "Công bằng xã hội trong kế hoạch ứng phó khí hậu ven biển Norfolk",
+    "authors_or_agency": [
+      "Valerie Michel",
+      "Sadegh Eghdami",
+      "Majid Shafiee-Jood",
+      "Garrick Louis"
+    ],
+    "year": 2024,
+    "type": "academic",
+    "country_or_region": "Hoa Kỳ",
+    "topic_tags": [
+      "Khí hậu",
+      "Đô thị"
+    ],
+    "key_findings": [
+      "Lịch sử phân biệt đối xử trong tiếp cận nhà ở và tín dụng góp phần tạo nên khác biệt về mức độ dễ tổn thương giữa các cộng đồng.",
+      "Các bên tham gia chưa có chung cách hiểu về công bằng xã hội và sử dụng những công cụ lập kế hoạch khác nhau.",
+      "Giải pháp tại chỗ giúp đáp ứng nhu cầu cộng đồng, song có thể bỏ sót một số nhóm dân cư nếu thiếu phối hợp trong vùng."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2024/plos-pclm-0000516.pdf",
+    "source_url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000516",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2024/plos-pclm-0000516.md"
   },
   {
     "id": "nist-ai-rmf-1-0",
@@ -455,5 +875,31 @@
     "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2022/vietnam-elearning-student-satisfaction.pdf",
     "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0278109",
     "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2022/vietnam-elearning-student-satisfaction.md"
+  },
+  {
+    "id": "plos-pone-0235957",
+    "title": "Digital technology adoption scale in the blended learning context in higher education: Development, validation and testing of a specific tool",
+    "title_vi": "Đo mức sẵn sàng dùng công nghệ trong lớp học kết hợp",
+    "authors_or_agency": [
+      "Iuliana Mihaela Lazar",
+      "Georgeta Panisoara",
+      "Ion Ovidiu Panisoara"
+    ],
+    "year": 2020,
+    "type": "academic",
+    "country_or_region": "Romania",
+    "topic_tags": [
+      "Giáo dục",
+      "Chuyển đổi số"
+    ],
+    "key_findings": [
+      "Thang đo có 25 câu hỏi thuộc bảy nhóm, trong đó tách sự quen thuộc với công cụ truyền thống và công nghệ cao.",
+      "Bốn giai đoạn lần lượt sử dụng các mẫu 250, 206, 262 và 310 người học tại hai trường đại học.",
+      "Phân tích cho thấy cấu trúc thang đo ổn định giữa bậc đại học và cao học, tạo cơ sở so sánh hai nhóm người học."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2020/plos-pone-0235957.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0235957",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2020/plos-pone-0235957.md"
   }
 ]

@@ -1,0 +1,567 @@
+batch: 3
+documents:
+- id: plos-pone-0341960
+  source: plos
+  title: Does access to finance condition firms’ green investment responses to environmental pressure? Evidence from Vietnam
+  authors_or_agency:
+  - Dinh Duc Truong
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0341960
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0341960&type=printable
+  doi: 10.1371/journal.pone.0341960
+  title_vi: Vốn vay và quyết định đầu tư xanh của doanh nghiệp Việt Nam
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Doanh nghiệp
+  - Tài chính
+  - Phát triển bền vững
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-05-04'
+  publisher_checked_at: '2026-12-31T08:22:58+07:00'
+  publisher_sha256: 4065a30d68bccc6c524a3a6f99f6a4c8c8ac7259dc1282e5a03a38bec71b607b
+  verify_terms:
+  - journal.pone.0341960
+  - World Bank
+  abstract_or_exec_summary: Dùng dữ liệu Điều tra Doanh nghiệp của Ngân hàng Thế giới, nhóm tác giả xem xét vì sao các doanh nghiệp phản ứng khác nhau trước sức ép về môi trường.
+  key_findings:
+  - Áp lực về môi trường có liên hệ dương với khả năng đầu tư xanh nhưng mức độ liên hệ nhìn chung nhỏ.
+  - Liên hệ này rõ hơn ở nhóm ít gặp khó khăn về vốn. Với nhóm bị hạn chế tài chính, mối liên hệ gần như không đáng kể.
+  - Kết quả vẫn cho thấy sự khác biệt khi mô hình tính đến đặc điểm doanh nghiệp, ngành và khu vực hoạt động.
+  policy_recommendations: []
+- id: plos-pone-0347481
+  source: plos
+  title: Social capital and its influence on sustainable economic development and natural resource management among ethnic minorities in Phu Tho province, Vietnam
+  authors_or_agency:
+  - Van Khoat Vu
+  - Kim Hanh Vu
+  - Thi Thu Nga Vu
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0347481
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0347481&type=printable
+  doi: 10.1371/journal.pone.0347481
+  title_vi: Niềm tin trong cộng đồng và việc quản lý rừng ở Phú Thọ
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Môi trường
+  - Nông thôn
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-04-24'
+  publisher_checked_at: '2026-12-31T08:24:00+07:00'
+  publisher_sha256: 14a7d504e268d6d8b736fec7c6de12322171b3b46a12e9cf7c2c974c36d91a63
+  verify_terms:
+  - journal.pone.0347481
+  - '355'
+  abstract_or_exec_summary: Khảo sát, phỏng vấn và thảo luận nhóm tại vùng gần Vườn quốc gia Xuân Sơn giúp làm rõ vai trò của các mối quan hệ xã hội trong quản lý tài nguyên.
+  key_findings:
+  - Nghiên cứu thu thập thông tin từ 355 hộ ở Tân Sơn và Thanh Sơn. Có 80,6% ghi nhận sự tin cậy lẫn nhau ở mức cao.
+  - Niềm tin, quan hệ xã hội và việc tham gia đoàn thể đều có liên hệ với mức độ hộ gia đình tham gia quản lý rừng.
+  - Việc chia sẻ thông tin chủ yếu diễn ra trong phạm vi gia đình hoặc cùng dân tộc. Tác giả lưu ý nhu cầu mở rộng hợp tác giữa các nhóm.
+  policy_recommendations: []
+- id: plos-pone-0345741
+  source: plos
+  title: '(Re)defining urban villages and their potential in sustaining local authenticity: A case study of Da Lat, Viet Nam'
+  authors_or_agency:
+  - Khoa Anh Doan
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0345741
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0345741&type=printable
+  doi: 10.1371/journal.pone.0345741
+  title_vi: Làng trong phố và bản sắc địa phương ở Đà Lạt
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Đô thị
+  - Văn hóa
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-04-03'
+  publisher_checked_at: '2026-12-31T08:25:03+07:00'
+  publisher_sha256: 1fa6ebb07d648e58d01808beaa61d0ea6f2f1d54db55a9d0ee3aa305df899c75
+  verify_terms:
+  - journal.pone.0345741
+  - '74'
+  abstract_or_exec_summary: Nhóm tác giả đối chiếu lịch sử, bản đồ và đánh giá của chuyên gia để tìm hiểu các dạng làng đô thị ở Đà Lạt, trong đó có mô hình làng đô thị xanh thí điểm.
+  key_findings:
+  - Nghiên cứu đánh giá 74 làng theo tám tiêu chí và nhận diện nhiều dạng làng cùng tồn tại.
+  - Phần lớn làng hiện hữu có liên hệ chặt chẽ với không gian và văn hóa địa phương, trong khi yếu tố sinh thái còn hạn chế.
+  - Dự án thí điểm nổi bật về mục tiêu môi trường. Phương án giả định kết nối dự án với một làng lân cận cho điểm cân bằng hơn giữa các tiêu chí.
+  policy_recommendations: []
+- id: plos-pone-0364210
+  source: plos
+  title: 'From social media escapism to impulse-buying tendency among Gen Z: The roles of hedonic browsing and upward social comparison'
+  authors_or_agency:
+  - Ngoc-Hien Vo
+  - Felicito Jabutay
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364210
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364210&type=printable
+  doi: 10.1371/journal.pone.0364210
+  title_vi: Lướt mạng giải trí và xu hướng mua sắm bốc đồng của thế hệ Z
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Tiêu dùng
+  - Kinh tế số
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-12-04'
+  publisher_checked_at: '2026-12-31T08:26:05+07:00'
+  publisher_sha256: 2efa2400d3af841314fd186b2f1b03c042df33131c413f699567d2a0beb904de
+  verify_terms:
+  - journal.pone.0364210
+  - '311'
+  abstract_or_exec_summary: Nghiên cứu tại Việt Nam xem xét mối liên hệ giữa nhu cầu tạm quên áp lực, thói quen lướt mạng để tìm niềm vui và việc so sánh mình với người khác.
+  key_findings:
+  - 311 người thuộc thế hệ Z có mua sắm qua mạng xã hội tham gia khảo sát. Thước đo chính là xu hướng do họ tự báo cáo.
+  - Mong muốn tạm thoát khỏi thực tế đi cùng việc lướt mạng giải trí nhiều hơn. Nhóm tác giả không thấy liên hệ trực tiếp với việc so sánh bản thân với người có điều kiện tốt hơn.
+  - Cả việc lướt mạng giải trí lẫn so sánh theo hướng này đều gắn với xu hướng mua sắm bốc đồng cao hơn.
+  policy_recommendations: []
+- id: plos-pclm-0000846
+  source: plos
+  title: 'Climate change and financial statement information: The mediating role of IFRS implementation'
+  authors_or_agency:
+  - Nguyen Phu Giang
+  - Hoang Thi Tam
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000846
+  pdf_url: https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000846&type=printable
+  doi: 10.1371/journal.pclm.0000846
+  title_vi: Doanh nghiệp đưa yếu tố khí hậu vào báo cáo tài chính ra sao?
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Khí hậu
+  - Doanh nghiệp
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-12-04'
+  publisher_checked_at: '2026-12-31T08:27:08+07:00'
+  publisher_sha256: 8e8bfbb189dd8333b5b416f0b131c9a53ee203b8259cdec6266319a33a08c735
+  verify_terms:
+  - journal.pclm.0000846
+  - IFRS
+  abstract_or_exec_summary: Nghiên cứu tìm hiểu vai trò của Chuẩn mực báo cáo tài chính quốc tế (IFRS) trong việc phản ánh yếu tố khí hậu ở doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam.
+  key_findings:
+  - Khảo sát từ tháng 3 đến tháng 5 năm 2022 thu được 180 câu trả lời hợp lệ trên 235 phiếu phát ra.
+  - Ba nhóm nghiệp vụ nổi bật là định giá tài sản, hợp nhất kinh doanh và công cụ tài chính.
+  - Áp dụng IFRS có liên hệ dương với chất lượng thông tin báo cáo. Độ mạnh và ý nghĩa thống kê khác nhau giữa các nghiệp vụ kế toán.
+  policy_recommendations: []
+- id: plos-pone-0344896
+  source: plos
+  title: 'Market competition in banking and asset-liability maturity mismatch of non-financial firms: Evidence from Vietnam'
+  authors_or_agency:
+  - Thi Minh Hue Phan
+  - Japan Huynh
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0344896
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0344896&type=printable
+  doi: 10.1371/journal.pone.0344896
+  title_vi: Cạnh tranh ngân hàng và chênh lệch kỳ hạn vốn của doanh nghiệp
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Tài chính
+  - Doanh nghiệp
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-07-06'
+  publisher_checked_at: '2026-12-31T08:28:10+07:00'
+  publisher_sha256: 6e5e5c7c42e3372bedaf698d4e0e2b7df969a26485b7b29ea4089ac6781c16dd
+  verify_terms:
+  - journal.pone.0344896
+  - '498'
+  abstract_or_exec_summary: Nhóm tác giả đối chiếu mức cạnh tranh trong ngành ngân hàng với cách các doanh nghiệp phi tài chính niêm yết tại Việt Nam lựa chọn kỳ hạn vay cho các khoản đầu tư.
+  key_findings:
+  - Dữ liệu theo dõi 498 doanh nghiệp trong giai đoạn 2008–2024.
+  - Cạnh tranh ngân hàng cao hơn đi cùng việc dùng nhiều nợ ngắn hạn hơn so với nhu cầu đầu tư dài hạn. Kết quả tương tự khi thay thước đo và loại các giai đoạn khủng hoảng.
+  - Mối liên hệ mạnh hơn ở doanh nghiệp phụ thuộc nhiều vào vốn ngân hàng, khó tiếp cận vốn hoặc có chi phí đi vay cao. Mối liên hệ yếu hơn ở ngành thâm dụng vốn.
+  policy_recommendations: []
+- id: plos-pone-0344270
+  source: plos
+  title: When do book–tax differences matter for earnings persistence? The role of sales decline
+  authors_or_agency:
+  - Dang Anh Tuan
+  - Nguyen Ngoc Khanh Dung
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0344270
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0344270&type=printable
+  doi: 10.1371/journal.pone.0344270
+  title_vi: Lợi nhuận ở doanh nghiệp Việt Nam có ổn định khi doanh số giảm?
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Doanh nghiệp
+  - Tài chính
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-10-28'
+  publisher_checked_at: '2026-12-31T08:29:13+07:00'
+  publisher_sha256: 9e18a9025e0aa6468b56b4af8577ee4c0aa8e5b0493f967c2492be4ae3e9f449
+  verify_terms:
+  - journal.pone.0344270
+  - '2013'
+  abstract_or_exec_summary: Nghiên cứu xem xét lợi nhuận kế toán trước thuế năm nay liên hệ như thế nào với năm tiếp theo, đồng thời phân tích chênh lệch giữa số liệu kế toán và thuế.
+  key_findings:
+  - Dữ liệu gồm 3.575 quan sát theo doanh nghiệp và năm trong giai đoạn 2013–2023 tại các công ty phi tài chính niêm yết.
+  - Khả năng duy trì lợi nhuận thấp hơn khi doanh số giảm. Chênh lệch kế toán và thuế dương lớn cũng thường đi cùng mức ổn định thấp hơn.
+  - Với chênh lệch âm lớn, kết quả thay đổi tùy mô hình. Phân tích chính chưa cho thấy doanh số giảm làm mối liên hệ này mạnh hơn một cách hệ thống.
+  policy_recommendations: []
+- id: plos-pone-0314786
+  source: plos
+  title: 'Assessing food consumed away from home in low-and middle-income countries by developing specific modules for household surveys: Experimental evidence from Vietnam and Burkina Faso'
+  authors_or_agency:
+  - Edwige Landais
+  - Raphaël Pelloquin
+  - Elodie Maître d’Hôtel
+  - Mai Truong Tuyet
+  - Nga Hoang Thu
+  - Yen Bui Thi Thao
+  - Ha Do Thi Phuong
+  - Trang Tran Thi Thu
+  - Jérôme Somé
+  - Christophe Béné
+  - Eric O. Verger
+  year: 2024
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0314786
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0314786&type=printable
+  doi: 10.1371/journal.pone.0314786
+  title_vi: Bảng hỏi hộ gia đình đo bữa ăn ngoài nhà chính xác đến đâu?
+  country_or_region: Việt Nam và Burkina Faso
+  region_slug: vn-bf
+  topic_tags:
+  - Tiêu dùng
+  - Phương pháp nghiên cứu
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2024-12-02'
+  publisher_checked_at: '2026-12-31T08:30:16+07:00'
+  publisher_sha256: 653c69f18804da4c69048f92289b2ec79f58813ad4f0fa43e6894caf3d943b9d
+  verify_terms:
+  - journal.pone.0314786
+  - Burkina Faso
+  abstract_or_exec_summary: Nhóm nghiên cứu thử hai bảng hỏi về thực phẩm tiêu thụ ngoài nhà trong bảy ngày. Họ so sánh với ba lần người tham gia nhớ lại khẩu phần trong 24 giờ ở các ngày khác nhau.
+  key_findings:
+  - Thử nghiệm gồm 918 người ở Việt Nam và 924 người ở Burkina Faso. Hai bảng hỏi lần lượt có 30 và 100 mục thực phẩm.
+  - Mức trùng khớp trong việc xác định một người có ăn ngoài nhà hay không vượt 77% tại cả hai nước.
+  - Cả hai bảng hỏi đều ước lượng thấp lượng năng lượng nạp vào và cao hơn chi tiêu thực tế theo phương pháp đối chiếu. Nhóm tác giả chưa chấp nhận công cụ nào là đủ giá trị đo lường.
+  policy_recommendations: []
+- id: plos-pone-0330482
+  source: plos
+  title: 'Assessment of community livelihood vulnerability to climate change in Vietnam: A case study of ethnic groups in Northern Upland Region'
+  authors_or_agency:
+  - Bui Thi Hoang Lan
+  - Dinh Duc Truong
+  - Tran Tho Dat
+  - Bui Huy Quang
+  - Nguyen Dieu Hang
+  - Le Huy Huan
+  year: 2025
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0330482
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0330482&type=printable
+  doi: 10.1371/journal.pone.0330482
+  title_vi: Mức độ dễ tổn thương của sinh kế ở vùng cao Yên Bái
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Khí hậu
+  - Nông thôn
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2025-09-08'
+  publisher_checked_at: '2026-12-31T08:31:18+07:00'
+  publisher_sha256: cdee29479105ca436393bdce263f2e9656caf23889de09d42aeda41f27e70dc2
+  verify_terms:
+  - journal.pone.0330482
+  - '480'
+  abstract_or_exec_summary: Nghiên cứu dùng chỉ số dễ tổn thương sinh kế để so sánh các hộ người Tày và người Thái trong vùng khảo sát tại Yên Bái. Kết quả gắn với điều kiện của các cộng đồng được khảo sát.
+  key_findings:
+  - 480 hộ tham gia. Chỉ số tổng hợp từ tám nhóm thông tin, gồm sinh kế, nguồn nước, đất đai và mức phơi nhiễm trước thiên tai.
+  - Trong mẫu nghiên cứu, chỉ số của nhóm hộ người Thái là 0,43, cao hơn mức 0,37 của nhóm hộ người Tày.
+  - Nhóm tác giả liên hệ chênh lệch với mức đa dạng sinh kế, học vấn, tiếp cận dịch vụ y tế và sự phụ thuộc vào tài nguyên nhạy cảm với khí hậu.
+  policy_recommendations: []
+- id: plos-pone-0332154
+  source: plos
+  title: 'Predicting stock returns using machine learning combined with data envelopment analysis and automatic feature engineering: A case study on the Vietnamese stock market'
+  authors_or_agency:
+  - Hoang Thanh Nhon
+  - Nga Do-Thi
+  - Thao Nguyen-Trang
+  year: 2025
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0332154
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0332154&type=printable
+  doi: 10.1371/journal.pone.0332154
+  title_vi: Thử nghiệm dự báo lợi suất với dữ liệu doanh nghiệp bất động sản
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Trí tuệ nhân tạo
+  - Tài chính
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2025-09-25'
+  publisher_checked_at: '2026-12-31T08:32:21+07:00'
+  publisher_sha256: 78572f0ba4444ef9865acb94fe45cfc0b187a464bb83893990de7f1aa07e276a
+  verify_terms:
+  - journal.pone.0332154
+  - '2019'
+  abstract_or_exec_summary: Nghiên cứu so sánh các mô hình học máy khi bổ sung điểm hiệu quả kinh doanh vào bộ chỉ báo. Các sai số được báo cáo cho mẫu thử lịch sử và không bảo đảm kết quả đầu tư sau này.
+  key_findings:
+  - Dữ liệu bao gồm 26 doanh nghiệp bất động sản niêm yết tại Sở Giao dịch Chứng khoán TP.HCM trong giai đoạn 2019–2024.
+  - Khi thêm điểm hiệu quả kinh doanh, sai số tuyệt đối trung bình của mạng nơ-ron sâu giảm từ 0,337 xuống 0,196.
+  - Mô hình cây tăng cường kết hợp điểm hiệu quả và tạo đặc trưng tự động có sai số tuyệt đối trung bình thấp nhất, ở mức 0,122.
+  policy_recommendations: []
+- id: plos-pone-0333393
+  source: plos
+  title: 'Investigating sustainable development in transportation enterprises: Novel insights from new institutional economics and human capital theory. Evidence from HCM, Vietnam'
+  authors_or_agency:
+  - Vu Thi Kim Hanh
+  - Nguyen Hong Nga
+  year: 2025
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0333393
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0333393&type=printable
+  doi: 10.1371/journal.pone.0333393
+  title_vi: Nhân lực và phát triển bền vững của doanh nghiệp vận tải TP.HCM
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Giao thông
+  - Phát triển bền vững
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2025-11-17'
+  publisher_checked_at: '2026-12-31T08:33:50+07:00'
+  publisher_sha256: d0fa0b8cdb5240529f05e366897a46c15ef2bc8b53f0169ac35a959e76ac171c
+  verify_terms:
+  - journal.pone.0333393
+  - '354'
+  abstract_or_exec_summary: Nghiên cứu so sánh vai trò của thể chế và nguồn nhân lực trên ba mặt kinh tế, xã hội và môi trường trong hoạt động vận tải đô thị.
+  key_findings:
+  - Nhóm tác giả chọn mẫu xác suất phân tầng gồm 354 doanh nghiệp vận tải ở TP.HCM.
+  - Các yếu tố thể chế có cả liên hệ âm và dương, tùy khía cạnh của phát triển bền vững được xem xét.
+  - Mô hình cho thấy quan hệ cùng chiều theo cả hai hướng giữa nguồn nhân lực và hai khía cạnh xã hội, môi trường. Kết quả phản ánh quan hệ thống kê trong mẫu.
+  policy_recommendations: []
+- id: plos-pone-0335527
+  source: plos
+  title: 'The evolution of birth-order-specific son preference and compulsory primary education: Evidence from Vietnam'
+  authors_or_agency:
+  - Ryo Hasegawa
+  year: 2025
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0335527
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0335527&type=printable
+  doi: 10.1371/journal.pone.0335527
+  title_vi: Giáo dục tiểu học của phụ nữ và xu hướng muốn con đầu là trai
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Giáo dục
+  - Bình đẳng giới
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2025-12-01'
+  publisher_checked_at: '2026-12-31T08:34:51+07:00'
+  publisher_sha256: 5d08efd8e229f6605e9d5df6d44e745ed1b633730b5472308a0aca912de1b6b8
+  verify_terms:
+  - journal.pone.0335527
+  - '1989'
+  abstract_or_exec_summary: Bốn kỳ tổng điều tra dân số Việt Nam từ 1989 đến 2019 giúp nhóm tác giả xem xét sở thích sinh con trai theo thứ tự sinh và sự thay đổi sau chính sách phổ cập tiểu học.
+  key_findings:
+  - Xu hướng muốn có con trai ngay lần sinh đầu trở nên rõ hơn theo thời gian, nhất là trong gia đình ít con.
+  - Dựa vào sự gia tăng số năm đi học sau thay đổi chính sách năm 1991, nhóm nghiên cứu ước tính giáo dục tiểu học của phụ nữ làm giảm chỉ báo thiên vị con trai ở lần sinh đầu 3,13 điểm phần trăm.
+  - Kết quả chưa cho thấy thiên lệch giới biến mất ở mọi thứ tự sinh. Việc kết hôn với người có học vấn cao hơn là một cơ chế được đề xuất.
+  policy_recommendations: []
+- id: plos-pone-0342798
+  source: plos
+  title: 'The mediating role of knowledge sharing behavior and the moderating role of digital mindset: Evidence in Vietnam'
+  authors_or_agency:
+  - Tu Ngoc Tran
+  - Nguyen Thi Thanh Tam
+  - Khai Minh Tu
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342798
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0342798&type=printable
+  doi: 10.1371/journal.pone.0342798
+  title_vi: Chia sẻ kiến thức trong các ngân hàng thương mại Việt Nam
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Chuyển đổi số
+  - Doanh nghiệp
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-03-05'
+  publisher_checked_at: '2026-12-31T08:35:54+07:00'
+  publisher_sha256: 98e89e33a03014fb3d547e682b7dcdf73da17ab15fd47426b08ac0ffa43c07c8
+  verify_terms:
+  - journal.pone.0342798
+  - knowledge sharing
+  abstract_or_exec_summary: Nghiên cứu xem xét cách nhân viên biến kiến thức được chia sẻ thành ứng dụng trong công việc. Mô hình phân tích đồng thời điều kiện của tổ chức và tư duy số.
+  key_findings:
+  - Bốn yếu tố được xem xét gồm cơ chế khen thưởng, cam kết với tổ chức, chiến lược và cơ cấu tổ chức.
+  - Chia sẻ kiến thức là mắt xích trung gian trong mối liên hệ giữa bốn yếu tố trên và việc vận dụng kiến thức.
+  - Tư duy số có liên hệ trực tiếp với việc vận dụng kiến thức, đồng thời gắn với mối liên hệ mạnh hơn giữa chia sẻ và áp dụng.
+  policy_recommendations: []
+- id: plos-pone-0342825
+  source: plos
+  title: 'Enhancing rainfall estimation accuracy with machine learning, cloud masking, and multi-source data: A case study of four coastal provinces in central Vietnam'
+  authors_or_agency:
+  - Dong Vu Duy
+  - An Hung Nguyen
+  - Phat T. Nguyen
+  - Huyen Thi Nguyen
+  - Thanh Thi Nhat Nguyen
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342825
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0342825&type=printable
+  doi: 10.1371/journal.pone.0342825
+  title_vi: Ước tính lượng mưa ở bốn tỉnh ven biển miền Trung
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Khí hậu
+  - Trí tuệ nhân tạo
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-02-13'
+  publisher_checked_at: '2026-12-31T08:36:57+07:00'
+  publisher_sha256: db7da49462e303a6075f4d7c762a3974d2da6d7e7114ab2be6d268ea3f05f1b4
+  verify_terms:
+  - journal.pone.0342825
+  - Himawari
+  abstract_or_exec_summary: Nhóm tác giả kết hợp dữ liệu vệ tinh, tái phân tích khí tượng, địa hình và trạm đo mưa. Phương pháp dùng ba bước phân loại cùng kỹ thuật nhận diện vùng mây.
+  key_findings:
+  - Mô hình LGBM-3SC-CF được so với bốn sản phẩm ước tính mưa trong cùng khu vực.
+  - Trong phép so sánh này, mô hình có chỉ số thành công tới hạn 0,55 và xác suất phát hiện 0,74.
+  - Sai số tuyệt đối trung bình là 2,66 mm/giờ. Để ước tính gần thời gian thực, nghiên cứu còn cần thay đầu vào tái phân tích bằng dữ liệu khí tượng cập nhật nhanh.
+  policy_recommendations: []
+- id: plos-pclm-0000516
+  source: plos
+  title: 'Addressing social equity in coastal climate adaptation planning: A case study of Norfolk, Virginia'
+  authors_or_agency:
+  - Valerie Michel
+  - Sadegh Eghdami
+  - Majid Shafiee-Jood
+  - Garrick Louis
+  year: 2024
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000516
+  pdf_url: https://journals.plos.org/climate/article/file?id=10.1371/journal.pclm.0000516&type=printable
+  doi: 10.1371/journal.pclm.0000516
+  title_vi: Công bằng xã hội trong kế hoạch ứng phó khí hậu ven biển Norfolk
+  country_or_region: Hoa Kỳ
+  region_slug: us
+  topic_tags:
+  - Khí hậu
+  - Đô thị
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2024-12-30'
+  publisher_checked_at: '2026-12-31T08:38:00+07:00'
+  publisher_sha256: 44d3b74b108ddc985861a6420537d8dd71a908d645ff37c85e1121f0b3dcd1b0
+  verify_terms:
+  - journal.pclm.0000516
+  - Norfolk
+  abstract_or_exec_summary: Thành phố Norfolk thuộc bang Virginia là trường hợp nghiên cứu về cách phân bổ nguồn lực khi các khu dân cư chịu rủi ro khí hậu khác nhau. Nhóm tác giả phỏng vấn đại diện chính quyền, tổ chức xã hội và giới học thuật.
+  key_findings:
+  - Lịch sử phân biệt đối xử trong tiếp cận nhà ở và tín dụng góp phần tạo nên khác biệt về mức độ dễ tổn thương giữa các cộng đồng.
+  - Các bên tham gia chưa có chung cách hiểu về công bằng xã hội và sử dụng những công cụ lập kế hoạch khác nhau.
+  - Giải pháp tại chỗ giúp đáp ứng nhu cầu cộng đồng, song có thể bỏ sót một số nhóm dân cư nếu thiếu phối hợp trong vùng.
+  policy_recommendations: []
+- id: plos-pone-0235957
+  source: plos
+  title: 'Digital technology adoption scale in the blended learning context in higher education: Development, validation and testing of a specific tool'
+  authors_or_agency:
+  - Iuliana Mihaela Lazar
+  - Georgeta Panisoara
+  - Ion Ovidiu Panisoara
+  year: 2020
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0235957
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0235957&type=printable
+  doi: 10.1371/journal.pone.0235957
+  title_vi: Đo mức sẵn sàng dùng công nghệ trong lớp học kết hợp
+  country_or_region: Romania
+  region_slug: ro
+  topic_tags:
+  - Giáo dục
+  - Chuyển đổi số
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2020-07-10'
+  publisher_checked_at: '2026-12-31T08:39:02+07:00'
+  publisher_sha256: c9c0ac065b624186b8622d49e05b5ece302caedf99f29902618556f6f8975d05
+  verify_terms:
+  - journal.pone.0235957
+  - Romania
+  abstract_or_exec_summary: Nhóm nghiên cứu xây dựng thang đo cho sinh viên học kết hợp trực tuyến và trực tiếp. Họ bổ sung mức quen thuộc với công nghệ vào mô hình chấp nhận công nghệ.
+  key_findings:
+  - Thang đo có 25 câu hỏi thuộc bảy nhóm, trong đó tách sự quen thuộc với công cụ truyền thống và công nghệ cao.
+  - Bốn giai đoạn lần lượt sử dụng các mẫu 250, 206, 262 và 310 người học tại hai trường đại học.
+  - Phân tích cho thấy cấu trúc thang đo ổn định giữa bậc đại học và cao học, tạo cơ sở so sánh hai nhóm người học.
+  policy_recommendations: []
+- id: plos-pone-0343361
+  source: plos
+  title: 'Artificial intelligence, digital skills, and income mobility: Skill heterogeneity effects and micro-evidence from Chinese households'
+  authors_or_agency:
+  - Huiquan Liu
+  - Linxiang Ye
+  - Liangyu He
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0343361
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0343361&type=printable
+  doi: 10.1371/journal.pone.0343361
+  title_vi: Kỹ năng số và cơ hội tăng bậc thu nhập ở Trung Quốc
+  country_or_region: Trung Quốc
+  region_slug: cn
+  topic_tags:
+  - Trí tuệ nhân tạo
+  - Việc làm
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-12-30'
+  publisher_checked_at: '2026-12-31T08:40:04+07:00'
+  publisher_sha256: fc1e17a9b4653d39ec449f15fdbc9469018b0f7c23a4e4ff53799960e5700bde
+  verify_terms:
+  - journal.pone.0343361
+  - '2014'
+  abstract_or_exec_summary: Nghiên cứu ghép dữ liệu hộ gia đình với chỉ số phát triển AI tại địa phương. Phân tích chính dùng các thước đo kỹ năng số có thể so sánh từ năm 2014 và loại các hộ đã ở nhóm thu nhập cao nhất ban đầu.
+  key_findings:
+  - Ở nhóm có kỹ năng số cao hơn, tiếp xúc với AI tại địa phương có liên hệ dương với khả năng chuyển lên bậc thu nhập cao hơn.
+  - Bằng chứng rõ nhất nằm ở khả năng tăng bậc. Chưa có bằng chứng tương đương về việc tăng được nhiều bậc hơn trong số hộ đã đi lên.
+  - Sự kết hợp giữa AI và kỹ năng số cũng đi cùng thu nhập tiền lương cao hơn và nhiều thành viên có việc làm hơn, trong khi tỷ lệ có việc của chủ hộ lại thấp hơn.
+  policy_recommendations: []
