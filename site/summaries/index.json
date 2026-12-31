@@ -26,6 +26,328 @@
     "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/policy/vn/2026/vn-chien-luoc-ai-1671-qd-ttg.md"
   },
   {
+    "id": "plos-pone-0336518",
+    "title": "Modeling electric vehicle purchase intention through technology orientation, monetary benefit, and eWOM: Evidence from urban Vietnamese consumers",
+    "title_vi": "Điều gì gắn với ý định mua xe điện ở đô thị Việt Nam?",
+    "authors_or_agency": [
+      "Thang Dinh Le",
+      "Anh Tran Tu Nguyen",
+      "Tai Tan Bui"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Giao thông",
+      "Tiêu dùng"
+    ],
+    "key_findings": [
+      "547 người chưa dùng xe điện trả lời khảo sát trực tuyến. Phần lớn còn trẻ, sống ở đô thị và tập trung tại TP.HCM.",
+      "Thái độ với xe điện có liên hệ mạnh nhất với ý định mua. Trong mô hình, lợi ích tài chính cảm nhận liên hệ với ý định thông qua thái độ.",
+      "Lời giới thiệu trên mạng có liên hệ trực tiếp nhỏ và cả liên hệ gián tiếp. Kết quả về mức ưa thích công nghệ mới thay đổi theo cách ước lượng."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0336518.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0336518",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0336518.md"
+  },
+  {
+    "id": "plos-pone-0363891",
+    "title": "ESG reporting perceptions from lecturer perspectives: The case of Vietnamese Universities",
+    "title_vi": "Giảng viên đại học nhìn nhận báo cáo ESG như thế nào?",
+    "authors_or_agency": [
+      "Thi Phuong Dung Nguyen",
+      "Ha Dac Viet Nguyen",
+      "Ha Phuong Nguyen",
+      "Thi Thanh Hong Pham"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Giáo dục",
+      "Phát triển bền vững"
+    ],
+    "key_findings": [
+      "Phân tích dựa trên câu trả lời của 437 giảng viên đủ điều kiện.",
+      "Giảng viên có đánh giá tích cực hơn khi họ thấy việc báo cáo hữu ích, có kiến thức về ESG hoặc nhận thấy trường có chương trình hành động về phát triển bền vững.",
+      "Việc trường công bố báo cáo ESG lại có liên hệ âm với đánh giá của giảng viên. Nghiên cứu chưa xác định được nguyên nhân."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0363891.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363891",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0363891.md"
+  },
+  {
+    "id": "plos-pone-0362651",
+    "title": "GenAI-enabled accounting information systems competence: Antecedents, perceived usefulness, AI ethics awareness, and career readiness outcomes",
+    "title_vi": "Sinh viên kế toán tự đánh giá kỹ năng dùng AI tạo sinh",
+    "authors_or_agency": [
+      "Trung Kim Quoc Nguyen",
+      "Khanh Phuc Nguyen"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Giáo dục",
+      "Trí tuệ nhân tạo"
+    ],
+    "key_findings": [
+      "471 sinh viên tại 5 trường đại học Việt Nam tham gia khảo sát.",
+      "Trong mô hình ban đầu, cảm nhận về tính hữu ích có liên hệ mạnh nhất với kỹ năng tự đánh giá. Kỹ năng này cũng gắn chặt với nhận thức về đạo đức AI.",
+      "Sau khi điều chỉnh mô hình, 7 trong 9 mối liên hệ còn vững. Liên hệ giữa nhận thức đạo đức AI và sự sẵn sàng đi làm mất ý nghĩa thống kê."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0362651.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362651",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0362651.md"
+  },
+  {
+    "id": "plos-pone-0353922",
+    "title": "Digital financial literacy and trust in hybrid AI advisory: Explaining perceived private wealth management capability among digitally engaged retail investors in an emerging market",
+    "title_vi": "Nhà đầu tư cá nhân tin vào tư vấn có AI hỗ trợ khi nào?",
+    "authors_or_agency": [
+      "Minh Tu Tran",
+      "Marie Paseková"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Trí tuệ nhân tạo",
+      "Tài chính số"
+    ],
+    "key_findings": [
+      "Mẫu khảo sát gồm 249 nhà đầu tư cá nhân tại Việt Nam đang sử dụng dịch vụ số, được chọn theo phương pháp phi xác suất.",
+      "Trong các yếu tố được xét, hiểu biết tài chính số có liên hệ mạnh nhất với niềm tin vào dịch vụ tư vấn. Tính minh bạch cảm nhận cũng có liên hệ dương.",
+      "Mô hình giải thích 44,3% mức biến thiên trong khả năng quản lý tài sản do người tham gia tự đánh giá."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0353922.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0353922",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0353922.md"
+  },
+  {
+    "id": "plos-pone-0360402",
+    "title": "Explorative team learning as a catalyst for innovation and performance: Evidence from Vietnam’s aviation sector",
+    "title_vi": "Cách các nhóm trong ngành hàng không và du lịch học hỏi để đổi mới",
+    "authors_or_agency": [
+      "Hanh Thi My Ly",
+      "Zuzana Tučková",
+      "Nhat Tan Pham",
+      "Thi Anh Van Nguyen",
+      "Hung Xuan Nguyen"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Việc làm",
+      "Đổi mới sáng tạo"
+    ],
+    "key_findings": [
+      "430 nhân viên và lãnh đạo trong ngành hàng không và du lịch tham gia khảo sát.",
+      "Ở các nhóm được khuyến khích khám phá cách làm mới, đổi mới ở cấp cá nhân và tập thể là hai mắt xích liên hệ với hiệu quả làm việc.",
+      "Khi hoạt động quản lý quan hệ khách hàng mạnh hơn, liên hệ giữa đổi mới của nhóm và hiệu quả cũng mạnh hơn, còn liên hệ trực tiếp từ học hỏi đến hiệu quả yếu đi."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0360402.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0360402",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0360402.md"
+  },
+  {
+    "id": "plos-pone-0361420",
+    "title": "From accounting systems to business performance: A serial mediation model with IPMA evidence from Vietnamese SMEs",
+    "title_vi": "Thông tin kế toán và quyết định ở doanh nghiệp nhỏ và vừa",
+    "authors_or_agency": [
+      "Van Tung Tran",
+      "Ngo Ngoc Thu Le",
+      "Ngoc Nguyen Thao Ngo",
+      "Thi Nhung Nguyen",
+      "Kha Vy Pham"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Doanh nghiệp",
+      "Chuyển đổi số"
+    ],
+    "key_findings": [
+      "Nghiên cứu phân tích câu trả lời của 503 nhà quản lý doanh nghiệp nhỏ và vừa.",
+      "Năng lực công nghệ thông tin gắn mạnh nhất với chất lượng thông tin kế toán. Áp lực cạnh tranh trên thị trường gắn mạnh nhất với mức độ ứng dụng.",
+      "Chất lượng quyết định có liên hệ trực tiếp mạnh nhất với kết quả kinh doanh. Nhóm tác giả đề xuất ưu tiên hạ tầng số cho kế toán."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0361420.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361420",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0361420.md"
+  },
+  {
+    "id": "plos-pone-0359549",
+    "title": "Perceived factors associated with self-reported AI-assisted academic cheating among undergraduate students: Evidence from ethical ambiguity, technological affordances, institutional gaps, academic pressure, and peer comparison",
+    "title_vi": "Sinh viên tự báo cáo việc dùng AI để gian lận học tập",
+    "authors_or_agency": [
+      "Hanh Van Nguyen",
+      "Mai Thi-Thuy Duong"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Giáo dục",
+      "Trí tuệ nhân tạo"
+    ],
+    "key_findings": [
+      "863 sinh viên tại một trường đại học khoa học và công nghệ ở Việt Nam tham gia khảo sát.",
+      "Nhóm yếu tố gồm ranh giới đạo đức chưa rõ, khả năng tiếp cận công cụ và khoảng trống hướng dẫn có liên hệ dương với điểm gian lận tự báo cáo.",
+      "Áp lực học tập và so sánh với bạn bè có liên hệ âm nhỏ. Toàn bộ mô hình chỉ giải thích khoảng 5% biến thiên điểm gian lận."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0359549.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0359549",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0359549.md"
+  },
+  {
+    "id": "plos-pone-0354453",
+    "title": "Yang, forest animism, and environmental perception among the Bahnar in the Central Highlands of Vietnam",
+    "title_vi": "Rừng và quan niệm về Yang của người Ba Na ở Tây Nguyên",
+    "authors_or_agency": [
+      "Hoài Trần",
+      "K. David Harrison",
+      "Phước Lâm Huy Trần",
+      "Sơn Thanh Khuất"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Văn hóa",
+      "Môi trường"
+    ],
+    "key_findings": [
+      "Trong tiếng Ba Na, từ yang chỉ thần linh. Khái niệm này giúp diễn giải mối quan hệ có đi có lại giữa con người và môi trường.",
+      "Tri thức được truyền qua địa danh, tục ngữ, sử thi, truyện kể và âm nhạc cồng chiêng.",
+      "Nhóm tác giả mô tả dấu ấn của quan niệm này trong việc đi rừng, hái lượm và canh tác. Vai trò đối với bảo tồn đa dạng sinh học là giả thuyết cần nghiên cứu thêm."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0354453.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0354453",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0354453.md"
+  },
+  {
+    "id": "plos-pone-0353166",
+    "title": "PAP_NER: A large-scale vietnamese administrative named entity recognition corpus and hybrid deep learning architecture",
+    "title_vi": "PAP_NER nhận diện thông tin trong văn bản hành chính tiếng Việt",
+    "authors_or_agency": [
+      "Dinh-Dien La",
+      "Tien-Bang Tran",
+      "Ngoc-Huy Du",
+      "Ngoc-Hung Dang",
+      "Trung-Nghia Phung",
+      "Van-Khanh Tran"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Tiếng Việt",
+      "Chuyển đổi số",
+      "Trí tuệ nhân tạo"
+    ],
+    "key_findings": [
+      "Bộ dữ liệu có 162.801 câu và 205.807 lượt gắn nhãn cho năm nhóm gồm cơ quan, văn bản pháp luật, đối tượng, thời gian và số lượng.",
+      "Mức đồng thuận giữa người gắn nhãn đạt hệ số kappa 0,85.",
+      "Mô hình PhoBERT kết hợp CRF đạt điểm micro-F1 là 97,95% trên tập kiểm thử PAP_NER. Kết quả này gắn với bộ dữ liệu và cách đánh giá của nghiên cứu."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0353166.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0353166",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0353166.md"
+  },
+  {
+    "id": "plos-pone-0338980",
+    "title": "Development of a blended MOOC implementation model for English language learning: An interpretive structural modeling approach",
+    "title_vi": "Kết hợp khóa học mở trực tuyến với lớp tiếng Anh đại học",
+    "authors_or_agency": [
+      "Anh Tuan Pham",
+      "Muhammad Ridhuan Tony Lim Abdullah"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Giáo dục",
+      "Chuyển đổi số"
+    ],
+    "key_findings": [
+      "Tác giả xác định 20 chỉ báo thuộc ba giai đoạn lập kế hoạch, triển khai và đánh giá.",
+      "Giai đoạn chuẩn bị bắt đầu từ nền tảng và động lực của người học, rồi mới chọn mục tiêu, tài liệu và công nghệ.",
+      "Trong quá trình học, mô hình ưu tiên sự tham gia và hỗ trợ kỹ thuật. Đánh giá thường xuyên và phản hồi kịp thời giúp điều chỉnh việc dạy."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0338980.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0338980",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0338980.md"
+  },
+  {
+    "id": "plos-pone-0350920",
+    "title": "A machine learning algorithm to explore the impact of agricultural land-use types on CO2 emissions in Vietnam in the period 1990–2019",
+    "title_vi": "Sử dụng đất nông nghiệp và phát thải CO₂ ở Việt Nam",
+    "authors_or_agency": [
+      "An Thinh Nguyen",
+      "Tuong Anh Nguyen",
+      "The Hoang Tran",
+      "Xuan Truc Doan",
+      "Ngoc Trinh Phuong",
+      "Tuyen Tran Thi",
+      "Ngoc Anh Le",
+      "Thao Do Thi",
+      "Trang Le Huyen"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Việt Nam",
+    "topic_tags": [
+      "Nông nghiệp",
+      "Khí hậu"
+    ],
+    "key_findings": [
+      "Mô hình bốn lớp phân tích 21 nhóm sử dụng đất nông nghiệp theo sản phẩm.",
+      "Phần lớn nhóm có liên hệ dương với phát thải CO₂, trong đó có cà phê, hạt điều và sắn.",
+      "Năm nhóm có liên hệ âm trong mô hình, gồm lúa, đậu tương, vừng, thuốc lá chưa chế biến và thịt ngựa tươi hoặc ướp lạnh."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0350920.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350920",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0350920.md"
+  },
+  {
+    "id": "plos-pone-0350805",
+    "title": "Urban compactness and Land Use Efficiency in Indochina Capitals: A multi-method spatial assessment (2017–2024)",
+    "title_vi": "Hà Nội, Viêng Chăn và Phnôm Pênh mở rộng ra sao?",
+    "authors_or_agency": [
+      "Tran Tuan Nguyen"
+    ],
+    "year": 2026,
+    "type": "academic",
+    "country_or_region": "Đông Nam Á",
+    "topic_tags": [
+      "Đô thị",
+      "Sử dụng đất"
+    ],
+    "key_findings": [
+      "Diện tích đô thị ở cả ba nơi đều tăng nhanh hơn dân số trong thời gian nghiên cứu.",
+      "Phnôm Pênh có tỷ số tốc độ tiêu thụ đất trên tốc độ tăng dân số cao nhất, 5,03, đồng thời có hình dạng đô thị gọn nhất. Hà Nội có tỷ số thấp nhất, 2,47.",
+      "Viêng Chăn mở rộng phân mảnh hơn và chỉ số độ gọn giảm. Phân tích chưa phát hiện sự tập trung không gian có ý nghĩa thống kê tại đây."
+    ],
+    "policy_recommendations": [],
+    "hf_url": "https://huggingface.co/datasets/SHIRMTRY/global-academic-policy-pdfs/blob/main/academic/2026/plos-pone-0350805.pdf",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350805",
+    "details_url": "https://github.com/shirmtry/global-academic-policy-vault/blob/main/data/academic/2026/plos-pone-0350805.md"
+  },
+  {
     "id": "india-heat-action-plans",
     "title": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
     "title_vi": "Các thành phố Ấn Độ ứng phó với nắng nóng cực đoan ra sao?",

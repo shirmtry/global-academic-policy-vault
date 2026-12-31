@@ -174,7 +174,8 @@ def markdown(record: dict, row: dict) -> str:
                 ]
             )
         parts.extend(["### " + label, "", text, ""])
-    return "\n".join(parts)
+    # Preserve the raw extraction in JSON, without accidental Markdown line breaks.
+    return "\n".join(line.rstrip() for line in "\n".join(parts).split("\n")).rstrip("\n") + "\n"
 
 
 def cleanup(pdf: Path) -> None:

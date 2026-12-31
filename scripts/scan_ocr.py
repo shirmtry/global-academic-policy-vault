@@ -32,6 +32,9 @@ def tessdata(lang: str) -> str:
 
 
 def executable():
+    # An explicitly configured in-process OCR run needs no external binary.
+    if os.environ.get("VAULT_OCR_ENGINE") == "pymupdf":
+        return None
     binary = shutil.which("tesseract")
     if binary:
         return binary

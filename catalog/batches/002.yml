@@ -1,0 +1,408 @@
+batch: 2
+documents:
+- id: plos-pone-0336518
+  source: plos
+  title: 'Modeling electric vehicle purchase intention through technology orientation, monetary benefit, and eWOM: Evidence from urban Vietnamese consumers'
+  authors_or_agency:
+  - Thang Dinh Le
+  - Anh Tran Tu Nguyen
+  - Tai Tan Bui
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0336518
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0336518&type=printable
+  doi: 10.1371/journal.pone.0336518
+  title_vi: Điều gì gắn với ý định mua xe điện ở đô thị Việt Nam?
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Giao thông
+  - Tiêu dùng
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-12-29'
+  publisher_checked_at: '2026-12-31T08:09:00+07:00'
+  publisher_sha256: da7ac18abf1bd0567e37e0b193b8ba66be4bba64d6f0290b7d0fed441f2049f5
+  verify_terms:
+  - journal.pone.0336518
+  - '547'
+  abstract_or_exec_summary: Nghiên cứu xem xét mối liên hệ giữa thái độ, lợi ích kinh tế và lời giới thiệu trên mạng với dự định mua xe điện. Khảo sát đo ý định mua, chưa theo dõi giao dịch thực tế.
+  key_findings:
+  - 547 người chưa dùng xe điện trả lời khảo sát trực tuyến. Phần lớn còn trẻ, sống ở đô thị và tập trung tại TP.HCM.
+  - Thái độ với xe điện có liên hệ mạnh nhất với ý định mua. Trong mô hình, lợi ích tài chính cảm nhận liên hệ với ý định thông qua thái độ.
+  - Lời giới thiệu trên mạng có liên hệ trực tiếp nhỏ và cả liên hệ gián tiếp. Kết quả về mức ưa thích công nghệ mới thay đổi theo cách ước lượng.
+  policy_recommendations: []
+- id: plos-pone-0363891
+  source: plos
+  title: 'ESG reporting perceptions from lecturer perspectives: The case of Vietnamese Universities'
+  authors_or_agency:
+  - Thi Phuong Dung Nguyen
+  - Ha Dac Viet Nguyen
+  - Ha Phuong Nguyen
+  - Thi Thanh Hong Pham
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363891
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0363891&type=printable
+  doi: 10.1371/journal.pone.0363891
+  title_vi: Giảng viên đại học nhìn nhận báo cáo ESG như thế nào?
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Giáo dục
+  - Phát triển bền vững
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-11-25'
+  publisher_checked_at: '2026-12-31T08:11:29+07:00'
+  publisher_sha256: cdcf74446b82a1858122660a2fa28725ce1a03db3f1d473784b08820cb6c9195
+  verify_terms:
+  - journal.pone.0363891
+  - '437'
+  abstract_or_exec_summary: Nhóm tác giả khảo sát cách giảng viên ở Việt Nam nhìn nhận báo cáo về môi trường, xã hội và quản trị (ESG) của trường. Nghiên cứu xem xét cả hiểu biết cá nhân và điều kiện của nhà trường.
+  key_findings:
+  - Phân tích dựa trên câu trả lời của 437 giảng viên đủ điều kiện.
+  - Giảng viên có đánh giá tích cực hơn khi họ thấy việc báo cáo hữu ích, có kiến thức về ESG hoặc nhận thấy trường có chương trình hành động về phát triển bền vững.
+  - Việc trường công bố báo cáo ESG lại có liên hệ âm với đánh giá của giảng viên. Nghiên cứu chưa xác định được nguyên nhân.
+  policy_recommendations: []
+- id: plos-pone-0362651
+  source: plos
+  title: 'GenAI-enabled accounting information systems competence: Antecedents, perceived usefulness, AI ethics awareness, and career readiness outcomes'
+  authors_or_agency:
+  - Trung Kim Quoc Nguyen
+  - Khanh Phuc Nguyen
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362651
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0362651&type=printable
+  doi: 10.1371/journal.pone.0362651
+  title_vi: Sinh viên kế toán tự đánh giá kỹ năng dùng AI tạo sinh
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Giáo dục
+  - Trí tuệ nhân tạo
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-11-13'
+  publisher_checked_at: '2026-12-31T08:12:31+07:00'
+  publisher_sha256: 0d90297a3d604679a0410a33cd096a5e870170e84f67e19307416a03983ddc6e
+  verify_terms:
+  - journal.pone.0362651
+  - '471'
+  abstract_or_exec_summary: Khảo sát sinh viên kế toán và kiểm toán tìm hiểu cách họ dùng AI tạo sinh trong hệ thống thông tin kế toán. Các thước đo phản ánh tự đánh giá tại một thời điểm, chưa kiểm chứng năng lực nghề nghiệp thực tế.
+  key_findings:
+  - 471 sinh viên tại 5 trường đại học Việt Nam tham gia khảo sát.
+  - Trong mô hình ban đầu, cảm nhận về tính hữu ích có liên hệ mạnh nhất với kỹ năng tự đánh giá. Kỹ năng này cũng gắn chặt với nhận thức về đạo đức AI.
+  - Sau khi điều chỉnh mô hình, 7 trong 9 mối liên hệ còn vững. Liên hệ giữa nhận thức đạo đức AI và sự sẵn sàng đi làm mất ý nghĩa thống kê.
+  policy_recommendations: []
+- id: plos-pone-0353922
+  source: plos
+  title: 'Digital financial literacy and trust in hybrid AI advisory: Explaining perceived private wealth management capability among digitally engaged retail investors in an emerging market'
+  authors_or_agency:
+  - Minh Tu Tran
+  - Marie Paseková
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0353922
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0353922&type=printable
+  doi: 10.1371/journal.pone.0353922
+  title_vi: Nhà đầu tư cá nhân tin vào tư vấn có AI hỗ trợ khi nào?
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Trí tuệ nhân tạo
+  - Tài chính số
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-10-30'
+  publisher_checked_at: '2026-12-31T08:13:34+07:00'
+  publisher_sha256: 80960164ba726d29405e0ed9d563e47aa8b90a3b2d098bb865d205051d4327d6
+  verify_terms:
+  - journal.pone.0353922
+  - '249'
+  abstract_or_exec_summary: Nghiên cứu xem xét niềm tin vào tư vấn có AI hỗ trợ và cách nhà đầu tư tự đánh giá khả năng quản lý tài sản. Nhóm tác giả không đo lợi nhuận hay hiệu quả danh mục thực tế.
+  key_findings:
+  - Mẫu khảo sát gồm 249 nhà đầu tư cá nhân tại Việt Nam đang sử dụng dịch vụ số, được chọn theo phương pháp phi xác suất.
+  - Trong các yếu tố được xét, hiểu biết tài chính số có liên hệ mạnh nhất với niềm tin vào dịch vụ tư vấn. Tính minh bạch cảm nhận cũng có liên hệ dương.
+  - Mô hình giải thích 44,3% mức biến thiên trong khả năng quản lý tài sản do người tham gia tự đánh giá.
+  policy_recommendations: []
+- id: plos-pone-0360402
+  source: plos
+  title: 'Explorative team learning as a catalyst for innovation and performance: Evidence from Vietnam’s aviation sector'
+  authors_or_agency:
+  - Hanh Thi My Ly
+  - Zuzana Tučková
+  - Nhat Tan Pham
+  - Thi Anh Van Nguyen
+  - Hung Xuan Nguyen
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0360402
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0360402&type=printable
+  doi: 10.1371/journal.pone.0360402
+  title_vi: Cách các nhóm trong ngành hàng không và du lịch học hỏi để đổi mới
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Việc làm
+  - Đổi mới sáng tạo
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-10-30'
+  publisher_checked_at: '2026-12-31T08:14:36+07:00'
+  publisher_sha256: 77f0da736dc849e2f052b43675fe57f9b6036040cc70bff2f563fc8998fbc496
+  verify_terms:
+  - journal.pone.0360402
+  - '430'
+  abstract_or_exec_summary: Nghiên cứu tại Việt Nam phân tích mối liên hệ giữa lãnh đạo khuyến khích đổi mới, việc thử nghiệm ý tưởng và kết quả làm việc nhóm trong hai ngành dịch vụ.
+  key_findings:
+  - 430 nhân viên và lãnh đạo trong ngành hàng không và du lịch tham gia khảo sát.
+  - Ở các nhóm được khuyến khích khám phá cách làm mới, đổi mới ở cấp cá nhân và tập thể là hai mắt xích liên hệ với hiệu quả làm việc.
+  - Khi hoạt động quản lý quan hệ khách hàng mạnh hơn, liên hệ giữa đổi mới của nhóm và hiệu quả cũng mạnh hơn, còn liên hệ trực tiếp từ học hỏi đến hiệu quả yếu đi.
+  policy_recommendations: []
+- id: plos-pone-0361420
+  source: plos
+  title: 'From accounting systems to business performance: A serial mediation model with IPMA evidence from Vietnamese SMEs'
+  authors_or_agency:
+  - Van Tung Tran
+  - Ngo Ngoc Thu Le
+  - Ngoc Nguyen Thao Ngo
+  - Thi Nhung Nguyen
+  - Kha Vy Pham
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361420
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0361420&type=printable
+  doi: 10.1371/journal.pone.0361420
+  title_vi: Thông tin kế toán và quyết định ở doanh nghiệp nhỏ và vừa
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Doanh nghiệp
+  - Chuyển đổi số
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-10-27'
+  publisher_checked_at: '2026-12-31T08:15:39+07:00'
+  publisher_sha256: 64e3c037abd2c0509725ec104ba3c4a571b7f62722673671bc215fae4e411807
+  verify_terms:
+  - journal.pone.0361420
+  - '503'
+  abstract_or_exec_summary: Khảo sát tại Việt Nam theo dõi mối liên hệ từ hệ thống kế toán quản trị đến chất lượng quyết định và kết quả kinh doanh. Dữ liệu thu tại một thời điểm nên chưa thể kết luận về nhân quả.
+  key_findings:
+  - Nghiên cứu phân tích câu trả lời của 503 nhà quản lý doanh nghiệp nhỏ và vừa.
+  - Năng lực công nghệ thông tin gắn mạnh nhất với chất lượng thông tin kế toán. Áp lực cạnh tranh trên thị trường gắn mạnh nhất với mức độ ứng dụng.
+  - Chất lượng quyết định có liên hệ trực tiếp mạnh nhất với kết quả kinh doanh. Nhóm tác giả đề xuất ưu tiên hạ tầng số cho kế toán.
+  policy_recommendations: []
+- id: plos-pone-0359549
+  source: plos
+  title: 'Perceived factors associated with self-reported AI-assisted academic cheating among undergraduate students: Evidence from ethical ambiguity, technological affordances, institutional gaps, academic pressure, and peer comparison'
+  authors_or_agency:
+  - Hanh Van Nguyen
+  - Mai Thi-Thuy Duong
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0359549
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0359549&type=printable
+  doi: 10.1371/journal.pone.0359549
+  title_vi: Sinh viên tự báo cáo việc dùng AI để gian lận học tập
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Giáo dục
+  - Trí tuệ nhân tạo
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-09-28'
+  publisher_checked_at: '2026-12-31T08:16:42+07:00'
+  publisher_sha256: e05fafc135d9b9d2010167d426a64447e9ab8a9103610739820a0f906b05d97d
+  verify_terms:
+  - journal.pone.0359549
+  - '863'
+  abstract_or_exec_summary: Nghiên cứu xem xét ranh giới sử dụng AI, hướng dẫn của nhà trường và áp lực học tập trong khảo sát sinh viên. Kết quả dựa trên lời kể của người tham gia tại một trường.
+  key_findings:
+  - 863 sinh viên tại một trường đại học khoa học và công nghệ ở Việt Nam tham gia khảo sát.
+  - Nhóm yếu tố gồm ranh giới đạo đức chưa rõ, khả năng tiếp cận công cụ và khoảng trống hướng dẫn có liên hệ dương với điểm gian lận tự báo cáo.
+  - Áp lực học tập và so sánh với bạn bè có liên hệ âm nhỏ. Toàn bộ mô hình chỉ giải thích khoảng 5% biến thiên điểm gian lận.
+  policy_recommendations: []
+- id: plos-pone-0354453
+  source: plos
+  title: Yang, forest animism, and environmental perception among the Bahnar in the Central Highlands of Vietnam
+  authors_or_agency:
+  - Hoài Trần
+  - K. David Harrison
+  - Phước Lâm Huy Trần
+  - Sơn Thanh Khuất
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0354453
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0354453&type=printable
+  doi: 10.1371/journal.pone.0354453
+  title_vi: Rừng và quan niệm về Yang của người Ba Na ở Tây Nguyên
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Văn hóa
+  - Môi trường
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-08-26'
+  publisher_checked_at: '2026-12-31T08:17:45+07:00'
+  publisher_sha256: eca818e2668d8d2768f55a07fb980a10a5ceab83116f13bf760c1aaf21e99adb
+  verify_terms:
+  - journal.pone.0354453
+  - Bahnar
+  abstract_or_exec_summary: Qua điền dã và trao đổi với cộng đồng Ba Na, nhóm nghiên cứu tìm hiểu cách quan niệm về các đấng thiêng định hình mối quan hệ với rừng.
+  key_findings:
+  - Trong tiếng Ba Na, từ yang chỉ thần linh. Khái niệm này giúp diễn giải mối quan hệ có đi có lại giữa con người và môi trường.
+  - Tri thức được truyền qua địa danh, tục ngữ, sử thi, truyện kể và âm nhạc cồng chiêng.
+  - Nhóm tác giả mô tả dấu ấn của quan niệm này trong việc đi rừng, hái lượm và canh tác. Vai trò đối với bảo tồn đa dạng sinh học là giả thuyết cần nghiên cứu thêm.
+  policy_recommendations: []
+- id: plos-pone-0353166
+  source: plos
+  title: 'PAP_NER: A large-scale vietnamese administrative named entity recognition corpus and hybrid deep learning architecture'
+  authors_or_agency:
+  - Dinh-Dien La
+  - Tien-Bang Tran
+  - Ngoc-Huy Du
+  - Ngoc-Hung Dang
+  - Trung-Nghia Phung
+  - Van-Khanh Tran
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0353166
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0353166&type=printable
+  doi: 10.1371/journal.pone.0353166
+  title_vi: PAP_NER nhận diện thông tin trong văn bản hành chính tiếng Việt
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Tiếng Việt
+  - Chuyển đổi số
+  - Trí tuệ nhân tạo
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-07-27'
+  publisher_checked_at: '2026-12-31T08:18:47+07:00'
+  publisher_sha256: 84cd34e4a5c7c1180f1749c66f0f0e5e91ce646b1a0acab0d7bd15605c10dea2
+  verify_terms:
+  - journal.pone.0353166
+  - PAP_NER
+  abstract_or_exec_summary: Bộ dữ liệu PAP_NER phục vụ nhận diện thực thể trong văn bản hành chính. Nhóm tác giả cũng so sánh các mô hình gắn nhãn trên cùng tập kiểm thử.
+  key_findings:
+  - Bộ dữ liệu có 162.801 câu và 205.807 lượt gắn nhãn cho năm nhóm gồm cơ quan, văn bản pháp luật, đối tượng, thời gian và số lượng.
+  - Mức đồng thuận giữa người gắn nhãn đạt hệ số kappa 0,85.
+  - Mô hình PhoBERT kết hợp CRF đạt điểm micro-F1 là 97,95% trên tập kiểm thử PAP_NER. Kết quả này gắn với bộ dữ liệu và cách đánh giá của nghiên cứu.
+  policy_recommendations: []
+- id: plos-pone-0338980
+  source: plos
+  title: 'Development of a blended MOOC implementation model for English language learning: An interpretive structural modeling approach'
+  authors_or_agency:
+  - Anh Tuan Pham
+  - Muhammad Ridhuan Tony Lim Abdullah
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0338980
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0338980&type=printable
+  doi: 10.1371/journal.pone.0338980
+  title_vi: Kết hợp khóa học mở trực tuyến với lớp tiếng Anh đại học
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Giáo dục
+  - Chuyển đổi số
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-07-01'
+  publisher_checked_at: '2026-12-31T08:19:50+07:00'
+  publisher_sha256: 565981ec8edc7206dd165c574adefd5f5472644ae4876742bdd2eb20165c1915
+  verify_terms:
+  - journal.pone.0338980
+  - MOOCs
+  abstract_or_exec_summary: Nghiên cứu xây dựng mô hình tích hợp khóa học trực tuyến mở quy mô lớn vào giảng dạy tiếng Anh ở đại học. Đây là khung tổ chức dạy học, chưa phải phép đo tác động lên điểm thi.
+  key_findings:
+  - Tác giả xác định 20 chỉ báo thuộc ba giai đoạn lập kế hoạch, triển khai và đánh giá.
+  - Giai đoạn chuẩn bị bắt đầu từ nền tảng và động lực của người học, rồi mới chọn mục tiêu, tài liệu và công nghệ.
+  - Trong quá trình học, mô hình ưu tiên sự tham gia và hỗ trợ kỹ thuật. Đánh giá thường xuyên và phản hồi kịp thời giúp điều chỉnh việc dạy.
+  policy_recommendations: []
+- id: plos-pone-0350920
+  source: plos
+  title: A machine learning algorithm to explore the impact of agricultural land-use types on CO2 emissions in Vietnam in the period 1990–2019
+  authors_or_agency:
+  - An Thinh Nguyen
+  - Tuong Anh Nguyen
+  - The Hoang Tran
+  - Xuan Truc Doan
+  - Ngoc Trinh Phuong
+  - Tuyen Tran Thi
+  - Ngoc Anh Le
+  - Thao Do Thi
+  - Trang Le Huyen
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350920
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0350920&type=printable
+  doi: 10.1371/journal.pone.0350920
+  title_vi: Sử dụng đất nông nghiệp và phát thải CO₂ ở Việt Nam
+  country_or_region: Việt Nam
+  region_slug: vn
+  topic_tags:
+  - Nông nghiệp
+  - Khí hậu
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-06-11'
+  publisher_checked_at: '2026-12-31T08:20:52+07:00'
+  publisher_sha256: f831a96d3e3a6fb9ba0a7a1f405d266e5579865fd668321afe3d901acbae41e9
+  verify_terms:
+  - journal.pone.0350920
+  - '1990'
+  abstract_or_exec_summary: Nhóm tác giả dùng mạng nơ-ron để khảo sát dữ liệu nông nghiệp và phát thải CO₂ của Việt Nam giai đoạn 1990–2019. Dấu của mối liên hệ trong mô hình chưa cho biết thay đổi cây trồng sẽ làm phát thải thay đổi bao nhiêu.
+  key_findings:
+  - Mô hình bốn lớp phân tích 21 nhóm sử dụng đất nông nghiệp theo sản phẩm.
+  - Phần lớn nhóm có liên hệ dương với phát thải CO₂, trong đó có cà phê, hạt điều và sắn.
+  - Năm nhóm có liên hệ âm trong mô hình, gồm lúa, đậu tương, vừng, thuốc lá chưa chế biến và thịt ngựa tươi hoặc ướp lạnh.
+  policy_recommendations: []
+- id: plos-pone-0350805
+  source: plos
+  title: 'Urban compactness and Land Use Efficiency in Indochina Capitals: A multi-method spatial assessment (2017–2024)'
+  authors_or_agency:
+  - Tran Tuan Nguyen
+  year: 2026
+  type: academic
+  language: en
+  source_url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350805
+  pdf_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0350805&type=printable
+  doi: 10.1371/journal.pone.0350805
+  title_vi: Hà Nội, Viêng Chăn và Phnôm Pênh mở rộng ra sao?
+  country_or_region: Đông Nam Á
+  region_slug: sea
+  topic_tags:
+  - Đô thị
+  - Sử dụng đất
+  redistribution_reviewed: true
+  rights_evidence: Trang PLOS có ghi nhận bản quyền và dẫn giấy phép CC BY 4.0. Kiểm tra riêng các hình hoặc phụ lục có ghi nguồn bên thứ ba.
+  publication_date: '2026-06-05'
+  publisher_checked_at: '2026-12-31T08:21:55+07:00'
+  publisher_sha256: 288696e2ee57f1be0ca2c702abf5c3f92968f27b3621cf8757d7c86ec14f82a9
+  verify_terms:
+  - journal.pone.0350805
+  - Vientiane
+  abstract_or_exec_summary: So sánh ba thủ đô giai đoạn 2017–2024 kết hợp tốc độ tiêu thụ đất so với tăng dân số, độ tập trung không gian và hình dạng đô thị. Các thước đo phản ánh những khía cạnh khác nhau của quá trình mở rộng.
+  key_findings:
+  - Diện tích đô thị ở cả ba nơi đều tăng nhanh hơn dân số trong thời gian nghiên cứu.
+  - Phnôm Pênh có tỷ số tốc độ tiêu thụ đất trên tốc độ tăng dân số cao nhất, 5,03, đồng thời có hình dạng đô thị gọn nhất. Hà Nội có tỷ số thấp nhất, 2,47.
+  - Viêng Chăn mở rộng phân mảnh hơn và chỉ số độ gọn giảm. Phân tích chưa phát hiện sự tập trung không gian có ý nghĩa thống kê tại đây.
+  policy_recommendations: []
